@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coming Up on Prime Video</title>
+<meta name="description" content="New films and series coming to Prime Video in the Netherlands.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14202b" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Coming up on Prime Video</h1>
+  <p id="updated" role="status">Loading…</p>
+  <nav aria-label="Filter">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="film" aria-pressed="false">Films</button>
+    <button type="button" data-filter="series" aria-pressed="false">Series</button>
+    <button type="button" data-filter="mine" aria-pressed="false">★ My list</button>
+  </nav>
+  <label class="toggle"><input type="checkbox" id="weekly"> Show weekly episodes too</label>
+</header>
+<main id="list"></main>
+<footer>
+  <p>Dates can change. Dutch dates come from <a href="https://www.filmvandaag.nl/video-on-demand/amazon-prime-video/binnenkort-op-amazon-prime-video">FilmVandaag.nl</a>. Worldwide dates come from <a href="https://www.tvmaze.com">TVmaze</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>).</p>
+  <p>This is a hobby page. It is not made by Amazon.</p>
+</footer>
+<dialog id="reminder" aria-labelledby="reminder-title">
+  <h2 id="reminder-title"></h2>
+  <p>When do you want a reminder?</p>
+  <a class="choice" id="remind-day" target="_blank" rel="noopener"></a>
+  <a class="choice" id="remind-week" target="_blank" rel="noopener"></a>
+  <p class="hint">Google Calendar opens. Press Save there.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
