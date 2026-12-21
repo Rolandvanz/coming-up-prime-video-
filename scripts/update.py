@@ -9,6 +9,7 @@ Every source may fail. Then its titles from the last good day are kept, and
 the other sources still update. Only Python itself is needed, no packages.
 """
 
+import html
 import json
 import re
 import sys
@@ -70,6 +71,17 @@ def name_key(name):
     return "".join(c for c in plain if c.isalnum())
 
 
+def shorten(text, limit=300):
+    """Keep whole sentences up to the limit, or cut at a word."""
+    text = clean(text)
+    if len(text) <= limit:
+        return text or None
+    end = max(text.rfind(mark, 0, limit) for mark in (". ", "! ", "? "))
+    if end > 60:
+        return text[:end + 1]
+    return text[:limit].rsplit(" ", 1)[0] + "…"
+
+
 def make_date(year, month, day):
     try:
         return date(int(year), int(month), int(day))
@@ -95,7 +107,8 @@ def make_title(source, **values):
     title = {
         "source": source, "id": None, "title": None, "type": None, "date": None,
         "season": None, "episodes": None, "premiere": True, "genres": [],
-        "rating": None, "poster": None, "link": None, "confirmed_nl": False,
+        "rating": None, "poster": None, "about": None, "about_language": "en",
+        "link": None, "confirmed_nl": False,
     }
     title.update(values)
     return title
@@ -110,13 +123,13 @@ class PageReader(HTMLParser):
     purpose, so a new design does not break the reader.
     """
 
-    def __init__(self, html):
+    def __init__(self, page):
         super().__init__()
         self.parts = []  # (kind, text, address)
         self.link = None
         self.link_text = ""
         self.hidden = 0
-        self.feed(html)
+        self.feed(page)
         self.close()
 
     def handle_starttag(self, tag, attrs):
@@ -182,11 +195,11 @@ def is_premiere(kind, season, episodes, marked_new):
     return episodes is None or re.match(r"1\b", episodes) is not None
 
 
-def parse_filmvandaag(html):
+def parse_filmvandaag(page):
     """Read top to bottom: a date, then the titles that belong to that date."""
     groups = []
     day = group = None
-    for kind, text, address in PageReader(html).parts:
+    for kind, text, address in PageReader(page).parts:
         if kind == "text" and len(text) <= 60 and (found := find_date(text)):
             day, group = found, None
             continue
@@ -225,6 +238,9 @@ def read_group(path, day, parts, length):
     # The poster has the number of the title in its address, or its name as text.
     posters = [address for part, text, address in parts
                if part == "image" and address and (number in address or text.startswith(name))]
+    # The first long text in an item is the description.
+    texts = [text.lstrip("•·-– ") for part, text, _ in parts if part == "text"]
+    about = next((text for text in texts if len(text) >= 40), "")
     return make_title(
         "filmvandaag",
         id=f"{section}/{number}",
@@ -238,6 +254,8 @@ def read_group(path, day, parts, length):
                 if part == "link" and "/zoek" in address and text.islower()],
         rating=float(ratings[0].replace(",", ".")) if ratings else None,
         poster=urljoin(NL_SITE, posters[0]) if posters else None,
+        about=shorten(about),
+        about_language="nl",
         link=f"{NL_SITE}/{section}/{number}-{slug}",
         confirmed_nl=True,
     )
@@ -264,11 +282,11 @@ def load_filmvandaag(today):
 class TableReader(HTMLParser):
     """Collect the text of every table row."""
 
-    def __init__(self, html):
+    def __init__(self, page):
         super().__init__()
         self.rows = []
         self.in_cell = False
-        self.feed(html)
+        self.feed(page)
         self.close()
 
     def handle_starttag(self, tag, attrs):
@@ -288,9 +306,9 @@ class TableReader(HTMLParser):
             self.rows[-1][-1] += data
 
 
-def parse_wikipedia(html):
+def parse_wikipedia(page):
     titles = []
-    for row in TableReader(html).rows:
+    for row in TableReader(page).rows:
         cells = [clean(re.sub(r"\[[^\]]*\]", "", cell)) for cell in row]
         day = next((found for cell in cells[1:] if (found := find_date(cell))), None)
         if day is None or not cells[0]:
@@ -335,6 +353,7 @@ def parse_tvmaze(episodes):
             genres=[genre.lower() for genre in show.get("genres", [])],
             rating=(show.get("rating") or {}).get("average"),
             poster=(show.get("image") or {}).get("medium"),
+            about=shorten(html.unescape(re.sub(r"<[^>]+>", " ", show.get("summary") or ""))),
             link=show["url"],
         ))
     return titles
@@ -366,6 +385,9 @@ def refresh(name, load, old, today):
         print(f"::warning::{name} gave only {len(titles)} titles, {len(kept)} old titles kept.")
         return kept, False
     print(f"{name}: {len(titles)} titles.")
+    # On the day itself FilmVandaag shows less detail. Then use what we knew.
+    known = {(t["id"], t["date"]): t for t in kept if t.get("about")}
+    titles = [t if t["about"] else known.get((t["id"], t["date"]), t) for t in titles]
     return titles, True
 
 

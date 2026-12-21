@@ -12,6 +12,7 @@ const DAY = 24 * 60 * 60 * 1000;
 const list = document.getElementById("list");
 const updated = document.getElementById("updated");
 const weekly = document.getElementById("weekly");
+const onlyNl = document.getElementById("only-nl");
 const dialog = document.getElementById("reminder");
 
 let titles = [];
@@ -127,6 +128,14 @@ function card(item) {
     body.append(el("p", { className: "note", textContent: `Date changed, was ${longDate(savedDate)}` }));
   }
 
+  if (item.about) {
+    const site = new URL(item.link).hostname.replace("www.", "");
+    body.append(el("details", {},
+      el("summary", { textContent: "About" }),
+      el("p", { textContent: item.about, lang: item.about_language }),
+      el("p", {}, el("a", { href: item.link, target: "_blank", rel: "noopener", textContent: `Read more on ${site}` }))));
+  }
+
   const star = el("button", { type: "button", className: "star" });
   const paintStar = () => {
     const on = listKey(item) in mine;
@@ -159,10 +168,13 @@ function card(item) {
 
 function render() {
   const now = today();
-  const shown = titles.filter((item) =>
-    item.date >= now &&
-    (weekly.checked || item.premiere) &&
-    (filter === "all" || item.type === filter || (filter === "mine" && listKey(item) in mine)));
+  const shown = titles.filter((item) => {
+    if (item.date < now || (!item.premiere && !weekly.checked)) return false;
+    // My list always shows what you picked yourself.
+    if (filter === "mine") return listKey(item) in mine;
+    return (!onlyNl.checked || item.confirmed_nl) &&
+      (filter === "all" || item.type === filter);
+  });
 
   list.replaceChildren();
   if (!shown.length) {
@@ -193,7 +205,7 @@ function showUpdated(data) {
   if (ageInDays(data.checked) >= 3) {
     updated.textContent = `This list is ${ageInDays(data.checked)} days old. The automatic update has stopped.`;
   } else if (ageInDays(dutch) >= 3) {
-    updated.textContent = "The Dutch dates are not updating now. New dates are worldwide dates.";
+    updated.textContent = "The Dutch dates are not updating now. Untick the box below to see worldwide dates.";
   } else {
     const day = new Intl.DateTimeFormat("en-GB", {
       timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit",
@@ -213,6 +225,7 @@ document.querySelectorAll("[data-filter]").forEach((button) => {
   });
 });
 weekly.addEventListener("change", render);
+onlyNl.addEventListener("change", render);
 
 fetch("data/titles.json", { cache: "no-cache" })
   .then((response) => {

@@ -9,6 +9,8 @@ It is free. It updates itself every morning. It does not use AI.
 ## How to use it
 
 - **Films / Series:** show only films or only series.
+- **Only confirmed for the Netherlands:** this is on. Untick it to see worldwide dates too.
+- **About:** a short text about the film or series.
 - **My list:** press the star on titles you like. Each phone or computer has its own list.
 - **Remind me:** puts a reminder in Google Calendar, on the day or 1 week before.
 - **Catch up first:** shows when a new season has older seasons.

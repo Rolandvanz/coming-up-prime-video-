@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-21T20:36:23+00:00",
+ "checked": "2026-12-21T20:50:27+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-21T20:36:23+00:00",
-  "tvmaze": "2026-12-21T20:36:23+00:00",
-  "wikipedia": "2026-12-21T20:36:23+00:00"
+  "filmvandaag": "2026-12-21T20:50:27+00:00",
+  "tvmaze": "2026-12-21T20:50:27+00:00",
+  "wikipedia": "2026-12-21T20:50:14+00:00"
  },
  "titles": [
   {
@@ -18,6 +18,8 @@
    "genres": [],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19263.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19263-irl-inn",
    "confirmed_nl": true
   },
@@ -35,6 +37,8 @@
    ],
    "rating": 6.2,
    "poster": "https://static.filmvandaag.nl/covers/original/136000/136107.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/136107-ittu-si-baat",
    "confirmed_nl": true
   },
@@ -52,6 +56,8 @@
    ],
    "rating": 6.0,
    "poster": "https://static.filmvandaag.nl/covers/original/157000/157676.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/157676-sidelined-3-end-game",
    "confirmed_nl": true
   },
@@ -70,6 +76,8 @@
    ],
    "rating": 6.1,
    "poster": "https://static.filmvandaag.nl/covers/original/157000/157677.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/157677-tumhare-hum-kaun-hai-a-love-arranged-story",
    "confirmed_nl": true
   },
@@ -88,6 +96,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -105,6 +115,8 @@
    ],
    "rating": 6.4,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
+   "about": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
    "confirmed_nl": true
   },
@@ -123,6 +135,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -140,6 +154,8 @@
    ],
    "rating": 5.1,
    "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
+   "about": "Drie vrienden gaan op een spaweekend dat volledig uit de hand loopt wanneer hun rampzalige vriend zich bij hen voegt, met hilarische gevolgen tot gevolg.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
    "confirmed_nl": true
   },
@@ -158,6 +174,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -176,6 +194,8 @@
    ],
    "rating": 7.0,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
+   "about": "Volg de moorden op de Universiteit van Idaho in 2022, het onderzoek en het aankomende proces tegen Bryan Kohberger.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
    "confirmed_nl": true
   },
@@ -194,6 +214,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -212,6 +234,8 @@
    ],
    "rating": 5.7,
    "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
+   "about": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/148377-motor-city",
    "confirmed_nl": true
   },
@@ -230,6 +254,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -248,6 +274,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -266,6 +294,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -284,6 +314,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/original/152000/152436.jpg?v=1&width=240",
+   "about": "Het verhaal volgt een verloofd stel dat uit elkaar is gegroeid en probeert elkaar te saboteren om hun bruiloft af te zeggen, maar uiteindelijk toch weer verliefd op elkaar wordt.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/152436-you-deserve-each-other",
    "confirmed_nl": true
   },
@@ -302,6 +334,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16864.jpg?v=2&width=240",
+   "about": "Een reboot van 'Baywatch', gemaakt door Fox.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16864-baywatch",
    "confirmed_nl": true
   },
@@ -320,6 +354,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19118.jpg?v=1&width=240",
+   "about": "Kaleb gaat voor het eerst alleen naar het buitenland en stapt ook voor het eerst in een vliegtuig. Zijn bestemming is Australië, waar hij ervan droomt rijk te worden in de landbouw.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19118-kaleb-off-the-farm",
    "confirmed_nl": true
   },
@@ -338,6 +374,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -356,6 +394,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -374,6 +414,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -392,6 +434,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/18000/18873.jpg?v=3&width=240",
+   "about": "Familiegeheimen die decennialang begraven zijn, worden onthuld wanneer twee criminelen, Leo Patterson en zijn beste vriend Ricky Lawless, worden achtervolgd door een moord uit hun jeugd en een mislukte overval, waardoor ze oog in oog komen te staan met een verleden waar ze niet voor kunnen vluchten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/18873-criminal",
    "confirmed_nl": true
   },
@@ -410,6 +454,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19135.jpg?v=1&width=240",
+   "about": "In de bomvrije schuilkelders van Vault-Tec strijdt een groep deelnemers om een geldprijs. Ze krijgen steeds zwaardere uitdagingen voorgeschoteld en staan voor strategische en morele dilemma’s.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19135-fallout-shelter-the-experiment",
    "confirmed_nl": true
   },
@@ -427,6 +473,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/no-cover/original.jpg?width=240",
+   "about": "Vier disfunctionele huisgenoten proberen hun liefdesleven, carrière en dagelijkse volwassen bestaan op orde te krijgen.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19233-onze-osso",
    "confirmed_nl": true
   },
@@ -445,6 +493,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/original/155000/155568.jpg?v=1&width=240",
+   "about": "De blinde tiener Chloé komt in opstand tegen haar overbezorgde moeder en sluipt het huis uit om naar het feestje van de populaire Erwan te gaan.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/155568-tempete",
    "confirmed_nl": true
   },
@@ -463,6 +513,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -481,6 +533,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/original/145000/145354.jpg?v=2&width=240",
+   "about": "Dit slotdeel van de filmtrilogie die begon met 'My Fault: London' volgt opnieuw de verboden liefde tussen Noah en haar stiefbroer Nick.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/145354-our-fault-london",
    "confirmed_nl": true
   },
@@ -499,6 +553,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16983.jpg?v=1&width=240",
+   "about": "Vikingkrijger Erik Bloodaxe en zijn vrouw Gunnhild strijden om de Noorse troon te midden van verraad en rivaliserende koningen.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16983-bloodaxe",
    "confirmed_nl": true
   },
@@ -516,6 +572,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/15000/15172.jpg?v=1&width=240",
+   "about": "In de realitysoap krijgen we een kijkje in het dagelijkse leven van Megan. We volgen haar glamoureuze leven in Dubai, met photoshoots op witte stranden, safari's in de rode duinen en feestjes op luxe jachten en in clubs.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/15172-megan-een-bewogen-jaar",
    "confirmed_nl": true
   },
@@ -533,6 +591,8 @@
    ],
    "rating": 6.9,
    "poster": "https://static.filmvandaag.nl/shows/original/11000/11150.jpg?v=2&width=240",
+   "about": "Philippe Geubels en Jeroom Snelders presenteren de nieuwe Nederlandse comedyserie 'LOL: Last One Laughing'.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/11150-lol-last-one-laughing-nederland",
    "confirmed_nl": true
   },
@@ -551,6 +611,8 @@
    ],
    "rating": 6.2,
    "poster": "https://static.filmvandaag.nl/covers/original/147000/147787.jpg?v=6&width=240",
+   "about": "In How to Rob a Bank streamt een bende bankrovers hun gewaagde overvallen. Ze zijn weliswaar heel handig met sociale media, maar beseffen niet dat ze door hun groeiende populariteit de aandacht trekken van een ervaren FBI-agent en een briljante softwareontwerper.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/147787-how-to-rob-a-bank",
    "confirmed_nl": true
   },
@@ -569,6 +631,8 @@
    ],
    "rating": null,
    "poster": null,
+   "about": "Travis \"Trav\" Porter endeavors to follow in the footsteps of his grandfather, a legendary barber, at the iconic Calvin's barbershop in Chicago.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/91117/barbershop",
    "confirmed_nl": false
   },
@@ -587,6 +651,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645944.jpg",
+   "about": "Based on the New York Times bestseller, Red, White & Royal Blue centers around Alex, the president's son, and Britain's Prince Henry whose long-running feud threatens to drive a wedge in U.S./British relations.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/96599/red-white-royal-blue",
    "confirmed_nl": false
   },
@@ -606,6 +672,8 @@
    ],
    "rating": 8,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/618/1545777.jpg",
+   "about": "Based on the eponymous comic book, Invincible revolves around Mark Grayson, a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his 17th birthday, Mark begins to develop powers of his own and enters into his father's tutelage.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/37196/invincible",
    "confirmed_nl": false
   },
@@ -623,6 +691,8 @@
    ],
    "rating": 6.2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1420131.jpg",
+   "about": "Overcompensating is a college-set ensemble comedy about the chaotic journey of Benny, a closeted former football player and homecoming king, as he becomes fast friends with Carmen, an outsider on a mission to fit in at all costs.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/74993/overcompensating",
    "confirmed_nl": false
   },
@@ -641,6 +711,8 @@
    ],
    "rating": 7.4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/577/1444183.jpg",
+   "about": "Detective Renée Ballard is tasked with running the LAPD's new cold case division—a poorly funded, all-volunteer unit with the largest case load in the city. Ballard approaches these frozen-in-time cases with empathy and determination.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/83270/ballard",
    "confirmed_nl": false
   },
@@ -660,6 +732,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639712.jpg",
+   "about": "A twisted murder mystery about the origins of Vought in the 1950s, the early exploits of Soldier Boy, and the diabolical maneuvers of a Supe known to fans as Stormfront, who was then going by the name Clara Vought.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/78642/vought-rising",
    "confirmed_nl": false
   },
@@ -678,6 +752,8 @@
    ],
    "rating": 7.5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1496655.jpg",
+   "about": "The Mighty Nein follows a group of fugitives and outcasts, bound by secrets and scars. But when a powerful arcane relic known as \"The Beacon\" falls into dangerous hands, they must learn to work together to save the realm and stop reality itself from unraveling.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/86172/the-mighty-nein",
    "confirmed_nl": false
   },
@@ -693,6 +769,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -711,6 +789,8 @@
    ],
    "rating": 7.5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/624/1562439.jpg",
+   "about": "Off Campus follows the unlikely romance between wry, hockey-hating music major Hannah Wells and Briar U's womanizing star center Garrett Graham as they strike a deal to help each other out. But will their deal unfold as expected?",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/79932/off-campus",
    "confirmed_nl": false
   },
@@ -726,6 +806,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -743,6 +825,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/572/1432057.jpg",
+   "about": "The Academy of Country Music Awards , also known as the ACM Awards, were first held in 1966, honoring the industry's accomplishments during the previous year.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/6759/academy-of-country-music-awards",
    "confirmed_nl": false
   },
@@ -758,6 +842,8 @@
    "genres": [],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641899.jpg",
+   "about": "Sold by envious brothers, Joseph overcomes adversity to become Egypt's second-in-command. When his brothers reenter his life, he faces his greatest challenge.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/86508/joseph-of-egypt",
    "confirmed_nl": false
   },
@@ -773,6 +859,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -788,6 +876,8 @@
    "genres": [],
    "rating": 6.9,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1603520.jpg",
+   "about": "The Emmy Awards also known as the Primetime Emmy Awards is an American accolade bestowed by the Academy of Television Arts & Sciences in recognition of excellence in American prime time television programming.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/6755/the-emmy-awards",
    "confirmed_nl": false
   }
@@ -808,6 +898,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -825,6 +917,8 @@
    ],
    "rating": 6.4,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
+   "about": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
    "confirmed_nl": true
   },
@@ -843,6 +937,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -860,6 +956,8 @@
    ],
    "rating": 5.1,
    "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
+   "about": "Drie vrienden gaan op een spaweekend dat volledig uit de hand loopt wanneer hun rampzalige vriend zich bij hen voegt, met hilarische gevolgen tot gevolg.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
    "confirmed_nl": true
   },
@@ -878,6 +976,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -896,6 +996,8 @@
    ],
    "rating": 7.0,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
+   "about": "Volg de moorden op de Universiteit van Idaho in 2022, het onderzoek en het aankomende proces tegen Bryan Kohberger.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
    "confirmed_nl": true
   },
@@ -914,6 +1016,8 @@
    ],
    "rating": 5.7,
    "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
+   "about": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/148377-motor-city",
    "confirmed_nl": true
   },
@@ -932,6 +1036,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -950,6 +1056,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -968,6 +1076,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -986,6 +1096,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/original/152000/152436.jpg?v=1&width=240",
+   "about": "Het verhaal volgt een verloofd stel dat uit elkaar is gegroeid en probeert elkaar te saboteren om hun bruiloft af te zeggen, maar uiteindelijk toch weer verliefd op elkaar wordt.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/152436-you-deserve-each-other",
    "confirmed_nl": true
   },
@@ -1004,6 +1116,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -1022,6 +1136,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16864.jpg?v=2&width=240",
+   "about": "Een reboot van 'Baywatch', gemaakt door Fox.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16864-baywatch",
    "confirmed_nl": true
   },
@@ -1040,6 +1156,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19118.jpg?v=1&width=240",
+   "about": "Kaleb gaat voor het eerst alleen naar het buitenland en stapt ook voor het eerst in een vliegtuig. Zijn bestemming is Australië, waar hij ervan droomt rijk te worden in de landbouw.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19118-kaleb-off-the-farm",
    "confirmed_nl": true
   },
@@ -1058,6 +1176,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -1076,6 +1196,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -1094,6 +1216,8 @@
    ],
    "rating": 5.9,
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "confirmed_nl": true
   },
@@ -1112,6 +1236,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/18000/18873.jpg?v=3&width=240",
+   "about": "Familiegeheimen die decennialang begraven zijn, worden onthuld wanneer twee criminelen, Leo Patterson en zijn beste vriend Ricky Lawless, worden achtervolgd door een moord uit hun jeugd en een mislukte overval, waardoor ze oog in oog komen te staan met een verleden waar ze niet voor kunnen vluchten.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/18873-criminal",
    "confirmed_nl": true
   },
@@ -1130,6 +1256,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19135.jpg?v=1&width=240",
+   "about": "In de bomvrije schuilkelders van Vault-Tec strijdt een groep deelnemers om een geldprijs. Ze krijgen steeds zwaardere uitdagingen voorgeschoteld en staan voor strategische en morele dilemma’s.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19135-fallout-shelter-the-experiment",
    "confirmed_nl": true
   },
@@ -1147,6 +1275,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/no-cover/original.jpg?width=240",
+   "about": "Vier disfunctionele huisgenoten proberen hun liefdesleven, carrière en dagelijkse volwassen bestaan op orde te krijgen.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19233-onze-osso",
    "confirmed_nl": true
   },
@@ -1165,6 +1295,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/original/155000/155568.jpg?v=1&width=240",
+   "about": "De blinde tiener Chloé komt in opstand tegen haar overbezorgde moeder en sluipt het huis uit om naar het feestje van de populaire Erwan te gaan.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/155568-tempete",
    "confirmed_nl": true
   },
@@ -1183,6 +1315,8 @@
    ],
    "rating": 7.1,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "about": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "confirmed_nl": true
   },
@@ -1201,6 +1335,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/covers/original/145000/145354.jpg?v=2&width=240",
+   "about": "Dit slotdeel van de filmtrilogie die begon met 'My Fault: London' volgt opnieuw de verboden liefde tussen Noah en haar stiefbroer Nick.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/145354-our-fault-london",
    "confirmed_nl": true
   },
@@ -1219,6 +1355,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16983.jpg?v=1&width=240",
+   "about": "Vikingkrijger Erik Bloodaxe en zijn vrouw Gunnhild strijden om de Noorse troon te midden van verraad en rivaliserende koningen.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/16983-bloodaxe",
    "confirmed_nl": true
   },
@@ -1236,6 +1374,8 @@
    ],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/15000/15172.jpg?v=1&width=240",
+   "about": "In de realitysoap krijgen we een kijkje in het dagelijkse leven van Megan. We volgen haar glamoureuze leven in Dubai, met photoshoots op witte stranden, safari's in de rode duinen en feestjes op luxe jachten en in clubs.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/15172-megan-een-bewogen-jaar",
    "confirmed_nl": true
   },
@@ -1253,6 +1393,8 @@
    ],
    "rating": 6.9,
    "poster": "https://static.filmvandaag.nl/shows/original/11000/11150.jpg?v=2&width=240",
+   "about": "Philippe Geubels en Jeroom Snelders presenteren de nieuwe Nederlandse comedyserie 'LOL: Last One Laughing'.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/11150-lol-last-one-laughing-nederland",
    "confirmed_nl": true
   },
@@ -1271,6 +1413,8 @@
    ],
    "rating": 6.2,
    "poster": "https://static.filmvandaag.nl/covers/original/147000/147787.jpg?v=6&width=240",
+   "about": "In How to Rob a Bank streamt een bende bankrovers hun gewaagde overvallen. Ze zijn weliswaar heel handig met sociale media, maar beseffen niet dat ze door hun groeiende populariteit de aandacht trekken van een ervaren FBI-agent en een briljante softwareontwerper.",
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/147787-how-to-rob-a-bank",
    "confirmed_nl": true
   },
@@ -1288,6 +1432,8 @@
    ],
    "rating": 6.2,
    "poster": "https://static.filmvandaag.nl/covers/original/136000/136107.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/136107-ittu-si-baat",
    "confirmed_nl": true
   },
@@ -1305,6 +1451,8 @@
    ],
    "rating": 6.0,
    "poster": "https://static.filmvandaag.nl/covers/original/157000/157676.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/157676-sidelined-3-end-game",
    "confirmed_nl": true
   },
@@ -1323,6 +1471,8 @@
    ],
    "rating": 6.1,
    "poster": "https://static.filmvandaag.nl/covers/original/157000/157677.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/film/157677-tumhare-hum-kaun-hai-a-love-arranged-story",
    "confirmed_nl": true
   },
@@ -1338,6 +1488,8 @@
    "genres": [],
    "rating": null,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19263.jpg?v=1&width=240",
+   "about": null,
+   "about_language": "nl",
    "link": "https://www.filmvandaag.nl/serie/19263-irl-inn",
    "confirmed_nl": true
   },
@@ -1353,6 +1505,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -1368,6 +1522,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -1383,6 +1539,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -1398,6 +1556,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -1413,6 +1573,8 @@
    "genres": [],
    "rating": null,
    "poster": null,
+   "about": null,
+   "about_language": "en",
    "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
    "confirmed_nl": false
   },
@@ -1431,6 +1593,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/578/1445067.jpg",
+   "about": "In the middle of the night on November 13th, 2022, four University students were brutally murdered in an off-campus house in the quiet college town of Moscow, Idaho.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders",
    "confirmed_nl": false
   },
@@ -1448,6 +1612,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/552/1382179.jpg",
+   "about": "Patrick Huard invites 10 comedians to this unique experience that borders on torture. They will spend six hours together in an enclosed space where it is forbidden to laugh. The last one to laugh will win the contest, as well as $100,000 for the foundation of their choice.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/66251/lol-qui-rira-le-dernier",
    "confirmed_nl": false
   },
@@ -1463,6 +1629,8 @@
    "genres": [],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645382.jpg",
+   "about": "Clarkson's Farm breakout star Kaleb Cooper is going solo in a brand-new series—swapping Chipping Norton for the Australian outback.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/95427/kaleb-off-the-farm",
    "confirmed_nl": false
   },
@@ -1481,6 +1649,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634883.jpg",
+   "about": "Based on the multi-Eisner Award-winning graphic novel series created by Ed Brubaker and Sean Phillips, Criminal tells the interweaving saga of several generations of families tied together by the crimes and murders of the past.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/73877/criminal",
    "confirmed_nl": false
   },
@@ -1498,6 +1668,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644166.jpg",
+   "about": "From the epic world of the smash hit drama series and one of the most celebrated video game franchises of all time, Fallout Shelter: The Experiment is a new reality competition series that invites everyday participants to test their aptitude for the apocalypse in Vault-Tec's state-of-the-art…",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/96435/fallout-shelter-the-experiment",
    "confirmed_nl": false
   },
@@ -1517,6 +1689,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1613282.jpg",
+   "about": "Bloodaxe is an epic historical drama that chronicles the rise of one of history's most famous Viking warriors, Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/83084/bloodaxe",
    "confirmed_nl": false
   },
@@ -1535,6 +1709,8 @@
    ],
    "rating": null,
    "poster": null,
+   "about": "Travis \"Trav\" Porter endeavors to follow in the footsteps of his grandfather, a legendary barber, at the iconic Calvin's barbershop in Chicago.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/91117/barbershop",
    "confirmed_nl": false
   },
@@ -1553,6 +1729,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645944.jpg",
+   "about": "Based on the New York Times bestseller, Red, White & Royal Blue centers around Alex, the president's son, and Britain's Prince Henry whose long-running feud threatens to drive a wedge in U.S./British relations.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/96599/red-white-royal-blue",
    "confirmed_nl": false
   },
@@ -1570,6 +1748,8 @@
    ],
    "rating": 6.2,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1420131.jpg",
+   "about": "Overcompensating is a college-set ensemble comedy about the chaotic journey of Benny, a closeted former football player and homecoming king, as he becomes fast friends with Carmen, an outsider on a mission to fit in at all costs.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/74993/overcompensating",
    "confirmed_nl": false
   },
@@ -1589,6 +1769,8 @@
    ],
    "rating": 8,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/618/1545777.jpg",
+   "about": "Based on the eponymous comic book, Invincible revolves around Mark Grayson, a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his 17th birthday, Mark begins to develop powers of his own and enters into his father's tutelage.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/37196/invincible",
    "confirmed_nl": false
   },
@@ -1607,6 +1789,8 @@
    ],
    "rating": 7.4,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/577/1444183.jpg",
+   "about": "Detective Renée Ballard is tasked with running the LAPD's new cold case division—a poorly funded, all-volunteer unit with the largest case load in the city. Ballard approaches these frozen-in-time cases with empathy and determination.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/83270/ballard",
    "confirmed_nl": false
   },
@@ -1626,6 +1810,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639712.jpg",
+   "about": "A twisted murder mystery about the origins of Vought in the 1950s, the early exploits of Soldier Boy, and the diabolical maneuvers of a Supe known to fans as Stormfront, who was then going by the name Clara Vought.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/78642/vought-rising",
    "confirmed_nl": false
   },
@@ -1644,6 +1830,8 @@
    ],
    "rating": 7.5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1496655.jpg",
+   "about": "The Mighty Nein follows a group of fugitives and outcasts, bound by secrets and scars. But when a powerful arcane relic known as \"The Beacon\" falls into dangerous hands, they must learn to work together to save the realm and stop reality itself from unraveling.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/86172/the-mighty-nein",
    "confirmed_nl": false
   },
@@ -1662,6 +1850,8 @@
    ],
    "rating": 7.5,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/624/1562439.jpg",
+   "about": "Off Campus follows the unlikely romance between wry, hockey-hating music major Hannah Wells and Briar U's womanizing star center Garrett Graham as they strike a deal to help each other out. But will their deal unfold as expected?",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/79932/off-campus",
    "confirmed_nl": false
   },
@@ -1679,6 +1869,8 @@
    ],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/572/1432057.jpg",
+   "about": "The Academy of Country Music Awards , also known as the ACM Awards, were first held in 1966, honoring the industry's accomplishments during the previous year.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/6759/academy-of-country-music-awards",
    "confirmed_nl": false
   },
@@ -1694,6 +1886,8 @@
    "genres": [],
    "rating": null,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641899.jpg",
+   "about": "Sold by envious brothers, Joseph overcomes adversity to become Egypt's second-in-command. When his brothers reenter his life, he faces his greatest challenge.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/86508/joseph-of-egypt",
    "confirmed_nl": false
   },
@@ -1709,6 +1903,8 @@
    "genres": [],
    "rating": 6.9,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1603520.jpg",
+   "about": "The Emmy Awards also known as the Primetime Emmy Awards is an American accolade bestowed by the Academy of Television Arts & Sciences in recognition of excellence in American prime time television programming.",
+   "about_language": "en",
    "link": "https://www.tvmaze.com/shows/6755/the-emmy-awards",
    "confirmed_nl": false
   }

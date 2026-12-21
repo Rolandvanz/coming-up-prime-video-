@@ -14,7 +14,7 @@ ITEM = """<li class="item"><div class="image"><a href="{href}"><div>Film</div><i
 <div class="rating"><span title="3.769 stemmen"><img src="/imdb.png" alt="IMDb"> 5.1</span></div>
 <div class="item-content"><h4><a class="title" href="{href}">{title}</a></h4>
 <div><a href="/zoek?genre=1">komedie</a> • <a href="/zoek?q=x">Tyler Conklin</a></div><div>{extra}</div></div>
-<div class="sub"><a href="{href}/online-kijken">Kijk op Prime Video</a> • Een lang verhaal.</div></li>"""
+<div class="sub"><a href="{href}/online-kijken">Kijk op Prime Video</a> • Drie vrienden gaan op een spaweekend dat uit de hand loopt.</div></li>"""
 
 
 def page(*items):
@@ -48,6 +48,12 @@ class FilmVandaagTest(unittest.TestCase):
         self.assertEqual(film["genres"], ["komedie"])
         self.assertIn("/film/123", film["poster"])
         self.assertTrue(film["premiere"])
+        self.assertEqual(film["about"], "Drie vrienden gaan op een spaweekend dat uit de hand loopt.")
+
+    def test_long_text_is_cut_after_a_sentence(self):
+        self.assertEqual(update.shorten("Word " * 20 + "end. " + "more " * 80), "Word " * 20 + "end.")
+        self.assertLessEqual(len(update.shorten("word " * 200)), 301)
+        self.assertIsNone(update.shorten(""))
 
     def test_series_premieres(self):
         cases = {
@@ -93,12 +99,13 @@ class BackupSourcesTest(unittest.TestCase):
     def test_tvmaze(self):
         def episode(name, number=1, season=1, channel="Prime Video", country=None):
             return {"airdate": "2027-03-01", "season": season, "number": number, "_embedded": {"show": {
-                "id": 9, "name": name, "url": "https://www.tvmaze.com/shows/9",
+                "id": 9, "name": name, "summary": "<p><b>Tom</b> &amp; Jo.</p>", "url": "https://www.tvmaze.com/shows/9",
                 "webChannel": {"name": channel, "country": country}}}}
         found = update.parse_tvmaze([
             episode("Start"), episode("Late", number=2), episode("Yearly", season=2027),
             episode("Other", channel="Netflix"), episode("Abroad", country={"code": "IN"})])
         self.assertEqual([(t["title"], t["season"]) for t in found], [("Start", 1), ("Yearly", None)])
+        self.assertEqual(found[0]["about"], "Tom & Jo.")
 
 
 class UpdateTest(unittest.TestCase):
@@ -117,6 +124,12 @@ class UpdateTest(unittest.TestCase):
         self.assertEqual(names(result), ["Dutch 1", "Early", "Dutch 2", "Later"])
         self.assertEqual(names(run({}, filmvandaag=fails, wikipedia=self.good["wikipedia"])),
                          ["Dutch 1", "Early", "Later"])
+
+    def test_details_are_remembered(self):
+        full = title("Show", "2026-12-21", "filmvandaag", season=2, about="A story.")
+        short = title("Show", "2026-12-21", "filmvandaag")
+        result = run(run({}, filmvandaag=lambda today: [full]), filmvandaag=lambda today: [short])
+        self.assertEqual((result["titles"][0]["season"], result["titles"][0]["about"]), (2, "A story."))
 
     def test_everything_down_keeps_the_list(self):
         old = run({}, **self.good)
