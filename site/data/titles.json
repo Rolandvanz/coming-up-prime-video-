@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-21T19:58:46+00:00",
+ "checked": "2026-12-21T20:36:01+00:00",
+ "updated_by_source": {
+  "filmvandaag": "2026-12-21T20:36:01+00:00",
+  "tvmaze": "2026-12-21T20:36:01+00:00",
+  "wikipedia": "2026-12-21T20:36:01+00:00"
+ },
  "titles": [
   {
+   "source": "filmvandaag",
+   "id": "serie/19263",
+   "title": "IRL Inn",
+   "type": "series",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19263.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19263-irl-inn",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/136107",
+   "title": "Ittu Si Baat",
+   "type": "film",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/136000/136107.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/136107-ittu-si-baat",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157676",
+   "title": "Sidelined 3: End Game",
+   "type": "film",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "romantiek"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157676.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/157676-sidelined-3-end-game",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157677",
+   "title": "Tumhare Hum Kaun Hai: A Love Arranged Story",
+   "type": "film",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "drama"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157677.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/157677-tumhare-hum-kaun-hai-a-love-arranged-story",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
    "id": "serie/14920",
    "title": "Beast Games",
    "type": "series",
@@ -19,6 +92,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/16374",
    "title": "Beauty and the Geek",
    "type": "series",
@@ -35,6 +109,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -52,6 +127,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "film/149241",
    "title": "Spa Weekend",
    "type": "film",
@@ -68,6 +144,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -85,6 +162,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/16340",
    "title": "One Night in Idaho: The College Murders",
    "type": "series",
@@ -102,6 +180,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/14920",
    "title": "Beast Games",
    "type": "series",
@@ -119,6 +198,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "film/148377",
    "title": "Motor City",
    "type": "film",
@@ -136,22 +216,7 @@
    "confirmed_nl": true
   },
   {
-   "id": "tvmaze/66251",
-   "title": "LOL: Qui rira le dernier?",
-   "type": "series",
-   "date": "2027-01-01",
-   "season": 5,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "comedy"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/552/1382179.jpg",
-   "link": "https://www.tvmaze.com/shows/66251/lol-qui-rira-le-dernier",
-   "confirmed_nl": false
-  },
-  {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -169,6 +234,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -186,6 +252,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/14920",
    "title": "Beast Games",
    "type": "series",
@@ -203,6 +270,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "film/152436",
    "title": "You Deserve Each Other",
    "type": "film",
@@ -220,6 +288,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/16864",
    "title": "Baywatch",
    "type": "series",
@@ -237,6 +306,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19118",
    "title": "Kaleb Off the Farm",
    "type": "series",
@@ -254,6 +324,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -271,6 +342,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -288,6 +360,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/14920",
    "title": "Beast Games",
    "type": "series",
@@ -305,6 +378,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/18873",
    "title": "Criminal",
    "type": "series",
@@ -322,6 +396,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19135",
    "title": "Fallout Shelter: The Experiment",
    "type": "series",
@@ -339,6 +414,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19233",
    "title": "Onze Osso",
    "type": "series",
@@ -355,6 +431,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "film/155568",
    "title": "Tempête",
    "type": "film",
@@ -372,6 +449,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
@@ -389,6 +467,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "film/145354",
    "title": "Our Fault: London",
    "type": "film",
@@ -406,6 +485,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/16983",
    "title": "Bloodaxe",
    "type": "series",
@@ -423,6 +503,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/15172",
    "title": "Megan: Een Bewogen Jaar",
    "type": "series",
@@ -439,6 +520,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "serie/11150",
    "title": "LOL: Last One Laughing Nederland",
    "type": "series",
@@ -455,6 +537,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "filmvandaag",
    "id": "film/147787",
    "title": "How to Rob a Bank",
    "type": "film",
@@ -472,6 +555,7 @@
    "confirmed_nl": true
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/91117",
    "title": "Barbershop",
    "type": "series",
@@ -489,6 +573,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/96599",
    "title": "Red, White & Royal Blue",
    "type": "series",
@@ -506,6 +591,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/37196",
    "title": "Invincible",
    "type": "series",
@@ -524,6 +610,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/74993",
    "title": "Overcompensating",
    "type": "series",
@@ -540,6 +627,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/83270",
    "title": "Ballard",
    "type": "series",
@@ -557,6 +645,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/78642",
    "title": "Vought Rising",
    "type": "series",
@@ -575,6 +664,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/86172",
    "title": "The Mighty Nein",
    "type": "series",
@@ -592,6 +682,22 @@
    "confirmed_nl": false
   },
   {
+   "source": "wikipedia",
+   "id": "wikipedia/roadhouse2",
+   "title": "Road House 2",
+   "type": "film",
+   "date": "2027-03-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/79932",
    "title": "Off Campus",
    "type": "series",
@@ -609,6 +715,22 @@
    "confirmed_nl": false
   },
   {
+   "source": "wikipedia",
+   "id": "wikipedia/voltron",
+   "title": "Voltron",
+   "type": "film",
+   "date": "2027-05-05",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/6759",
    "title": "Academy of Country Music Awards",
    "type": "series",
@@ -625,6 +747,7 @@
    "confirmed_nl": false
   },
   {
+   "source": "tvmaze",
    "id": "tvmaze/86508",
    "title": "Joseph of Egypt",
    "type": "series",
@@ -639,6 +762,943 @@
    "confirmed_nl": false
   },
   {
+   "source": "wikipedia",
+   "id": "wikipedia/thesummeriturnedprettythemovie",
+   "title": "The Summer I Turned Pretty: The Movie",
+   "type": "film",
+   "date": "2027-06-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/6755",
+   "title": "The Emmy Awards",
+   "type": "series",
+   "date": "2027-09-19",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": 6.9,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1603520.jpg",
+   "link": "https://www.tvmaze.com/shows/6755/the-emmy-awards",
+   "confirmed_nl": false
+  }
+ ],
+ "all_titles": [
+  {
+   "source": "filmvandaag",
+   "id": "serie/14920",
+   "title": "Beast Games",
+   "type": "series",
+   "date": "2026-12-23",
+   "season": 3,
+   "episodes": "4 and 5",
+   "premiere": false,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16374",
+   "title": "Beauty and the Geek",
+   "type": "series",
+   "date": "2026-12-24",
+   "season": 2,
+   "episodes": "8",
+   "premiere": false,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2026-12-26",
+   "season": 1,
+   "episodes": "7",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/149241",
+   "title": "Spa Weekend",
+   "type": "film",
+   "date": "2026-12-27",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 5.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2026-12-27",
+   "season": 1,
+   "episodes": "8",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16340",
+   "title": "One Night in Idaho: The College Murders",
+   "type": "series",
+   "date": "2026-12-28",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire",
+    "misdaad"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/148377",
+   "title": "Motor City",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
+   "link": "https://www.filmvandaag.nl/film/148377-motor-city",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/14920",
+   "title": "Beast Games",
+   "type": "series",
+   "date": "2026-12-30",
+   "season": 3,
+   "episodes": "6 and 7",
+   "premiere": false,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2027-01-02",
+   "season": 1,
+   "episodes": "9",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2027-01-03",
+   "season": 1,
+   "episodes": "10",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/152436",
+   "title": "You Deserve Each Other",
+   "type": "film",
+   "date": "2027-01-06",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/covers/original/152000/152436.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/152436-you-deserve-each-other",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/14920",
+   "title": "Beast Games",
+   "type": "series",
+   "date": "2027-01-06",
+   "season": 3,
+   "episodes": "8 and 9",
+   "premiere": false,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16864",
+   "title": "Baywatch",
+   "type": "series",
+   "date": "2027-01-07",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16864.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/serie/16864-baywatch",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19118",
+   "title": "Kaleb Off the Farm",
+   "type": "series",
+   "date": "2027-01-08",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire",
+    "reality"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19118.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19118-kaleb-off-the-farm",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2027-01-09",
+   "season": 1,
+   "episodes": "11",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2027-01-10",
+   "season": 1,
+   "episodes": "12 and 13",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/14920",
+   "title": "Beast Games",
+   "type": "series",
+   "date": "2027-01-13",
+   "season": 3,
+   "episodes": "10",
+   "premiere": false,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/18873",
+   "title": "Criminal",
+   "type": "series",
+   "date": "2027-01-13",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/18000/18873.jpg?v=3&width=240",
+   "link": "https://www.filmvandaag.nl/serie/18873-criminal",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19135",
+   "title": "Fallout Shelter: The Experiment",
+   "type": "series",
+   "date": "2027-01-13",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19135.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19135-fallout-shelter-the-experiment",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19233",
+   "title": "Onze Osso",
+   "type": "series",
+   "date": "2027-01-14",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/covers/no-cover/original.jpg?width=240",
+   "link": "https://www.filmvandaag.nl/serie/19233-onze-osso",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/155568",
+   "title": "Tempête",
+   "type": "film",
+   "date": "2027-01-15",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "romantiek"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/covers/original/155000/155568.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/155568-tempete",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2027-01-17",
+   "season": 1,
+   "episodes": "14",
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/145354",
+   "title": "Our Fault: London",
+   "type": "film",
+   "date": "2027-01-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/covers/original/145000/145354.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/film/145354-our-fault-london",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16983",
+   "title": "Bloodaxe",
+   "type": "series",
+   "date": "2027-01-27",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16983.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/16983-bloodaxe",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/15172",
+   "title": "Megan: Een Bewogen Jaar",
+   "type": "series",
+   "date": "2027-01-27",
+   "season": 3,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "reality"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/15000/15172.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/15172-megan-een-bewogen-jaar",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/11150",
+   "title": "LOL: Last One Laughing Nederland",
+   "type": "series",
+   "date": "2027-01-28",
+   "season": 5,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/11000/11150.jpg?v=2&width=240",
+   "link": "https://www.filmvandaag.nl/serie/11150-lol-last-one-laughing-nederland",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/147787",
+   "title": "How to Rob a Bank",
+   "type": "film",
+   "date": "2027-01-29",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "komedie"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/147000/147787.jpg?v=6&width=240",
+   "link": "https://www.filmvandaag.nl/film/147787-how-to-rob-a-bank",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/136107",
+   "title": "Ittu Si Baat",
+   "type": "film",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/136000/136107.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/136107-ittu-si-baat",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157676",
+   "title": "Sidelined 3: End Game",
+   "type": "film",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "romantiek"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157676.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/157676-sidelined-3-end-game",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157677",
+   "title": "Tumhare Hum Kaun Hai: A Love Arranged Story",
+   "type": "film",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "drama"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157677.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/film/157677-tumhare-hum-kaun-hai-a-love-arranged-story",
+   "confirmed_nl": true
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19263",
+   "title": "IRL Inn",
+   "type": "series",
+   "date": "2026-12-21",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19263.jpg?v=1&width=240",
+   "link": "https://www.filmvandaag.nl/serie/19263-irl-inn",
+   "confirmed_nl": true
+  },
+  {
+   "source": "wikipedia",
+   "id": "wikipedia/youdeserveeachother",
+   "title": "You Deserve Each Other",
+   "type": "film",
+   "date": "2027-01-06",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "wikipedia",
+   "id": "wikipedia/storm",
+   "title": "Storm",
+   "type": "film",
+   "date": "2027-01-15",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "wikipedia",
+   "id": "wikipedia/roadhouse2",
+   "title": "Road House 2",
+   "type": "film",
+   "date": "2027-03-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "wikipedia",
+   "id": "wikipedia/voltron",
+   "title": "Voltron",
+   "type": "film",
+   "date": "2027-05-05",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "wikipedia",
+   "id": "wikipedia/thesummeriturnedprettythemovie",
+   "title": "The Summer I Turned Pretty: The Movie",
+   "type": "film",
+   "date": "2027-06-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": null,
+   "link": "https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/85351",
+   "title": "One Night in Idaho: The College Murders",
+   "type": "series",
+   "date": "2026-12-28",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "crime",
+    "history"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/578/1445067.jpg",
+   "link": "https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/66251",
+   "title": "LOL: Qui rira le dernier?",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": 5,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "comedy"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/552/1382179.jpg",
+   "link": "https://www.tvmaze.com/shows/66251/lol-qui-rira-le-dernier",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/95427",
+   "title": "Kaleb Off The Farm",
+   "type": "series",
+   "date": "2027-01-08",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645382.jpg",
+   "link": "https://www.tvmaze.com/shows/95427/kaleb-off-the-farm",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/73877",
+   "title": "Criminal",
+   "type": "series",
+   "date": "2027-01-13",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634883.jpg",
+   "link": "https://www.tvmaze.com/shows/73877/criminal",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96435",
+   "title": "Fallout Shelter: The Experiment",
+   "type": "series",
+   "date": "2027-01-13",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sports"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644166.jpg",
+   "link": "https://www.tvmaze.com/shows/96435/fallout-shelter-the-experiment",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/83084",
+   "title": "Bloodaxe",
+   "type": "series",
+   "date": "2027-01-20",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "action",
+    "history"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1613282.jpg",
+   "link": "https://www.tvmaze.com/shows/83084/bloodaxe",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/91117",
+   "title": "Barbershop",
+   "type": "series",
+   "date": "2027-02-10",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "comedy"
+   ],
+   "rating": null,
+   "poster": null,
+   "link": "https://www.tvmaze.com/shows/91117/barbershop",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96599",
+   "title": "Red, White & Royal Blue",
+   "type": "series",
+   "date": "2027-02-10",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645944.jpg",
+   "link": "https://www.tvmaze.com/shows/96599/red-white-royal-blue",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/74993",
+   "title": "Overcompensating",
+   "type": "series",
+   "date": "2027-02-17",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "comedy"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/568/1420131.jpg",
+   "link": "https://www.tvmaze.com/shows/74993/overcompensating",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/37196",
+   "title": "Invincible",
+   "type": "series",
+   "date": "2027-02-17",
+   "season": 5,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "action",
+    "science-fiction"
+   ],
+   "rating": 8,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/618/1545777.jpg",
+   "link": "https://www.tvmaze.com/shows/37196/invincible",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/83270",
+   "title": "Ballard",
+   "type": "series",
+   "date": "2027-02-24",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "crime"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/577/1444183.jpg",
+   "link": "https://www.tvmaze.com/shows/83270/ballard",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/78642",
+   "title": "Vought Rising",
+   "type": "series",
+   "date": "2027-03-03",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "action",
+    "science-fiction",
+    "mystery"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639712.jpg",
+   "link": "https://www.tvmaze.com/shows/78642/vought-rising",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/86172",
+   "title": "The Mighty Nein",
+   "type": "series",
+   "date": "2027-03-24",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "action",
+    "adult"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1496655.jpg",
+   "link": "https://www.tvmaze.com/shows/86172/the-mighty-nein",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/79932",
+   "title": "Off Campus",
+   "type": "series",
+   "date": "2027-04-28",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/624/1562439.jpg",
+   "link": "https://www.tvmaze.com/shows/79932/off-campus",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/6759",
+   "title": "Academy of Country Music Awards",
+   "type": "series",
+   "date": "2027-05-16",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "music"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/572/1432057.jpg",
+   "link": "https://www.tvmaze.com/shows/6759/academy-of-country-music-awards",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/86508",
+   "title": "Joseph of Egypt",
+   "type": "series",
+   "date": "2027-05-23",
+   "season": 1,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641899.jpg",
+   "link": "https://www.tvmaze.com/shows/86508/joseph-of-egypt",
+   "confirmed_nl": false
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/6755",
    "title": "The Emmy Awards",
    "type": "series",

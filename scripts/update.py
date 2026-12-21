@@ -1,59 +1,170 @@
 """Collect upcoming Prime Video titles and write site/data/titles.json.
 
-Sources:
-  1. FilmVandaag.nl: dates for Prime Video in the Netherlands (required).
-  2. TVmaze: new seasons further ahead, worldwide dates (optional extra).
+Sources, most trusted first:
+  1. FilmVandaag.nl: dates for the Netherlands.
+  2. Wikipedia: worldwide dates of Prime Video films.
+  3. TVmaze: worldwide dates of Prime Video series.
 
-If FilmVandaag cannot be read, the old file is kept and the script fails,
-so GitHub reports the failed run.
+Every source may fail. Then its titles from the last good day are kept, and
+the other sources still update. Only Python itself is needed, no packages.
 """
 
 import json
 import re
 import sys
+import time
+import unicodedata
+import urllib.error
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
-from bs4 import BeautifulSoup
-
-BASE_URL = "https://www.filmvandaag.nl"
-NL_URL = BASE_URL + "/video-on-demand/amazon-prime-video/binnenkort-op-amazon-prime-video"
-TVMAZE_URL = "https://api.tvmaze.com/schedule/full"
 OUTPUT = Path(__file__).resolve().parent.parent / "site" / "data" / "titles.json"
 
-MONTHS = {
-    name: number
-    for number, name in enumerate(
-        "januari februari maart april mei juni juli augustus "
-        "september oktober november december".split(),
-        start=1,
-    )
-}
+NL_SITE = "https://www.filmvandaag.nl"
+NL_PRIME = NL_SITE + "/video-on-demand/amazon-prime-video/"
+WIKIPEDIA_PAGE = "List_of_Amazon_Prime_Video_original_films"
+WIKIPEDIA_URL = ("https://en.wikipedia.org/w/api.php?action=parse&prop=text&format=json"
+                 "&formatversion=2&redirects=1&page=" + WIKIPEDIA_PAGE)
+TVMAZE_URL = "https://api.tvmaze.com/schedule/full"
+
+DUTCH_MONTHS = ("januari februari maart april mei juni juli augustus "
+                "september oktober november december").split()
+ENGLISH_MONTHS = ("january february march april may june july august "
+                  "september october november december").split()
+
+# FilmVandaag looks about five weeks ahead. Inside that period it is complete.
+NL_PERIOD = timedelta(days=35)
+
+# One title in the list has less text than this. It stops the last title from
+# swallowing the bottom of the page.
+ITEM_LENGTH = 800
 
 
-def fetch(url):
+# ---------- helpers ----------
+
+def fetch(url, tries=4):
+    """Download a page. Wait and try again when the site is busy."""
     request = urllib.request.Request(url, headers={"User-Agent": "coming-up-tracker/1.0"})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return response.read().decode("utf-8")
-
-
-def parse_dutch_date(text):
-    match = re.search(r"(\d{1,2}) ([a-z]+) (\d{4})", text.lower())
-    if not match or match[2] not in MONTHS:
-        return None
-    return date(int(match[3]), MONTHS[match[2]], int(match[1]))
+    for attempt in range(1, tries + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return response.read().decode("utf-8")
+        except (urllib.error.URLError, TimeoutError) as error:
+            gone = isinstance(error, urllib.error.HTTPError) and error.code in (401, 403, 404, 410)
+            if gone or attempt == tries:
+                raise
+            time.sleep(5 * attempt)
 
 
 def clean(text):
     return re.sub(r"\s+", " ", text.replace("\u2060", "")).strip()
 
 
+def name_key(name):
+    """'Tempête!' and 'tempete' give the same key."""
+    plain = unicodedata.normalize("NFKD", name.casefold())
+    return "".join(c for c in plain if c.isalnum())
+
+
+def make_date(year, month, day):
+    try:
+        return date(int(year), int(month), int(day))
+    except ValueError:
+        return None
+
+
+def find_date(text):
+    """Find a full date in Dutch, English or number style."""
+    text = text.lower()
+    if m := re.search(r"\b(\d{4})-(\d\d)-(\d\d)\b", text):
+        return make_date(m[1], m[2], m[3])
+    if m := re.search(r"\b(\d{1,2})[-/](\d{1,2})[-/](\d{4})\b", text):
+        return make_date(m[3], m[2], m[1])
+    if (m := re.search(r"\b(\d{1,2}) ([a-z]+) (\d{4})\b", text)) and m[2] in DUTCH_MONTHS:
+        return make_date(m[3], DUTCH_MONTHS.index(m[2]) + 1, m[1])
+    if (m := re.search(r"\b([a-z]+) (\d{1,2}), (\d{4})\b", text)) and m[1] in ENGLISH_MONTHS:
+        return make_date(m[3], ENGLISH_MONTHS.index(m[1]) + 1, m[2])
+    return None
+
+
+def make_title(source, **values):
+    title = {
+        "source": source, "id": None, "title": None, "type": None, "date": None,
+        "season": None, "episodes": None, "premiere": True, "genres": [],
+        "rating": None, "poster": None, "link": None, "confirmed_nl": False,
+    }
+    title.update(values)
+    return title
+
+
+# ---------- FilmVandaag ----------
+
+class PageReader(HTMLParser):
+    """Turn a page into a flat list of texts, links and images.
+
+    The look of the page (boxes, class names, headings) is ignored on
+    purpose, so a new design does not break the reader.
+    """
+
+    def __init__(self, html):
+        super().__init__()
+        self.parts = []  # (kind, text, address)
+        self.link = None
+        self.link_text = ""
+        self.hidden = 0
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag in ("script", "style"):
+            self.hidden += 1
+        elif tag == "a":
+            self.end_link()
+            self.link = attrs.get("href") or ""
+            self.parts.append(("open", "", self.link))
+        elif tag == "img":
+            address = attrs.get("src") or attrs.get("data-src") or ""
+            self.parts.append(("image", clean(attrs.get("alt") or ""), address))
+        elif tag == "time" and attrs.get("datetime"):
+            self.parts.append(("text", attrs["datetime"], ""))
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style"):
+            self.hidden = max(0, self.hidden - 1)
+        elif tag == "a":
+            self.end_link()
+
+    def handle_data(self, data):
+        if self.hidden:
+            return
+        if self.link is not None:
+            self.link_text += data
+        elif clean(data):
+            self.parts.append(("text", clean(data), ""))
+
+    def end_link(self):
+        if self.link is not None:
+            self.parts.append(("link", clean(self.link_text), self.link))
+        self.link, self.link_text = None, ""
+
+
+def title_path(address):
+    """'/film/149241-spa-weekend/online-kijken' gives ('film', '149241', 'spa-weekend')."""
+    parts = urlsplit(address)
+    if parts.netloc and not parts.netloc.endswith("filmvandaag.nl"):
+        return None
+    match = re.match(r"/(film|serie)/(\d+)-([^/]+)", parts.path)
+    return match.groups() if match else None
+
+
 def parse_season(text):
     """Return (season, episodes) from e.g. 'Seizoen 3, aflevering 4 en 5'."""
-    match = re.search(r"Seizoen (\d+)(?:, aflevering(?:en)? ([\d ,ent/m\-–]*\d))?", text)
+    match = re.search(r"Seizoen (\d+)(?:,? afl(?:evering(?:en)?|\.) ([\d ,ent/m\-–]*\d))?", text, re.I)
     if not match:
         return None, None
     episodes = match[2]
@@ -72,44 +183,136 @@ def is_premiere(kind, season, episodes, marked_new):
 
 
 def parse_filmvandaag(html):
-    soup = BeautifulSoup(html, "html.parser")
-    titles = []
-    for heading in soup.select("h3.is-list-heading"):
-        day = parse_dutch_date(heading.get_text())
-        items = heading.find_next_sibling("ul")
-        if day is None or items is None:
+    """Read top to bottom: a date, then the titles that belong to that date."""
+    groups = []
+    day = group = None
+    for kind, text, address in PageReader(html).parts:
+        if kind == "text" and len(text) <= 60 and (found := find_date(text)):
+            day, group = found, None
             continue
-        for item in items.select("li.item"):
-            link = item.select_one("a.title")
-            if link is None:
-                continue
-            name = re.sub(r"\s*\(\d{4}[^)]*\)$", "", clean(link.get_text()))
-            kind = "film" if "is-movie" in item.get("class", []) else "series"
-            content = clean(item.select_one(".item-content").get_text(" "))
-            season, episodes = parse_season(content)
-            rating_box = item.select_one(".rating span")
-            rating = re.search(r"\d+[.,]\d", rating_box.get_text()) if rating_box else None
-            poster = item.select_one(".image img")
-            path = link["href"].split("?")[0]
-            titles.append({
-                "id": path.strip("/").split("-")[0],
-                "title": name,
-                "type": kind,
-                "date": day.isoformat(),
-                "season": season,
-                "episodes": episodes,
-                "premiere": is_premiere(kind, season, episodes, "Nieuw!" in content),
-                "genres": [clean(a.get_text()) for a in item.select('.item-content a[href*="/zoek"]')
-                           if clean(a.get_text()).islower()],
-                "rating": float(rating[0].replace(",", ".")) if rating else None,
-                "poster": urljoin(BASE_URL, poster["src"]) if poster and poster.get("src") else None,
-                "link": BASE_URL + path,
-                "confirmed_nl": True,
-            })
+        path = title_path(address) if kind in ("open", "link") else None
+        if path and day and (group is None or group["path"] != path):
+            group = {"path": path, "day": day, "parts": [], "length": 0}
+            groups.append(group)
+        if group and group["length"] < ITEM_LENGTH:
+            group["parts"].append((kind, text, address))
+            group["length"] += len(text)
+    return [title for group in groups if (title := read_group(**group))]
+
+
+def read_group(path, day, parts, length):
+    # Items in the list say where to watch. Loose tips beside the list do not.
+    if not any("Prime Video" in text for _, text, _ in parts):
+        return None
+    section, number, slug = path
+    name = None
+    for kind, text, address in parts:
+        if kind != "link" or title_path(address) != path:
+            continue
+        without_year = re.sub(r"\s*\(\d{4}[^)]*\)$", "", text)
+        if without_year and (without_year != text or name_key(without_year) == name_key(slug)):
+            name = without_year
+            break
+    if name is None:
+        return None  # a loose link, not an item in the list
+
+    kind = "film" if section == "film" else "series"
+    season, episodes = None, None
+    if kind == "series":
+        season, episodes = parse_season(" ".join(text for _, text, _ in parts))
+    ratings = [text for part, text, _ in parts
+               if part == "text" and re.fullmatch(r"(10|\d)[.,]\d", text)]
+    # The poster has the number of the title in its address, or its name as text.
+    posters = [address for part, text, address in parts
+               if part == "image" and address and (number in address or text.startswith(name))]
+    return make_title(
+        "filmvandaag",
+        id=f"{section}/{number}",
+        title=name,
+        type=kind,
+        date=day.isoformat(),
+        season=season,
+        episodes=episodes,
+        premiere=is_premiere(kind, season, episodes, any("Nieuw!" in text for _, text, _ in parts)),
+        genres=[text for part, text, address in parts
+                if part == "link" and "/zoek" in address and text.islower()],
+        rating=float(ratings[0].replace(",", ".")) if ratings else None,
+        poster=urljoin(NL_SITE, posters[0]) if posters else None,
+        link=f"{NL_SITE}/{section}/{number}-{slug}",
+        confirmed_nl=True,
+    )
+
+
+def load_filmvandaag(today):
+    """Three pages have the same kind of list, so one may disappear."""
+    next_month = (today.replace(day=1) + timedelta(days=32))
+    pages = ["binnenkort-op-amazon-prime-video", f"{today:%m-%Y}", f"{next_month:%m-%Y}"]
+    found = {}
+    for page in pages:
+        try:
+            titles = parse_filmvandaag(fetch(NL_PRIME + page))
+        except Exception as error:
+            print(f"::warning::FilmVandaag page {page} skipped: {error}")
+            continue
+        for title in titles:
+            found.setdefault((title["id"], title["date"]), title)
+    return list(found.values())
+
+
+# ---------- Wikipedia ----------
+
+class TableReader(HTMLParser):
+    """Collect the text of every table row."""
+
+    def __init__(self, html):
+        super().__init__()
+        self.rows = []
+        self.in_cell = False
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.rows.append([])
+            self.in_cell = False
+        elif tag in ("td", "th") and self.rows:
+            self.rows[-1].append("")
+            self.in_cell = True
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th", "tr", "table"):
+            self.in_cell = False
+
+    def handle_data(self, data):
+        if self.in_cell:
+            self.rows[-1][-1] += data
+
+
+def parse_wikipedia(html):
+    titles = []
+    for row in TableReader(html).rows:
+        cells = [clean(re.sub(r"\[[^\]]*\]", "", cell)) for cell in row]
+        day = next((found for cell in cells[1:] if (found := find_date(cell))), None)
+        if day is None or not cells[0]:
+            continue
+        titles.append(make_title(
+            "wikipedia",
+            id=f"wikipedia/{name_key(cells[0])}",
+            title=cells[0],
+            type="film",
+            date=day.isoformat(),
+            link="https://en.wikipedia.org/wiki/" + WIKIPEDIA_PAGE,
+        ))
     return titles
 
 
-def parse_tvmaze(episodes, today):
+def load_wikipedia(today):
+    return parse_wikipedia(json.loads(fetch(WIKIPEDIA_URL))["parse"]["text"])
+
+
+# ---------- TVmaze ----------
+
+def parse_tvmaze(episodes):
     """Keep season starts on the worldwide Prime Video channel."""
     titles = []
     for episode in episodes:
@@ -117,58 +320,103 @@ def parse_tvmaze(episodes, today):
         channel = show.get("webChannel") or {}
         if channel.get("name") != "Prime Video" or channel.get("country"):
             continue
-        if episode.get("number") != 1 or (episode.get("airdate") or "") < today.isoformat():
+        if episode.get("number") != 1 or not episode.get("airdate"):
             continue
         season = episode.get("season")
         if season and season > 1900:  # yearly shows use the year as season
             season = None
-        titles.append({
-            "id": f"tvmaze/{show['id']}",
-            "title": show["name"],
-            "type": "series",
-            "date": episode["airdate"],
-            "season": season,
-            "episodes": None,
-            "premiere": True,
-            "genres": [genre.lower() for genre in show.get("genres", [])],
-            "rating": (show.get("rating") or {}).get("average"),
-            "poster": (show.get("image") or {}).get("medium"),
-            "link": show["url"],
-            "confirmed_nl": False,
-        })
+        titles.append(make_title(
+            "tvmaze",
+            id=f"tvmaze/{show['id']}",
+            title=show["name"],
+            type="series",
+            date=episode["airdate"],
+            season=season,
+            genres=[genre.lower() for genre in show.get("genres", [])],
+            rating=(show.get("rating") or {}).get("average"),
+            poster=(show.get("image") or {}).get("medium"),
+            link=show["url"],
+        ))
     return titles
 
 
-def name_key(name):
-    return re.sub(r"[\W_]+", "", name.casefold())
+def load_tvmaze(today):
+    return parse_tvmaze(json.loads(fetch(TVMAZE_URL)))
 
 
-def merge(dutch, worldwide):
-    """The Dutch list wins. Add worldwide titles it does not have yet."""
-    known = {(name_key(t["title"]), t["season"]) for t in dutch}
-    extra = [t for t in worldwide if (name_key(t["title"]), t["season"]) not in known]
-    return sorted(dutch + extra, key=lambda t: (t["date"], t["title"]))
+# ---------- put it together ----------
+
+LOADERS = {
+    "filmvandaag": load_filmvandaag,
+    "wikipedia": load_wikipedia,
+    "tvmaze": load_tvmaze,
+}
+
+
+def refresh(name, load, old, today):
+    """Return (titles, worked). Keep the old titles when a source fails."""
+    kept = [t for t in old if t.get("source") == name and t["date"] >= today.isoformat()]
+    try:
+        titles = [t for t in load(today) if t["date"] >= today.isoformat()]
+    except Exception as error:
+        print(f"::warning::{name} failed, old titles kept: {error}")
+        return kept, False
+    # Far fewer titles than yesterday means the page is probably broken.
+    if not titles or len(titles) < len(kept) * 0.3:
+        print(f"::warning::{name} gave only {len(titles)} titles, {len(kept)} old titles kept.")
+        return kept, False
+    print(f"{name}: {len(titles)} titles.")
+    return titles, True
+
+
+def merge(found, dutch_ok, today):
+    """The Dutch dates win. Worldwide titles fill in what comes after them."""
+    result = list(found["filmvandaag"])
+    known = {(name_key(t["title"]), t["season"]) for t in result}
+    start = ""
+    if dutch_ok:
+        start = min(max(t["date"] for t in result), (today + NL_PERIOD).isoformat())
+    worldwide = [t for name, titles in found.items() if name != "filmvandaag" for t in titles]
+    for title in worldwide:
+        key = (name_key(title["title"]), title["season"])
+        if title["date"] > start and key not in known:
+            known.add(key)
+            result.append(title)
+    return sorted(result, key=lambda t: (t["date"], t["title"]))
+
+
+def update(old, loaders, now):
+    today = now.astimezone(ZoneInfo("Europe/Amsterdam")).date()
+    stamp = now.isoformat(timespec="seconds")
+    found, updated = {}, dict(old.get("updated_by_source", {}))
+    dutch_ok = False
+    # All titles of the last run are kept, also those the merge left out.
+    old_titles = old.get("all_titles", [])
+    for name, load in loaders.items():
+        found[name], worked = refresh(name, load, old_titles, today)
+        if worked:
+            updated[name] = stamp
+        if name == "filmvandaag":
+            dutch_ok = worked
+    return {
+        "checked": stamp,
+        "updated_by_source": updated,
+        "titles": merge(found, dutch_ok, today),
+        "all_titles": [t for name in loaders for t in found[name]],
+    }
 
 
 def main():
-    today = datetime.now(ZoneInfo("Europe/Amsterdam")).date()
-    dutch = [t for t in parse_filmvandaag(fetch(NL_URL)) if t["date"] >= today.isoformat()]
-    if not dutch:
-        sys.exit("No titles found on FilmVandaag. The page may have changed. Old list kept.")
-
     try:
-        worldwide = parse_tvmaze(json.loads(fetch(TVMAZE_URL)), today)
-    except Exception as error:  # the extra source must never stop the update
-        print(f"::warning::TVmaze skipped: {error}")
-        worldwide = []
-
-    titles = merge(dutch, worldwide)
+        old = json.loads(OUTPUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    new = update(old, LOADERS, datetime.now(timezone.utc))
+    if not new["titles"]:
+        sys.exit("No titles at all. The old file is kept.")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps({
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "titles": titles,
-    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"Saved {len(titles)} titles ({len(dutch)} from the Dutch list).")
+    OUTPUT.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"Saved {len(new['titles'])} titles.")
 
 
 if __name__ == "__main__":

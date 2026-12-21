@@ -186,15 +186,22 @@ function render() {
   }
 }
 
-function showUpdated(iso) {
-  const age = Math.floor((Date.now() - new Date(iso)) / DAY);
-  const day = new Intl.DateTimeFormat("en-GB", {
-    timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit",
-  }).format(new Date(iso));
-  updated.classList.toggle("old", age >= 3);
-  updated.textContent = age >= 3
-    ? `This list is ${age} days old. The automatic update may be broken.`
-    : `Updated ${day}`;
+const ageInDays = (iso) => (iso ? Math.floor((Date.now() - new Date(iso)) / DAY) : Infinity);
+
+function showUpdated(data) {
+  const dutch = data.updated_by_source.filmvandaag;
+  if (ageInDays(data.checked) >= 3) {
+    updated.textContent = `This list is ${ageInDays(data.checked)} days old. The automatic update has stopped.`;
+  } else if (ageInDays(dutch) >= 3) {
+    updated.textContent = "The Dutch dates are not updating now. New dates are worldwide dates.";
+  } else {
+    const day = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit",
+    }).format(new Date(dutch));
+    updated.textContent = `Updated ${day}`;
+    return;
+  }
+  updated.classList.add("old");
 }
 
 document.querySelectorAll("[data-filter]").forEach((button) => {
@@ -214,7 +221,7 @@ fetch("data/titles.json", { cache: "no-cache" })
   })
   .then((data) => {
     titles = data.titles;
-    showUpdated(data.updated);
+    showUpdated(data);
     render();
   })
   .catch(() => {
