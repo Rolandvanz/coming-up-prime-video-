@@ -40,6 +40,9 @@ ENGLISH_MONTHS = ("january february march april may june july august "
 # FilmVandaag looks about five weeks ahead. Inside that period it is complete.
 NL_PERIOD = timedelta(days=35)
 
+# Look again after this many days when there was no proof for the Netherlands.
+CHECK_AGAIN = 7
+
 # One title in the list has less text than this. It stops the last title from
 # swallowing the bottom of the page.
 ITEM_LENGTH = 800
@@ -108,7 +111,10 @@ def make_title(source, **values):
         "source": source, "id": None, "title": None, "type": None, "date": None,
         "season": None, "episodes": None, "premiere": True, "genres": [],
         "rating": None, "poster": None, "about": None, "about_language": "en",
-        "link": None, "confirmed_nl": False,
+        "link": None,
+        # "date": Dutch date known. "coming": comes to NL, Dutch date not known yet.
+        # None: no proof that it comes to NL.
+        "nl": None,
     }
     title.update(values)
     return title
@@ -257,7 +263,7 @@ def read_group(path, day, parts, length):
         about=shorten(about),
         about_language="nl",
         link=f"{NL_SITE}/{section}/{number}-{slug}",
-        confirmed_nl=True,
+        nl="date",
     )
 
 
@@ -275,6 +281,66 @@ def load_filmvandaag(today):
         for title in titles:
             found.setdefault((title["id"], title["date"]), title)
     return list(found.values())
+
+
+# ---------- proof that a worldwide title comes to the Netherlands ----------
+
+def find_pages(title, sitemap):
+    """Find the FilmVandaag pages with exactly this name, newest first."""
+    section = "film" if title["type"] == "film" else "serie"
+    pages = [(int(number), slug) for number, slug in re.findall(rf"/{section}/(\d+)-([^/<]+)/", sitemap)
+             if name_key(slug) == name_key(title["title"])]
+    return [f"{NL_SITE}/{section}/{number}-{slug}" for number, slug in sorted(set(pages), reverse=True)]
+
+
+def says_coming(title, page):
+    """Does this Dutch page say the title is coming to Prime Video?"""
+    text = clean(" ".join(text for _, text, _ in PageReader(page).parts))
+    if re.search(r"is (?:vanaf [\w ]{1,30} |binnenkort )te zien (?:op|bij|via) (?:Amazon )?Prime Video", text):
+        return True
+    # A new season comes to the place that has the older seasons.
+    return (title["season"] or 0) > 1 and re.search(r"Prime Video \(\d+ seizoen", text) is not None
+
+
+def check_title(title, sitemap):
+    """Return the address and poster of the Dutch page that gives proof, or None."""
+    last_part = "/online-kijken" if title["type"] == "film" else "/nieuw-seizoen"
+    for address in find_pages(title, sitemap)[:2]:
+        time.sleep(1)  # be polite to the site
+        page = fetch(address + last_part)
+        if says_coming(title, page):
+            number = re.search(r"/(\d+)-", address)[1]
+            poster = next((a for part, _, a in PageReader(page).parts
+                           if part == "image" and f"/{number}." in a), None)
+            return {"link": address, "poster": poster}
+    return None
+
+
+def add_proof(titles, proof, today):
+    """Mark worldwide titles that are coming to the Netherlands.
+
+    Answers are remembered in `proof`, so most days need no extra downloads.
+    """
+    proof = {t["id"]: proof[t["id"]] for t in titles if t["id"] in proof}
+    sitemaps = {}
+    try:
+        for title in titles:
+            known = proof.get(title["id"])
+            if known and (known["page"] or known["checked"] > (today - timedelta(days=CHECK_AGAIN)).isoformat()):
+                continue
+            name = "online-kijken" if title["type"] == "film" else "nieuw-seizoen"
+            if name not in sitemaps:
+                sitemaps[name] = fetch(f"{NL_SITE}/sitemaps/{name}")
+            proof[title["id"]] = {"checked": today.isoformat(), "page": check_title(title, sitemaps[name])}
+    except Exception as error:
+        print(f"::warning::Check for the Netherlands stopped early: {error}")
+    for title in titles:
+        page = proof.get(title["id"], {}).get("page")
+        title["nl"] = "coming" if page else None
+        if page:
+            title["link"] = page["link"]
+            title["poster"] = title["poster"] or page["poster"]
+    return proof
 
 
 # ---------- Wikipedia ----------
@@ -420,10 +486,13 @@ def update(old, loaders, now):
             updated[name] = stamp
         if name == "filmvandaag":
             dutch_ok = worked
+    worldwide = [t for name in loaders if name != "filmvandaag" for t in found[name]]
+    proof = add_proof(worldwide, old.get("nl_proof", {}), today)
     return {
         "checked": stamp,
         "updated_by_source": updated,
         "titles": merge(found, dutch_ok, today),
+        "nl_proof": proof,
         "all_titles": [t for name in loaders for t in found[name]],
     }
 

@@ -9,7 +9,7 @@ It is free. It updates itself every morning. It does not use AI.
 ## How to use it
 
 - **Films / Series:** show only films or only series.
-- **Only confirmed for the Netherlands:** this is on. Untick it to see worldwide dates too.
+- **Only confirmed for the Netherlands:** this is on. Untick it to see titles that may not come here.
 - **About:** a short text about the film or series.
 - **My list:** press the star on titles you like. Each phone or computer has its own list.
 - **Remind me:** puts a reminder in Google Calendar, on the day or 1 week before.
@@ -33,7 +33,10 @@ GitHub can sometimes start the job later than planned.
 | [Wikipedia](https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films) | Prime Video films, further ahead | Worldwide date |
 | [TVmaze](https://www.tvmaze.com/api) | New seasons, further ahead | Worldwide date |
 
-Worldwide dates have the label "Worldwide date, not sure for NL".
+For every worldwide title, the job looks for proof on FilmVandaag that it comes to Prime Video in the Netherlands:
+
+- **Proof, but no fixed Dutch date yet:** label "Coming to NL, date may differ". The date is the worldwide date.
+- **No proof:** label "Not confirmed for NL". Hidden by the filter. The job looks again every 7 days.
 
 ## What happens when something breaks
 

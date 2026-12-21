@@ -2,6 +2,7 @@ import contextlib
 import io
 import sys
 import unittest
+import unittest.mock
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -24,7 +25,7 @@ def page(*items):
 
 def title(name, day, source, **values):
     return update.make_title(source, id=name, title=name, date=day, type="film",
-                             confirmed_nl=source == "filmvandaag", **values)
+                             nl="date" if source == "filmvandaag" else None, **values)
 
 
 def fails(today):
@@ -33,7 +34,8 @@ def fails(today):
 
 def run(old, **loaders):
     with contextlib.redirect_stdout(io.StringIO()):
-        return update.update(old, loaders, NOW)
+        with unittest.mock.patch.object(update, "fetch", side_effect=OSError("no internet in tests")):
+            return update.update(old, loaders, NOW)
 
 
 def names(result):
@@ -106,6 +108,37 @@ class BackupSourcesTest(unittest.TestCase):
             episode("Other", channel="Netflix"), episode("Abroad", country={"code": "IN"})])
         self.assertEqual([(t["title"], t["season"]) for t in found], [("Start", 1), ("Yearly", None)])
         self.assertEqual(found[0]["about"], "Tom & Jo.")
+
+
+class ProofTest(unittest.TestCase):
+    SITEMAP = ("<loc>https://www.filmvandaag.nl/film/1-voltron/online-kijken</loc>"
+               "<loc>https://www.filmvandaag.nl/film/2-voltron-legends/online-kijken</loc>"
+               "<loc>https://www.filmvandaag.nl/film/3-old-film/online-kijken</loc>")
+
+    def check(self, name, page, **values):
+        item = title(name, "2027-05-05", "wikipedia", **values)
+        with unittest.mock.patch.object(update, "fetch", side_effect=[self.SITEMAP, page]) as fetch, \
+                unittest.mock.patch.object(update.time, "sleep"):
+            proof = update.add_proof([item], {}, NOW.date())
+        # The answer is remembered: a second run downloads nothing.
+        with unittest.mock.patch.object(update, "fetch", side_effect=AssertionError):
+            update.add_proof([item], proof, NOW.date())
+        return item, fetch.call_count
+
+    def test_coming(self):
+        item, _ = self.check("Voltron", "<p>De film is binnenkort te zien op <a>Amazon Prime Video</a></p>")
+        self.assertEqual((item["nl"], item["link"]), ("coming", "https://www.filmvandaag.nl/film/1-voltron"))
+
+    def test_other_service_or_no_page(self):
+        item, _ = self.check("Old Film", "<p>is binnenkort te zien op Netflix</p><a>Prime Video</a>")
+        self.assertIsNone(item["nl"])
+        item, downloads = self.check("Unknown", "")
+        self.assertEqual((item["nl"], downloads), (None, 1))
+
+    def test_new_season_follows_older_seasons(self):
+        page = "<p>Te zien op Prime Video (4 seizoenen)</p>"
+        self.assertTrue(update.says_coming({"season": 5}, page))
+        self.assertFalse(update.says_coming({"season": 1}, page))
 
 
 class UpdateTest(unittest.TestCase):

@@ -120,8 +120,9 @@ function card(item) {
     const earlier = item.season === 2 ? "season 1" : `seasons 1 to ${item.season - 1}`;
     body.append(el("p", { className: "note", textContent: `Catch up first: ${earlier}` }));
   }
-  if (!item.confirmed_nl) {
-    body.append(el("p", { className: "note", textContent: "Worldwide date, not sure for NL" }));
+  if (item.nl !== "date") {
+    const text = item.nl === "coming" ? "Coming to NL, date may differ" : "Not confirmed for NL";
+    body.append(el("p", { className: "note", textContent: text }));
   }
   const savedDate = mine[listKey(item)];
   if (item.premiere && savedDate && savedDate !== item.date) {
@@ -172,7 +173,7 @@ function render() {
     if (item.date < now || (!item.premiere && !weekly.checked)) return false;
     // My list always shows what you picked yourself.
     if (filter === "mine") return listKey(item) in mine;
-    return (!onlyNl.checked || item.confirmed_nl) &&
+    return (!onlyNl.checked || item.nl) &&
       (filter === "all" || item.type === filter);
   });
 
@@ -205,7 +206,7 @@ function showUpdated(data) {
   if (ageInDays(data.checked) >= 3) {
     updated.textContent = `This list is ${ageInDays(data.checked)} days old. The automatic update has stopped.`;
   } else if (ageInDays(dutch) >= 3) {
-    updated.textContent = "The Dutch dates are not updating now. Untick the box below to see worldwide dates.";
+    updated.textContent = "The Dutch dates are not updating now. Known dates stay in the list.";
   } else {
     const day = new Intl.DateTimeFormat("en-GB", {
       timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit",
