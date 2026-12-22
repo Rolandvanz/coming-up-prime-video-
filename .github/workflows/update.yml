@@ -40,6 +40,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
+      # Browsers keep files for a while. A version in the name stops them from
+      # mixing old and new files. This changes the website only, not the project.
+      - name: Add a version to the file names
+        run: |
+          sed -i -E "s/(href|src)=\"([a-z]+\.(css|js))\"/\1=\"\2?v=${GITHUB_SHA::8}\"/g" site/index.html
+          grep -c "?v=" site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
