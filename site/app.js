@@ -1,51 +1,124 @@
 "use strict";
 
-const GENRES = {
-  actie: "action", animatie: "animation", avontuur: "adventure", biografie: "biography",
-  documentaire: "documentary", familie: "family", fantasy: "fantasy", geschiedenis: "history",
-  historisch: "history", horror: "horror", komedie: "comedy", misdaad: "crime", muziek: "music",
-  mysterie: "mystery", oorlog: "war", romantiek: "romance", spelshow: "game show",
-};
 const STORE = "coming-up-my-list";
+const SETTINGS = "coming-up-settings";
 const DAY = 24 * 60 * 60 * 1000;
+const TODAY_LIMIT = 6;
 
-const list = document.getElementById("list");
-const updated = document.getElementById("updated");
-const weekly = document.getElementById("weekly");
-const onlyNl = document.getElementById("only-nl");
-const dialog = document.getElementById("reminder");
+const $ = (id) => document.getElementById(id);
+const list = $("list");
 
-let titles = [];
+let data = null;
+let failed = false;
 let filter = "all";
-let mine = loadMine();
+let allOfToday = false;
+let mine = load(STORE);
+const settings = { language: guessLanguage(), genres: [], onlyNl: true, running: true, ...load(SETTINGS) };
+let text = TEXTS[settings.language];
 
-// My list is kept in this browser as { id: date when it was added }.
-function loadMine() {
+// ---------- saved in this browser ----------
+
+function load(key) {
   try {
-    return JSON.parse(localStorage.getItem(STORE)) || {};
+    return JSON.parse(localStorage.getItem(key)) || {};
   } catch {
     return {};
   }
 }
 
-function saveMine() {
+function save(key, value) {
   try {
-    localStorage.setItem(STORE, JSON.stringify(mine));
+    localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // Storage is blocked: the list still works until the page closes.
+    // Storage is blocked: choices last until the page closes.
   }
 }
 
-// Dates are plain days, so all sums are done in UTC.
+// Dutch for a Dutch browser and for everyone in the Netherlands.
+function guessLanguage() {
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const dutch = navigator.languages.some((language) => language.startsWith("nl"));
+  return dutch || zone === "Europe/Amsterdam" ? "nl" : "en";
+}
+
+// ---------- dates: plain days, so all sums are done in UTC ----------
+
 const toDate = (day) => new Date(`${day}T00:00:00Z`);
-const toDay = (date) => date.toISOString().slice(0, 10);
-const addDays = (day, count) => toDay(new Date(toDate(day).getTime() + count * DAY));
+const addDays = (day, count) => new Date(toDate(day).getTime() + count * DAY).toISOString().slice(0, 10);
 const format = (day, options) =>
-  new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", ...options }).format(toDate(day));
+  new Intl.DateTimeFormat(text.locale, { timeZone: "UTC", ...options }).format(toDate(day));
 const longDate = (day) => format(day, { weekday: "long", day: "numeric", month: "long" });
+const shortDate = (day) => format(day, { day: "numeric", month: "short" });
 const today = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Amsterdam" }).format(new Date());
 
-const listKey = (item) => (item.season ? `${item.id}/s${item.season}` : item.id);
+function groupName(day, now) {
+  const weekday = (toDate(now).getUTCDay() + 6) % 7;
+  const nextMonday = addDays(now, 7 - weekday);
+  if (day === now) return text.today;
+  if (day < nextMonday) return text.thisWeek;
+  if (day < addDays(nextMonday, 7)) return text.nextWeek;
+  const month = format(day, { month: "long", year: "numeric" });
+  return month[0].toUpperCase() + month.slice(1);
+}
+
+// ---------- titles ----------
+
+// The same title keeps the same key when another source takes over.
+function listKey(item) {
+  const page = item.link.match(/filmvandaag\.nl\/((?:film|serie)\/\d+)/);
+  const id = page ? page[1] : item.id;
+  return item.season ? `${id}/s${item.season}` : id;
+}
+const oldKey = (item) => (item.season ? `${item.id}/s${item.season}` : item.id);
+const savedDay = (item) => mine[listKey(item)] || mine[oldKey(item)];
+
+function toggleMine(item) {
+  const add = !savedDay(item);
+  delete mine[listKey(item)];
+  delete mine[oldKey(item)];
+  if (add) mine[listKey(item)] = item.date;
+  save(STORE, mine);
+}
+
+function genreIndex(name) {
+  return GENRES.findIndex((names) => names.some((other) => other.toLowerCase() === name.toLowerCase()));
+}
+
+// A saved genre is its Dutch name. Unknown genres keep their own name.
+const genreKey = (name) => GENRES[genreIndex(name)]?.[0] ?? name;
+const genreLabel = (key) => GENRES[genreIndex(key)]?.[settings.language === "nl" ? 0 : 1] ?? key;
+const genreKeys = (item) => [...new Set(item.genres.filter((name) => name !== "adult").map(genreKey))];
+
+// A running series gets one row: its next episode. Later days are listed in that row.
+function joinEpisodes(items) {
+  const rows = new Map();
+  const result = [];
+  for (const item of items) {
+    const show = item.title.toLowerCase();
+    if (item.type === "series" && !item.premiere && rows.has(show)) {
+      rows.get(show).later.push(item.date);
+      continue;
+    }
+    const row = { ...item, later: [] };
+    if (item.type === "series") rows.set(show, row);
+    result.push(row);
+  }
+  return result;
+}
+
+function visibleTitles() {
+  const now = today();
+  return joinEpisodes(data.titles.filter((item) => item.date >= now)).filter((item) => {
+    // My list always shows what you picked yourself.
+    if (filter === "mine") return savedDay(item);
+    return (settings.running || item.premiere) &&
+      (!settings.onlyNl || item.nl) &&
+      (filter === "all" || item.type === filter) &&
+      (!settings.genres.length || genreKeys(item).some((key) => settings.genres.includes(key)));
+  });
+}
+
+// ---------- drawing ----------
 
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
@@ -53,191 +126,247 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-function groupName(day, now) {
-  const weekday = (toDate(now).getUTCDay() + 6) % 7;
-  const nextMonday = addDays(now, 7 - weekday);
-  if (day < nextMonday) return "This week";
-  if (day < addDays(nextMonday, 7)) return "Next week";
-  return format(day, { month: "long", year: "numeric" });
+function poster(item) {
+  // The name is behind the picture, so a slow or missing picture is never an empty box.
+  const box = el("div", { className: "poster" }, el("span", { textContent: item.title }));
+  box.setAttribute("aria-hidden", "true");
+  if (!item.poster) return box;
+  const image = el("img", { alt: "", decoding: "async", loading: "lazy" });
+  let tries = 0;
+  image.addEventListener("load", () => image.classList.add("loaded"));
+  image.addEventListener("error", () => {
+    tries += 1;
+    if (tries > 3) return image.remove();
+    setTimeout(() => { image.src = item.poster; }, tries * 1500);
+  });
+  image.src = item.poster;
+  box.append(image);
+  return box;
+}
+
+// Load the pictures further down once the page itself is ready.
+function loadAllPosters() {
+  const start = () => document.querySelectorAll(".poster img").forEach((image) => { image.loading = "eager"; });
+  if (!navigator.connection?.saveData) setTimeout(start, 500);
 }
 
 function seasonText(item) {
-  if (!item.season) return "";
-  if (!item.episodes) return `Season ${item.season}`;
-  const plural = /\D/.test(item.episodes) ? "episodes" : "episode";
-  return `Season ${item.season}, ${plural} ${item.episodes}`;
+  if (item.type === "film") return "";
+  if (!item.season) return item.premiere ? "" : text.newEpisodes;
+  return text.season(item.season) + (item.episodes ? `, ${text.episode(item.episodes)}` : "");
 }
 
-function calendarLink(item, day, text) {
-  const compact = day.replaceAll("-", "");
-  const url = new URL("https://calendar.google.com/calendar/render");
-  url.search = new URLSearchParams({
-    action: "TEMPLATE",
-    text,
-    dates: `${compact}T190000/${compact}T193000`,
-    ctz: "Europe/Amsterdam",
-    details: `${item.title} starts on ${longDate(item.date)}.\n${item.link}`,
-  });
-  return url.href;
-}
-
-function openReminder(item) {
-  const weekBefore = addDays(item.date, -7);
-  document.getElementById("reminder-title").textContent = item.title;
-
-  const onDay = document.getElementById("remind-day");
-  onDay.textContent = `On the day: ${longDate(item.date)}`;
-  onDay.href = calendarLink(item, item.date, `Out now on Prime Video: ${item.title}`);
-
-  const onWeek = document.getElementById("remind-week");
-  onWeek.hidden = weekBefore < today();
-  onWeek.textContent = `1 week before: ${longDate(weekBefore)}`;
-  onWeek.href = calendarLink(item, weekBefore, `In 1 week on Prime Video: ${item.title}`);
-
-  dialog.showModal();
-}
-
-function toggleMine(item) {
-  const key = listKey(item);
-  if (key in mine) delete mine[key];
-  else mine[key] = item.date;
-  saveMine();
+function about(item) {
+  const language = item.about[settings.language] ? settings.language : Object.keys(item.about)[0];
+  if (!language) return "";
+  const site = new URL(item.link).hostname.replace("www.", "");
+  const label = language === settings.language ? text.about : `${text.about} ${text.otherLanguage}`;
+  return el("details", {},
+    el("summary", { textContent: label }),
+    el("p", { textContent: item.about[language], lang: language }),
+    el("p", {}, el("a", { href: item.link, target: "_blank", rel: "noopener", textContent: text.readMore(site) })));
 }
 
 function card(item) {
   const facts = [
-    item.type === "film" ? "Film" : "Series",
-    item.genres.map((genre) => GENRES[genre] || genre).join(", "),
-    item.rating ? `Rating ${item.rating}` : "",
+    item.type === "film" ? text.film : text.oneSeries,
+    item.type === "film" && item.year,
+    genreKeys(item).map(genreLabel).join(", "),
+    item.rating && text.rating(item.rating),
   ].filter(Boolean).join(" · ");
-
   const body = el("div", {},
     el("h3", {}, el("a", { href: item.link, target: "_blank", rel: "noopener", textContent: item.title })));
-  if (item.season) body.append(el("p", { textContent: seasonText(item) }));
-  body.append(el("p", { className: "facts", textContent: facts }));
+  const line = (content, className = "") => content && body.append(el("p", { className, textContent: content }));
 
-  if (item.premiere && item.season > 1) {
-    const earlier = item.season === 2 ? "season 1" : `seasons 1 to ${item.season - 1}`;
-    body.append(el("p", { className: "note", textContent: `Catch up first: ${earlier}` }));
-  }
-  if (item.nl !== "date") {
-    const text = item.nl === "coming" ? "Coming to NL, date may differ" : "Not confirmed for NL";
-    body.append(el("p", { className: "note", textContent: text }));
-  }
-  const savedDate = mine[listKey(item)];
-  if (item.premiere && savedDate && savedDate !== item.date) {
-    body.append(el("p", { className: "note", textContent: `Date changed, was ${longDate(savedDate)}` }));
-  }
-
-  if (item.about) {
-    const site = new URL(item.link).hostname.replace("www.", "");
-    body.append(el("details", {},
-      el("summary", { textContent: "About" }),
-      el("p", { textContent: item.about, lang: item.about_language }),
-      el("p", {}, el("a", { href: item.link, target: "_blank", rel: "noopener", textContent: `Read more on ${site}` }))));
-  }
+  line(seasonText(item));
+  line(facts, "facts");
+  if (item.later.length) line(text.later(item.later.slice(0, 3).map(shortDate).join(", ")), "facts");
+  if (item.premiere && item.season > 1) line(text.catchUp(item.season - 1), "note");
+  if (item.nl !== "date") line(item.nl === "coming" ? text.coming : text.unsure, "note");
+  const saved = savedDay(item);
+  if (item.premiere && saved && saved !== item.date) line(text.moved(longDate(saved)), "note");
+  body.append(about(item));
 
   const star = el("button", { type: "button", className: "star" });
   const paintStar = () => {
-    const on = listKey(item) in mine;
-    star.textContent = on ? "★ My list" : "☆ My list";
+    const on = Boolean(savedDay(item));
+    star.textContent = `${on ? "★" : "☆"} ${text.star}`;
     star.setAttribute("aria-pressed", on);
   };
   paintStar();
   star.addEventListener("click", () => {
     toggleMine(item);
     if (filter === "mine") render();
-    else document.querySelectorAll(".star").forEach((button) => button.dispatchEvent(new Event("repaint")));
+    else paintStar();
   });
-  star.addEventListener("repaint", paintStar);
-
-  const remind = el("button", { type: "button", textContent: "Remind me" });
+  const remind = el("button", { type: "button", textContent: text.remind });
   remind.addEventListener("click", () => openReminder(item));
   body.append(el("div", { className: "actions" }, star, remind));
-
-  const poster = el("img", { className: "poster", alt: "", loading: "lazy" });
-  poster.addEventListener("error", () => poster.removeAttribute("src"), { once: true });
-  if (item.poster) poster.src = item.poster;
 
   const day = el("div", { className: "day" },
     format(item.date, { weekday: "short" }),
     el("strong", { textContent: format(item.date, { day: "numeric" }) }),
     format(item.date, { month: "short" }));
-
-  return el("li", { className: "title" }, day, poster, body);
+  return el("li", { className: "title" }, day, poster(item), body);
 }
 
 function render() {
+  if (!data) return;
   const now = today();
-  const shown = titles.filter((item) => {
-    if (item.date < now || (!item.premiere && !weekly.checked)) return false;
-    // My list always shows what you picked yourself.
-    if (filter === "mine") return listKey(item) in mine;
-    return (!onlyNl.checked || item.nl) &&
-      (filter === "all" || item.type === filter);
-  });
-
-  list.replaceChildren();
-  if (!shown.length) {
-    const text = filter === "mine"
-      ? "Nothing here yet. Press ☆ My list on a title you like."
-      : "Nothing found.";
-    list.append(el("p", { className: "empty", textContent: text }));
-    return;
-  }
-
-  let group = "";
-  let items;
-  for (const item of shown) {
+  const groups = new Map();
+  for (const item of visibleTitles()) {
     const name = groupName(item.date, now);
-    if (name !== group) {
-      group = name;
-      items = el("ul");
-      list.append(el("section", {}, el("h2", { textContent: name }), items));
+    groups.set(name, [...(groups.get(name) || []), item]);
+  }
+  list.replaceChildren();
+  if (!groups.size) {
+    list.append(el("p", { className: "empty", textContent: filter === "mine" ? text.emptyMine : text.empty }));
+  }
+  for (const [name, items] of groups) {
+    // Some days bring dozens of older films. Then show a few first.
+    const short = name === text.today && !allOfToday && items.length > TODAY_LIMIT;
+    const section = el("section", {},
+      el("h2", { textContent: name }),
+      el("ul", {}, ...(short ? items.slice(0, TODAY_LIMIT) : items).map(card)));
+    if (short) {
+      const more = el("button", { type: "button", className: "more", textContent: text.showAll(items.length) });
+      more.addEventListener("click", () => {
+        allOfToday = true;
+        render();
+      });
+      section.append(more);
     }
-    items.append(card(item));
+    list.append(section);
   }
+  loadAllPosters();
 }
 
-const ageInDays = (iso) => (iso ? Math.floor((Date.now() - new Date(iso)) / DAY) : Infinity);
+function renderGenres() {
+  const keys = new Set([...(data?.titles || []).flatMap(genreKeys), ...settings.genres]);
+  const sorted = [...keys].sort((a, b) => genreLabel(a).localeCompare(genreLabel(b)));
+  const chip = (label, pressed, onClick) => {
+    const button = el("button", { type: "button", textContent: label });
+    button.setAttribute("aria-pressed", pressed);
+    button.addEventListener("click", () => {
+      onClick();
+      save(SETTINGS, settings);
+      renderGenres();
+      render();
+    });
+    return button;
+  };
+  $("genres").replaceChildren(
+    chip(text.clearGenres, !settings.genres.length, () => { settings.genres = []; }),
+    ...sorted.map((key) => {
+      const on = settings.genres.includes(key);
+      return chip(genreLabel(key), on, () => {
+        settings.genres = on ? settings.genres.filter((other) => other !== key) : [...settings.genres, key];
+      });
+    }));
+  $("genre-title").textContent = `${text.genres}: ${settings.genres.map(genreLabel).join(", ") || text.allGenres}`;
+}
 
-function showUpdated(data) {
-  const dutch = data.updated_by_source.filmvandaag;
-  if (ageInDays(data.checked) >= 3) {
-    updated.textContent = `This list is ${ageInDays(data.checked)} days old. The automatic update has stopped.`;
-  } else if (ageInDays(dutch) >= 3) {
-    updated.textContent = "The Dutch dates are not updating now. Known dates stay in the list.";
-  } else {
-    const day = new Intl.DateTimeFormat("en-GB", {
+function renderUpdated() {
+  const age = (iso) => (iso ? Math.floor((Date.now() - new Date(iso)) / DAY) : Infinity);
+  const line = $("updated");
+  const dutch = data?.updated_by_source.filmvandaag;
+  let old = failed;
+  if (failed) line.textContent = text.failed;
+  else if (!data) line.textContent = text.loading;
+  else if (age(data.checked) >= 3) [old, line.textContent] = [true, text.stopped(age(data.checked))];
+  else if (age(dutch) >= 3) [old, line.textContent] = [true, text.dutchOld];
+  else {
+    line.textContent = text.updated(new Intl.DateTimeFormat(text.locale, {
       timeZone: "Europe/Amsterdam", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit",
-    }).format(new Date(dutch));
-    updated.textContent = `Updated ${day}`;
-    return;
+    }).format(new Date(dutch)));
   }
-  updated.classList.add("old");
+  line.classList.toggle("old", old);
 }
 
+function renderTheme() {
+  $("theme").textContent = document.documentElement.dataset.theme === "dark" ? text.light : text.dark;
+}
+
+function renderPage() {
+  text = TEXTS[settings.language];
+  document.documentElement.lang = settings.language;
+  document.title = text.heading;
+  document.querySelectorAll("[data-text]").forEach((node) => { node.textContent = text[node.dataset.text]; });
+  document.querySelectorAll("[data-label]").forEach((node) => node.setAttribute("aria-label", text[node.dataset.label]));
+  document.querySelectorAll("[data-language]").forEach((button) =>
+    button.setAttribute("aria-pressed", button.dataset.language === settings.language));
+  document.querySelectorAll("[data-filter]").forEach((button) =>
+    button.setAttribute("aria-pressed", button.dataset.filter === filter));
+  renderTheme();
+  renderUpdated();
+  renderGenres();
+  render();
+}
+
+// ---------- reminder ----------
+
+function calendarLink(item, day, title) {
+  const compact = day.replaceAll("-", "");
+  const url = new URL("https://calendar.google.com/calendar/render");
+  url.search = new URLSearchParams({
+    action: "TEMPLATE",
+    text: title,
+    dates: `${compact}T190000/${compact}T193000`,
+    ctz: "Europe/Amsterdam",
+    details: `${text.starts(item.title, longDate(item.date))}\n${item.link}`,
+  });
+  return url.href;
+}
+
+function openReminder(item) {
+  const weekBefore = addDays(item.date, -7);
+  $("reminder-title").textContent = item.title;
+  $("remind-day").textContent = text.onDay(longDate(item.date));
+  $("remind-day").href = calendarLink(item, item.date, text.outNow(item.title));
+  $("remind-week").hidden = weekBefore < today();
+  $("remind-week").textContent = text.weekBefore(longDate(weekBefore));
+  $("remind-week").href = calendarLink(item, weekBefore, text.inOneWeek(item.title));
+  $("reminder").showModal();
+}
+
+// ---------- buttons ----------
+
+document.querySelectorAll("[data-language]").forEach((button) => {
+  button.addEventListener("click", () => {
+    settings.language = button.dataset.language;
+    save(SETTINGS, settings);
+    renderPage();
+  });
+});
 document.querySelectorAll("[data-filter]").forEach((button) => {
   button.addEventListener("click", () => {
     filter = button.dataset.filter;
-    document.querySelectorAll("[data-filter]").forEach((other) =>
-      other.setAttribute("aria-pressed", other === button));
-    render();
+    renderPage();
   });
 });
-weekly.addEventListener("change", render);
-onlyNl.addEventListener("change", render);
+for (const [id, setting] of [["only-nl", "onlyNl"], ["running", "running"]]) {
+  $(id).checked = settings[setting];
+  $(id).addEventListener("change", () => {
+    settings[setting] = $(id).checked;
+    save(SETTINGS, settings);
+    render();
+  });
+}
+$("theme").addEventListener("click", () => {
+  theme.switch();
+  renderTheme();
+});
+theme.device.addEventListener("change", () => {
+  if (!theme.chosen()) theme.apply();
+  renderTheme();
+});
 
+renderPage();
 fetch("data/titles.json", { cache: "no-cache" })
   .then((response) => {
     if (!response.ok) throw new Error(response.status);
     return response.json();
   })
-  .then((data) => {
-    titles = data.titles;
-    showUpdated(data);
-    render();
-  })
-  .catch(() => {
-    updated.textContent = "The list could not be loaded. Please try again later.";
-  });
+  .then((result) => { data = result; })
+  .catch(() => { failed = true; })
+  .then(renderPage);

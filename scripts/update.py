@@ -43,6 +43,12 @@ NL_PERIOD = timedelta(days=35)
 # Look again after this many days when there was no proof for the Netherlands.
 CHECK_AGAIN = 7
 
+# Read at most this many extra pages per run for descriptions.
+MAX_DESCRIPTIONS = 40
+
+# Two sources may give a new episode a slightly different day.
+SAME_EPISODE = timedelta(days=2)
+
 # One title in the list has less text than this. It stops the last title from
 # swallowing the bottom of the page.
 ITEM_LENGTH = 800
@@ -110,7 +116,7 @@ def make_title(source, **values):
     title = {
         "source": source, "id": None, "title": None, "type": None, "date": None,
         "season": None, "episodes": None, "premiere": True, "genres": [],
-        "rating": None, "poster": None, "about": None, "about_language": "en",
+        "rating": None, "poster": None, "year": None, "about": {},
         "link": None,
         # "date": Dutch date known. "coming": comes to NL, Dutch date not known yet.
         # None: no proof that it comes to NL.
@@ -234,6 +240,7 @@ def read_group(path, day, parts, length):
             break
     if name is None:
         return None  # a loose link, not an item in the list
+    years = [m[1] for part, text, _ in parts if part == "link" and (m := re.search(r"\((\d{4})[^)]*\)$", text))]
 
     kind = "film" if section == "film" else "series"
     season, episodes = None, None
@@ -260,8 +267,8 @@ def read_group(path, day, parts, length):
                 if part == "link" and "/zoek" in address and text.islower()],
         rating=float(ratings[0].replace(",", ".")) if ratings else None,
         poster=urljoin(NL_SITE, posters[0]) if posters else None,
-        about=shorten(about),
-        about_language="nl",
+        year=int(years[0]) if years else None,
+        about={"nl": shorten(about)} if about else {},
         link=f"{NL_SITE}/{section}/{number}-{slug}",
         nl="date",
     )
@@ -293,13 +300,35 @@ def find_pages(title, sitemap):
     return [f"{NL_SITE}/{section}/{number}-{slug}" for number, slug in sorted(set(pages), reverse=True)]
 
 
+def find_description(page):
+    """The first long text on a FilmVandaag title page is the description."""
+    for part, text, _ in PageReader(page).parts:
+        if part == "text" and len(text) >= 60 and not text.startswith("Alternatieve titel"):
+            return shorten(text)
+    return None
+
+
+def add_descriptions(titles):
+    """Read the page of a title when the list had no description."""
+    missing = [t for t in titles if not t["about"]]
+    for title in missing[:MAX_DESCRIPTIONS]:
+        try:
+            time.sleep(1)  # be polite to the site
+            about = find_description(fetch(title["link"]))
+        except Exception as error:
+            print(f"::warning::Descriptions stopped early: {error}")
+            return
+        if about:
+            title["about"] = {"nl": about}
+
+
 def says_coming(title, page):
     """Does this Dutch page say the title is coming to Prime Video?"""
     text = clean(" ".join(text for _, text, _ in PageReader(page).parts))
     if re.search(r"is (?:vanaf [\w ]{1,30} |binnenkort )te zien (?:op|bij|via) (?:Amazon )?Prime Video", text):
         return True
-    # A new season comes to the place that has the older seasons.
-    return (title["season"] or 0) > 1 and re.search(r"Prime Video \(\d+ seizoen", text) is not None
+    # New seasons and episodes come to the place that has the older ones.
+    return ((title["season"] or 0) > 1 or not title["premiere"]) and re.search(r"Prime Video \(\d+ seizoen", text) is not None
 
 
 def check_title(title, sitemap):
@@ -312,7 +341,8 @@ def check_title(title, sitemap):
             number = re.search(r"/(\d+)-", address)[1]
             poster = next((a for part, _, a in PageReader(page).parts
                            if part == "image" and f"/{number}." in a), None)
-            return {"link": address, "poster": poster}
+            time.sleep(1)
+            return {"link": address, "poster": poster, "about": find_description(fetch(address))}
     return None
 
 
@@ -326,7 +356,10 @@ def add_proof(titles, proof, today):
     try:
         for title in titles:
             known = proof.get(title["id"])
-            if known and (known["page"] or known["checked"] > (today - timedelta(days=CHECK_AGAIN)).isoformat()):
+            if known and known["page"] and "about" in known["page"]:
+                continue
+            again = (today - timedelta(days=CHECK_AGAIN)).isoformat()
+            if known and not known["page"] and known["checked"] > again:
                 continue
             name = "online-kijken" if title["type"] == "film" else "nieuw-seizoen"
             if name not in sitemaps:
@@ -340,6 +373,8 @@ def add_proof(titles, proof, today):
         if page:
             title["link"] = page["link"]
             title["poster"] = title["poster"] or page["poster"]
+            if page.get("about"):
+                title["about"] = {**title["about"], "nl": page["about"]}
     return proof
 
 
@@ -372,6 +407,14 @@ class TableReader(HTMLParser):
             self.rows[-1][-1] += data
 
 
+GENRE_WORDS = {
+    "action": "action", "adventure": "adventure", "animat": "animation", "comedy": "comedy",
+    "crime": "crime", "documentary": "documentary", "drama": "drama", "fantasy": "fantasy",
+    "horror": "horror", "music": "music", "mystery": "mystery", "roman": "romance",
+    "science fiction": "science-fiction", "thriller": "thriller", "war": "war",
+}
+
+
 def parse_wikipedia(page):
     titles = []
     for row in TableReader(page).rows:
@@ -385,6 +428,8 @@ def parse_wikipedia(page):
             title=cells[0],
             type="film",
             date=day.isoformat(),
+            genres=[genre for word, genre in GENRE_WORDS.items()
+                    if any(re.search(rf"\b{word}", cell.lower()) for cell in cells[1:2])],
             link="https://en.wikipedia.org/wiki/" + WIKIPEDIA_PAGE,
         ))
     return titles
@@ -397,29 +442,40 @@ def load_wikipedia(today):
 # ---------- TVmaze ----------
 
 def parse_tvmaze(episodes):
-    """Keep season starts on the worldwide Prime Video channel."""
-    titles = []
+    """Read all new episodes on the worldwide Prime Video channel, one title per day."""
+    days = {}
     for episode in episodes:
         show = episode.get("_embedded", {}).get("show", {})
         channel = show.get("webChannel") or {}
         if channel.get("name") != "Prime Video" or channel.get("country"):
             continue
-        if episode.get("number") != 1 or not episode.get("airdate"):
+        if not episode.get("number") or not episode.get("airdate"):
             continue
-        season = episode.get("season")
-        if season and season > 1900:  # yearly shows use the year as season
-            season = None
+        key = (show["id"], episode["airdate"], episode.get("season"))
+        days.setdefault(key, (show, []))[1].append(episode["number"])
+
+    titles = []
+    for (_, day, season), (show, numbers) in days.items():
+        numbers.sort()
+        starts = numbers[0] == 1
+        if len(numbers) > 2:
+            text = f"{numbers[0]} to {numbers[-1]}"
+        else:
+            text = " and ".join(map(str, numbers))
+        about = shorten(html.unescape(re.sub(r"<[^>]+>", " ", show.get("summary") or "")))
         titles.append(make_title(
             "tvmaze",
             id=f"tvmaze/{show['id']}",
             title=show["name"],
             type="series",
-            date=episode["airdate"],
-            season=season,
+            date=day,
+            season=None if season and season > 1900 else season,  # yearly shows use the year
+            episodes=None if starts else text,
+            premiere=starts,
             genres=[genre.lower() for genre in show.get("genres", [])],
             rating=(show.get("rating") or {}).get("average"),
             poster=(show.get("image") or {}).get("medium"),
-            about=shorten(html.unescape(re.sub(r"<[^>]+>", " ", show.get("summary") or ""))),
+            about={"en": about} if about else {},
             link=show["url"],
         ))
     return titles
@@ -458,18 +514,29 @@ def refresh(name, load, old, today):
 
 
 def merge(found, dutch_ok, today):
-    """The Dutch dates win. Worldwide titles fill in what comes after them."""
+    """The Dutch dates win. The other sources add what is not in the Dutch list."""
     result = list(found["filmvandaag"])
-    known = {(name_key(t["title"]), t["season"]) for t in result}
-    start = ""
+    seasons = {(name_key(t["title"]), t["season"]) for t in result if t["premiere"]}
+    days = {}
+    for title in result:
+        days.setdefault(name_key(title["title"]), []).append(date.fromisoformat(title["date"]))
+    # Films can have another name in the Dutch list. So only add films after that period.
+    films_from = ""
     if dutch_ok:
-        start = min(max(t["date"] for t in result), (today + NL_PERIOD).isoformat())
+        films_from = min(max(t["date"] for t in result), (today + NL_PERIOD).isoformat())
+
     worldwide = [t for name, titles in found.items() if name != "filmvandaag" for t in titles]
     for title in worldwide:
-        key = (name_key(title["title"]), title["season"])
-        if title["date"] > start and key not in known:
-            known.add(key)
-            result.append(title)
+        name, day = name_key(title["title"]), date.fromisoformat(title["date"])
+        if title["type"] == "film" and title["date"] <= films_from:
+            continue
+        if title["premiere"] and (name, title["season"]) in seasons:
+            continue
+        if any(abs(day - other) <= SAME_EPISODE for other in days.get(name, [])):
+            continue
+        if title["premiere"]:
+            seasons.add((name, title["season"]))
+        result.append(title)
     return sorted(result, key=lambda t: (t["date"], t["title"]))
 
 
@@ -487,6 +554,7 @@ def update(old, loaders, now):
         if name == "filmvandaag":
             dutch_ok = worked
     worldwide = [t for name in loaders if name != "filmvandaag" for t in found[name]]
+    add_descriptions(found["filmvandaag"])
     proof = add_proof(worldwide, old.get("nl_proof", {}), today)
     return {
         "checked": stamp,

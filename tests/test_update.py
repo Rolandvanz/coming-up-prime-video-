@@ -34,7 +34,8 @@ def fails(today):
 
 def run(old, **loaders):
     with contextlib.redirect_stdout(io.StringIO()):
-        with unittest.mock.patch.object(update, "fetch", side_effect=OSError("no internet in tests")):
+        with unittest.mock.patch.object(update, "fetch", side_effect=OSError("no internet in tests")), \
+                unittest.mock.patch.object(update.time, "sleep"):
             return update.update(old, loaders, NOW)
 
 
@@ -50,7 +51,8 @@ class FilmVandaagTest(unittest.TestCase):
         self.assertEqual(film["genres"], ["komedie"])
         self.assertIn("/film/123", film["poster"])
         self.assertTrue(film["premiere"])
-        self.assertEqual(film["about"], "Drie vrienden gaan op een spaweekend dat uit de hand loopt.")
+        self.assertEqual(film["about"], {"nl": "Drie vrienden gaan op een spaweekend dat uit de hand loopt."})
+        self.assertEqual(film["year"], 2026)
 
     def test_long_text_is_cut_after_a_sentence(self):
         self.assertEqual(update.shorten("Word " * 20 + "end. " + "more " * 80), "Word " * 20 + "end.")
@@ -94,20 +96,31 @@ class BackupSourcesTest(unittest.TestCase):
     def test_wikipedia(self):
         found = update.parse_wikipedia(
             "<table><tr><th>Title</th><th>Release date</th></tr>"
-            "<tr><th><i><a>Road House 2</a></i><sup>[1]</sup></th><td>Action</td><td>March 31, 2027</td></tr>"
+            "<tr><th><i><a>Road House 2</a></i><sup>[1]</sup></th><td>Action comedy</td><td>March 31, 2027</td></tr>"
             "<tr><th>Phoolan</th><td>Drama</td><td>TBA</td></tr></table>")
-        self.assertEqual([(t["title"], t["date"]) for t in found], [("Road House 2", "2027-03-31")])
+        self.assertEqual([(t["title"], t["date"], t["genres"]) for t in found],
+                         [("Road House 2", "2027-03-31", ["action", "comedy"])])
 
     def test_tvmaze(self):
         def episode(name, number=1, season=1, channel="Prime Video", country=None):
             return {"airdate": "2027-03-01", "season": season, "number": number, "_embedded": {"show": {
-                "id": 9, "name": name, "summary": "<p><b>Tom</b> &amp; Jo.</p>", "url": "https://www.tvmaze.com/shows/9",
+                "id": name, "name": name, "summary": "<p><b>Tom</b> &amp; Jo.</p>", "url": "https://www.tvmaze.com/shows/9",
                 "webChannel": {"name": channel, "country": country}}}}
         found = update.parse_tvmaze([
             episode("Start"), episode("Late", number=2), episode("Yearly", season=2027),
             episode("Other", channel="Netflix"), episode("Abroad", country={"code": "IN"})])
-        self.assertEqual([(t["title"], t["season"]) for t in found], [("Start", 1), ("Yearly", None)])
-        self.assertEqual(found[0]["about"], "Tom & Jo.")
+        self.assertEqual([(t["title"], t["season"], t["premiere"]) for t in found],
+                         [("Start", 1, True), ("Late", 1, False), ("Yearly", None, True)])
+        self.assertEqual(found[0]["about"], {"en": "Tom & Jo."})
+
+    def test_tvmaze_joins_episodes_of_one_day(self):
+        def episode(number):
+            return {"airdate": "2026-12-23", "season": 3, "number": number, "_embedded": {"show": {
+                "id": 1, "name": "Maxton Hall", "url": "", "webChannel": {"name": "Prime Video"}}}}
+        [title] = update.parse_tvmaze([episode(6), episode(5)])
+        self.assertEqual((title["episodes"], title["premiere"]), ("5 and 6", False))
+        [title] = update.parse_tvmaze([episode(5), episode(6), episode(7)])
+        self.assertEqual(title["episodes"], "5 to 7")
 
 
 class ProofTest(unittest.TestCase):
@@ -117,7 +130,7 @@ class ProofTest(unittest.TestCase):
 
     def check(self, name, page, **values):
         item = title(name, "2027-05-05", "wikipedia", **values)
-        with unittest.mock.patch.object(update, "fetch", side_effect=[self.SITEMAP, page]) as fetch, \
+        with unittest.mock.patch.object(update, "fetch", side_effect=[self.SITEMAP, page, "<p>" + "Een verhaal. " * 6 + "</p>"]) as fetch, \
                 unittest.mock.patch.object(update.time, "sleep"):
             proof = update.add_proof([item], {}, NOW.date())
         # The answer is remembered: a second run downloads nothing.
@@ -128,6 +141,7 @@ class ProofTest(unittest.TestCase):
     def test_coming(self):
         item, _ = self.check("Voltron", "<p>De film is binnenkort te zien op <a>Amazon Prime Video</a></p>")
         self.assertEqual((item["nl"], item["link"]), ("coming", "https://www.filmvandaag.nl/film/1-voltron"))
+        self.assertTrue(item["about"]["nl"].startswith("Een verhaal."))
 
     def test_other_service_or_no_page(self):
         item, _ = self.check("Old Film", "<p>is binnenkort te zien op Netflix</p><a>Prime Video</a>")
@@ -137,8 +151,9 @@ class ProofTest(unittest.TestCase):
 
     def test_new_season_follows_older_seasons(self):
         page = "<p>Te zien op Prime Video (4 seizoenen)</p>"
-        self.assertTrue(update.says_coming({"season": 5}, page))
-        self.assertFalse(update.says_coming({"season": 1}, page))
+        self.assertTrue(update.says_coming({"season": 5, "premiere": True}, page))
+        self.assertTrue(update.says_coming({"season": 1, "premiere": False}, page))
+        self.assertFalse(update.says_coming({"season": 1, "premiere": True}, page))
 
 
 class UpdateTest(unittest.TestCase):
@@ -151,6 +166,15 @@ class UpdateTest(unittest.TestCase):
     def test_worldwide_titles_only_after_the_dutch_dates(self):
         self.assertEqual(names(run({}, **self.good)), ["Dutch 1", "Dutch 2", "Later"])
 
+    def test_running_series_are_added_once(self):
+        dutch = [title("Beast Games", "2026-12-22", "filmvandaag", premiere=False)]
+        world = [title("Beast Games", "2026-12-23", "tvmaze", premiere=False, season=3),
+                 title("Maxton Hall", "2026-12-23", "tvmaze", premiere=False, season=3)]
+        for item in dutch + world:
+            item["type"] = "series"
+        result = run({}, filmvandaag=lambda today: dutch, tvmaze=lambda today: world)
+        self.assertEqual(names(result), ["Beast Games", "Maxton Hall"])
+
     def test_dutch_site_down(self):
         old = run({}, **self.good)
         result = run(old, filmvandaag=fails, wikipedia=self.good["wikipedia"])
@@ -159,10 +183,10 @@ class UpdateTest(unittest.TestCase):
                          ["Dutch 1", "Early", "Later"])
 
     def test_details_are_remembered(self):
-        full = title("Show", "2026-12-21", "filmvandaag", season=2, about="A story.")
+        full = title("Show", "2026-12-21", "filmvandaag", season=2, about={"nl": "A story."})
         short = title("Show", "2026-12-21", "filmvandaag")
         result = run(run({}, filmvandaag=lambda today: [full]), filmvandaag=lambda today: [short])
-        self.assertEqual((result["titles"][0]["season"], result["titles"][0]["about"]), (2, "A story."))
+        self.assertEqual((result["titles"][0]["season"], result["titles"][0]["about"]), (2, {"nl": "A story."}))
 
     def test_everything_down_keeps_the_list(self):
         old = run({}, **self.good)

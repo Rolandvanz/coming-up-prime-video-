@@ -1,6 +1,6 @@
 {
-  "name": "Coming Up on Prime Video",
-  "short_name": "Coming Up",
+  "name": "Binnenkort op Prime Video",
+  "short_name": "Binnenkort",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

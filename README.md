@@ -8,12 +8,17 @@ It is free. It updates itself every morning. It does not use AI.
 
 ## How to use it
 
+- **NL / EN:** at the top. The page starts in Dutch in the Netherlands or with a Dutch browser, otherwise in English.
+- **Dark / Light:** at the top. Until you choose, the page follows your phone or computer.
 - **Films / Series:** show only films or only series.
+- **Genres:** tap one or more genres you like. Tap "All genres" to go back.
+- **New episodes of running series:** shows the next episode of series that are still running.
 - **Only confirmed for the Netherlands:** this is on. Untick it to see titles that may not come here.
-- **About:** a short text about the film or series.
-- **My list:** press the star on titles you like. Each phone or computer has its own list.
+- **About:** a short text about the film or series. Some texts are only in Dutch.
+- **My list:** press the star on titles you like.
 - **Remind me:** puts a reminder in Google Calendar, on the day or 1 week before.
 - **Catch up first:** shows when a new season has older seasons.
+- Every phone or computer remembers its own choices and its own list.
 - **On Android:** open the page in Chrome, tap ⋮, then **Add to Home screen**.
 
 ## How it works
@@ -31,7 +36,7 @@ GitHub can sometimes start the job later than planned.
 |---|---|---|
 | [FilmVandaag.nl](https://www.filmvandaag.nl/video-on-demand/amazon-prime-video/binnenkort-op-amazon-prime-video) | Films and series, about 5 weeks ahead | Yes |
 | [Wikipedia](https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films) | Prime Video films, further ahead | Worldwide date |
-| [TVmaze](https://www.tvmaze.com/api) | New seasons, further ahead | Worldwide date |
+| [TVmaze](https://www.tvmaze.com/api) | New seasons, and new episodes of running series | Worldwide date |
 
 For every worldwide title, the job looks for proof on FilmVandaag that it comes to Prime Video in the Netherlands:
 
@@ -78,7 +83,7 @@ There are no passwords, keys or paid services.
 | File | What it does |
 |---|---|
 | `scripts/update.py` | Collects the titles |
-| `site/` | The web page |
+| `site/` | The web page. All words are in `site/texts.js` |
 | `site/data/titles.json` | The list, made new every day |
 | `.github/workflows/update.yml` | The daily job |
 | `tests/` | Checks for the code |

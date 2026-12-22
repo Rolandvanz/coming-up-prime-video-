@@ -1,43 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coming Up on Prime Video</title>
-<meta name="description" content="New films and series coming to Prime Video in the Netherlands.">
+<title>Binnenkort op Prime Video</title>
+<meta name="description" content="Nieuwe films en series die naar Prime Video in Nederland komen.">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14202b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f3ea">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>Coming up on Prime Video</h1>
-  <p id="updated" role="status">Loading…</p>
-  <nav aria-label="Filter">
-    <button type="button" data-filter="all" aria-pressed="true">All</button>
-    <button type="button" data-filter="film" aria-pressed="false">Films</button>
-    <button type="button" data-filter="series" aria-pressed="false">Series</button>
-    <button type="button" data-filter="mine" aria-pressed="false">★ My list</button>
+  <div class="top">
+    <div class="languages" role="group" aria-label="Taal / Language">
+      <button type="button" data-language="nl" lang="nl" aria-label="Nederlands">NL</button>
+      <button type="button" data-language="en" lang="en" aria-label="English">EN</button>
+    </div>
+    <button type="button" id="theme"></button>
+  </div>
+  <h1 data-text="heading"></h1>
+  <p id="updated" role="status"></p>
+  <nav data-label="filter">
+    <button type="button" data-filter="all" data-text="all"></button>
+    <button type="button" data-filter="film" data-text="films"></button>
+    <button type="button" data-filter="series" data-text="series"></button>
+    <button type="button" data-filter="mine" data-text="mine"></button>
   </nav>
-  <label class="toggle"><input type="checkbox" id="only-nl" checked> Only confirmed for the Netherlands</label>
-  <label class="toggle"><input type="checkbox" id="weekly"> Show weekly episodes too</label>
+  <details class="genres">
+    <summary id="genre-title"></summary>
+    <div class="chips" id="genres"></div>
+  </details>
+  <label class="toggle"><input type="checkbox" id="only-nl"> <span data-text="onlyNl"></span></label>
+  <label class="toggle"><input type="checkbox" id="running"> <span data-text="running"></span></label>
 </header>
 <main id="list"></main>
 <footer>
-  <p>Dates can change. Dutch dates come from <a href="https://www.filmvandaag.nl/video-on-demand/amazon-prime-video/binnenkort-op-amazon-prime-video">FilmVandaag.nl</a>. Worldwide dates come from <a href="https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films">Wikipedia</a> and <a href="https://www.tvmaze.com">TVmaze</a> (both <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>).</p>
-  <p>This is a hobby page. It is not made by Amazon.</p>
+  <p><span data-text="sources"></span> <a href="https://www.filmvandaag.nl/video-on-demand/amazon-prime-video/binnenkort-op-amazon-prime-video">FilmVandaag.nl</a>, <a href="https://en.wikipedia.org/wiki/List_of_Amazon_Prime_Video_original_films">Wikipedia</a>, <a href="https://www.tvmaze.com">TVmaze</a> (Wikipedia + TVmaze: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>).</p>
+  <p data-text="disclaimer"></p>
 </footer>
 <dialog id="reminder" aria-labelledby="reminder-title">
   <h2 id="reminder-title"></h2>
-  <p>When do you want a reminder?</p>
+  <p data-text="when"></p>
   <a class="choice" id="remind-day" target="_blank" rel="noopener"></a>
   <a class="choice" id="remind-week" target="_blank" rel="noopener"></a>
-  <p class="hint">Google Calendar opens. Press Save there.</p>
-  <form method="dialog"><button>Close</button></form>
+  <p class="hint" data-text="calendarHint"></p>
+  <form method="dialog"><button data-text="close"></button></form>
 </dialog>
+<script src="texts.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
