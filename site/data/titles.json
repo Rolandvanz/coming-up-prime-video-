@@ -1,41 +1,19 @@
 {
- "checked": "2026-12-23T12:21:51+00:00",
+ "checked": "2026-12-24T12:30:32+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-23T12:21:51+00:00",
-  "tvmaze": "2026-12-23T12:21:51+00:00",
-  "wikipedia": "2026-12-23T12:21:51+00:00"
+  "filmvandaag": "2026-12-24T12:30:32+00:00",
+  "tvmaze": "2026-12-24T12:30:32+00:00",
+  "wikipedia": "2026-12-24T12:30:32+00:00"
  },
  "titles": [
-  {
-   "source": "filmvandaag",
-   "id": "serie/14920",
-   "title": "Beast Games",
-   "type": "series",
-   "date": "2026-12-23",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [
-    "spelshow",
-    "reality"
-   ],
-   "rating": 5.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
-   "year": 2024,
-   "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
-   },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-   "nl": "date"
-  },
   {
    "source": "filmvandaag",
    "id": "serie/16374",
    "title": "Beauty and the Geek",
    "type": "series",
-   "date": "2026-12-23",
-   "season": 2,
-   "episodes": "8",
+   "date": "2026-12-24",
+   "season": null,
+   "episodes": null,
    "premiere": false,
    "genres": [
     "komedie"
@@ -44,55 +22,9 @@
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
    "year": 2025,
    "about": {
-    "nl": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden."
+    "nl": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden. Met een hoger doel: Een levenslange vriendschap of misschien wel een romantische connectie."
    },
    "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
-   "nl": "date"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/63973",
-   "title": "Maxton Hall",
-   "type": "series",
-   "date": "2026-12-23",
-   "season": 3,
-   "episodes": "5 and 6",
-   "premiere": false,
-   "genres": [
-    "drama",
-    "romance",
-    "thriller"
-   ],
-   "rating": 6.4,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630934.jpg",
-   "year": null,
-   "about": {
-    "en": "When Ruby unwillingly witnesses an explosive secret at Maxton Hall Private School, arrogant millionaire heir James Beaufort is forced to confront the quick-witted scholarship student, much to his chagrin: He is determined to silence Ruby.",
-    "nl": "Als Ruby per ongeluk een explosief geheim ontdekt op de privéschool Maxton Hall, wordt de arrogante miljonairszoon James Beaufort tegen zijn zin in gedwongen om de gevatte beursscholier te confronteren. Hij is vastbesloten om Ruby het zwijgen op te leggen."
-   },
-   "link": "https://www.filmvandaag.nl/serie/13643-maxton-hall",
-   "nl": "coming"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/141844",
-   "title": "Verity",
-   "type": "film",
-   "date": "2026-12-23",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "thriller",
-    "drama"
-   ],
-   "rating": 6.0,
-   "poster": "https://static.filmvandaag.nl/covers/original/141000/141844.jpg?v=5&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "De film volgt de beroemde auteur Verity Crawford (Anne Hathaway) en Lowen Ashleigh (Dakota Johnson), een noodlijdende schrijfster die tijdelijk naar het afgelegen landhuis van de Crawfords verhuist om als ghostwriter voor Verity te werken."
-   },
-   "link": "https://www.filmvandaag.nl/film/141844-verity",
    "nl": "date"
   },
   {
@@ -226,6 +158,30 @@
    "nl": "date"
   },
   {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2026-12-29",
+   "season": 1,
+   "episodes": "3",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
    "source": "filmvandaag",
    "id": "serie/14920",
    "title": "Beast Games",
@@ -353,6 +309,30 @@
    },
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "nl": "date"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-05",
+   "season": 1,
+   "episodes": "4",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
   },
   {
    "source": "filmvandaag",
@@ -487,6 +467,30 @@
    "nl": "date"
   },
   {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-12",
+   "season": 1,
+   "episodes": "5",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
    "source": "filmvandaag",
    "id": "serie/14920",
    "title": "Beast Games",
@@ -619,6 +623,30 @@
   },
   {
    "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-19",
+   "season": 1,
+   "episodes": "6",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/96435",
    "title": "Fallout Shelter: The Experiment",
    "type": "series",
@@ -660,6 +688,53 @@
    },
    "link": "https://www.filmvandaag.nl/film/145354-our-fault-london",
    "nl": "date"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-26",
+   "season": 1,
+   "episodes": "7",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/90871",
+   "title": "American Gladiators",
+   "type": "series",
+   "date": "2027-01-27",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "action",
+    "sports"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/621/1554774.jpg",
+   "year": null,
+   "about": {
+    "en": "The iconic competition returns with each episode featuring weekend warriors from across the nation stepping into the Arena to face 16 powerful new Gladiators.",
+    "nl": "De serie volgt amateurdeelnemers die het opnemen tegen 16 American Gladiators in fysieke uitdagingen zoals Joust, Powerball, Hang Tough, The Wall, The Ring en Collision, met een prijs van 100.000 dollar en de kampioenstitel op het spel."
+   },
+   "link": "https://www.filmvandaag.nl/serie/17784-american-gladiators",
+   "nl": "coming"
   },
   {
    "source": "filmvandaag",
@@ -791,6 +866,30 @@
    },
    "link": "https://www.filmvandaag.nl/film/147787-how-to-rob-a-bank",
    "nl": "date"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-02-02",
+   "season": 1,
+   "episodes": "8",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
   },
   {
    "source": "tvmaze",
@@ -1142,22 +1241,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/75430": {
-   "checked": "2026-12-22",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-    "poster": "https://static.filmvandaag.nl/shows/14000/14920.jpg?v=2&width=80&aspect_ratio=40:57",
-    "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
-   }
-  },
-  "tvmaze/63973": {
-   "checked": "2026-12-22",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/13643-maxton-hall",
-    "poster": "https://static.filmvandaag.nl/shows/13000/13643.jpg?v=3&width=80&aspect_ratio=40:57",
-    "about": "Als Ruby per ongeluk een explosief geheim ontdekt op de privéschool Maxton Hall, wordt de arrogante miljonairszoon James Beaufort tegen zijn zin in gedwongen om de gevatte beursscholier te confronteren. Hij is vastbesloten om Ruby het zwijgen op te leggen."
-   }
-  },
   "tvmaze/59591": {
    "checked": "2026-12-22",
    "page": null
@@ -1172,6 +1255,14 @@
     "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
     "poster": "https://static.filmvandaag.nl/shows/16000/16340.jpg?v=1&width=80&aspect_ratio=40:57",
     "about": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
+   }
+  },
+  "tvmaze/75430": {
+   "checked": "2026-12-22",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+    "poster": "https://static.filmvandaag.nl/shows/14000/14920.jpg?v=2&width=80&aspect_ratio=40:57",
+    "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
    }
   },
   "tvmaze/66251": {
@@ -1281,30 +1372,25 @@
   "tvmaze/6755": {
    "checked": "2026-12-21",
    "page": null
+  },
+  "tvmaze/96169": {
+   "checked": "2026-12-24",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+    "poster": "https://static.filmvandaag.nl/shows/19000/19232.jpg?v=1&width=80&aspect_ratio=40:57",
+    "about": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   }
+  },
+  "tvmaze/90871": {
+   "checked": "2026-12-24",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/17784-american-gladiators",
+    "poster": "https://static.filmvandaag.nl/shows/17000/17784.jpg?v=1&width=80&aspect_ratio=40:57",
+    "about": "De serie volgt amateurdeelnemers die het opnemen tegen 16 American Gladiators in fysieke uitdagingen zoals Joust, Powerball, Hang Tough, The Wall, The Ring en Collision, met een prijs van 100.000 dollar en de kampioenstitel op het spel."
+   }
   }
  },
  "all_titles": [
-  {
-   "source": "filmvandaag",
-   "id": "serie/16374",
-   "title": "Beauty and the Geek",
-   "type": "series",
-   "date": "2026-12-23",
-   "season": 2,
-   "episodes": "8",
-   "premiere": false,
-   "genres": [
-    "komedie"
-   ],
-   "rating": 6.4,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden."
-   },
-   "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
-   "nl": "date"
-  },
   {
    "source": "filmvandaag",
    "id": "serie/19069",
@@ -1853,46 +1939,23 @@
   },
   {
    "source": "filmvandaag",
-   "id": "film/141844",
-   "title": "Verity",
-   "type": "film",
-   "date": "2026-12-23",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "thriller",
-    "drama"
-   ],
-   "rating": 6.0,
-   "poster": "https://static.filmvandaag.nl/covers/original/141000/141844.jpg?v=5&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "De film volgt de beroemde auteur Verity Crawford (Anne Hathaway) en Lowen Ashleigh (Dakota Johnson), een noodlijdende schrijfster die tijdelijk naar het afgelegen landhuis van de Crawfords verhuist om als ghostwriter voor Verity te werken."
-   },
-   "link": "https://www.filmvandaag.nl/film/141844-verity",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/14920",
-   "title": "Beast Games",
+   "id": "serie/16374",
+   "title": "Beauty and the Geek",
    "type": "series",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "season": null,
    "episodes": null,
    "premiere": false,
    "genres": [
-    "spelshow",
-    "reality"
+    "komedie"
    ],
-   "rating": 5.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
-   "year": 2024,
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
+   "year": 2025,
    "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
+    "nl": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden. Met een hoger doel: Een levenslange vriendschap of misschien wel een romantische connectie."
    },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
    "nl": "date"
   },
   {
@@ -2024,50 +2087,6 @@
   },
   {
    "source": "tvmaze",
-   "id": "tvmaze/75430",
-   "title": "Beast Games",
-   "type": "series",
-   "date": "2026-12-23",
-   "season": 3,
-   "episodes": "4 and 5",
-   "premiere": false,
-   "genres": [],
-   "rating": 5.9,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630931.jpg",
-   "year": null,
-   "about": {
-    "en": "From the groundbreaking mind of MrBeast comes a new, record-breaking competition series. A staggering 1,000 players compete in nail-biting, physical, mental, and social challenges, for a chance to win a whopping $5 million dollar cash prize.",
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
-   },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-   "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/63973",
-   "title": "Maxton Hall",
-   "type": "series",
-   "date": "2026-12-23",
-   "season": 3,
-   "episodes": "5 and 6",
-   "premiere": false,
-   "genres": [
-    "drama",
-    "romance",
-    "thriller"
-   ],
-   "rating": 6.4,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630934.jpg",
-   "year": null,
-   "about": {
-    "en": "When Ruby unwillingly witnesses an explosive secret at Maxton Hall Private School, arrogant millionaire heir James Beaufort is forced to confront the quick-witted scholarship student, much to his chagrin: He is determined to silence Ruby.",
-    "nl": "Als Ruby per ongeluk een explosief geheim ontdekt op de privéschool Maxton Hall, wordt de arrogante miljonairszoon James Beaufort tegen zijn zin in gedwongen om de gevatte beursscholier te confronteren. Hij is vastbesloten om Ruby het zwijgen op te leggen."
-   },
-   "link": "https://www.filmvandaag.nl/serie/13643-maxton-hall",
-   "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
    "id": "tvmaze/59591",
    "title": "Thursday Night Football on Prime Video",
    "type": "series",
@@ -2134,6 +2153,30 @@
   },
   {
    "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2026-12-29",
+   "season": 1,
+   "episodes": "3",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/75430",
    "title": "Beast Games",
    "type": "series",
@@ -2195,6 +2238,30 @@
   },
   {
    "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-05",
+   "season": 1,
+   "episodes": "4",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/75430",
    "title": "Beast Games",
    "type": "series",
@@ -2231,6 +2298,30 @@
     "nl": "Kaleb gaat voor het eerst alleen naar het buitenland en stapt ook voor het eerst in een vliegtuig. Zijn bestemming is Australië, waar hij ervan droomt rijk te worden in de landbouw."
    },
    "link": "https://www.filmvandaag.nl/serie/19118-kaleb-off-the-farm",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-12",
+   "season": 1,
+   "episodes": "5",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
    "nl": "coming"
   },
   {
@@ -2300,6 +2391,30 @@
   },
   {
    "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-19",
+   "season": 1,
+   "episodes": "6",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/83084",
    "title": "Bloodaxe",
    "type": "series",
@@ -2346,6 +2461,30 @@
   },
   {
    "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-01-26",
+   "season": 1,
+   "episodes": "7",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/73877",
    "title": "Criminal",
    "type": "series",
@@ -2387,6 +2526,53 @@
     "nl": "Fallout Shelter: The Experiment (serie, 2027) - FilmVandaag.nl"
    },
    "link": "https://www.filmvandaag.nl/serie/19135-fallout-shelter-the-experiment",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/90871",
+   "title": "American Gladiators",
+   "type": "series",
+   "date": "2027-01-27",
+   "season": 2,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "action",
+    "sports"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/621/1554774.jpg",
+   "year": null,
+   "about": {
+    "en": "The iconic competition returns with each episode featuring weekend warriors from across the nation stepping into the Arena to face 16 powerful new Gladiators.",
+    "nl": "De serie volgt amateurdeelnemers die het opnemen tegen 16 American Gladiators in fysieke uitdagingen zoals Joust, Powerball, Hang Tough, The Wall, The Ring en Collision, met een prijs van 100.000 dollar en de kampioenstitel op het spel."
+   },
+   "link": "https://www.filmvandaag.nl/serie/17784-american-gladiators",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/96169",
+   "title": "Eşref Tek",
+   "type": "series",
+   "date": "2027-02-02",
+   "season": 1,
+   "episodes": "8",
+   "premiere": false,
+   "genres": [
+    "drama",
+    "action",
+    "crime"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
+   "year": null,
+   "about": {
+    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
    "nl": "coming"
   },
   {
