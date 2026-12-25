@@ -1,51 +1,11 @@
 {
- "checked": "2026-12-24T12:30:32+00:00",
+ "checked": "2026-12-25T12:16:01+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-24T12:30:32+00:00",
-  "tvmaze": "2026-12-24T12:30:32+00:00",
-  "wikipedia": "2026-12-24T12:30:32+00:00"
+  "filmvandaag": "2026-12-25T12:16:01+00:00",
+  "tvmaze": "2026-12-25T12:16:01+00:00",
+  "wikipedia": "2026-12-25T12:16:01+00:00"
  },
  "titles": [
-  {
-   "source": "filmvandaag",
-   "id": "serie/16374",
-   "title": "Beauty and the Geek",
-   "type": "series",
-   "date": "2026-12-24",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [
-    "komedie"
-   ],
-   "rating": 6.4,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden. Met een hoger doel: Een levenslange vriendschap of misschien wel een romantische connectie."
-   },
-   "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
-   "nl": "date"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/59591",
-   "title": "Thursday Night Football on Prime Video",
-   "type": "series",
-   "date": "2026-12-24",
-   "season": 5,
-   "episodes": "15",
-   "premiere": false,
-   "genres": [],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/414/1036969.jpg",
-   "year": null,
-   "about": {
-    "en": "Thursday Night Football on Prime Video will provide members a unique viewing experience with interactive features that bring fans closer to the game, such as X-Ray and Next Gen Stats powered by AWS."
-   },
-   "link": "https://www.tvmaze.com/shows/59591/thursday-night-football-on-prime-video",
-   "nl": null
-  },
   {
    "source": "tvmaze",
    "id": "tvmaze/95047",
@@ -71,11 +31,93 @@
    "nl": null
   },
   {
+   "source": "tvmaze",
+   "id": "tvmaze/55278",
+   "title": "LOL: Si te ríes, pierdes",
+   "type": "series",
+   "date": "2026-12-25",
+   "season": 3,
+   "episodes": "5 and 6",
+   "premiere": false,
+   "genres": [
+    "comedy"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/316/791647.jpg",
+   "year": null,
+   "about": {
+    "en": "10 comedians face off for six hours in a row to keep a straight face, trying to make their opponents laugh."
+   },
+   "link": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes",
+   "nl": null
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157769",
+   "title": "Los médicos de Nietzsche",
+   "type": "film",
+   "date": "2026-12-25",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157769.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {
+    "nl": "In een ziekenhuis in Buenos Aires benadert dr. Esteban Rubinstein de algemene geneeskunde vanuit een perspectief dat losstaat van morele oordelen."
+   },
+   "link": "https://www.filmvandaag.nl/film/157769-los-medicos-de-nietzsche",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157768",
+   "title": "Men at Work: Selling Sex Online",
+   "type": "film",
+   "date": "2026-12-25",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "reality"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157768.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {
+    "nl": "Men at Work: Selling Sex Online (film, 2023) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/157768-men-at-work-selling-sex-online",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/18366",
+   "title": "Nocturne",
+   "type": "series",
+   "date": "2026-12-25",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/filmlijst/18000/18366.jpg?v=5",
+   "year": 2026,
+   "about": {
+    "nl": "Wanneer een slachtoffer van de beruchte seriemoordenaar Jurek Walter onverwachts levend opduikt, begint rechercheur Jonah Lynn een race tegen de klok om de enige persoon te vinden die nog vermist wordt, terwijl zijn protégé Saga Bauer undercover gaat om antwoorden te krijgen van de moordenaar zelf."
+   },
+   "link": "https://www.filmvandaag.nl/serie/18366-nocturne",
+   "nl": "date"
+  },
+  {
    "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "season": 1,
    "episodes": "7",
    "premiere": false,
@@ -1075,6 +1117,54 @@
   },
   {
    "source": "tvmaze",
+   "id": "tvmaze/44885",
+   "title": "The Legend of Vox Machina",
+   "type": "series",
+   "date": "2027-04-14",
+   "season": 5,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "comedy",
+    "adventure",
+    "fantasy"
+   ],
+   "rating": 7.9,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/541/1354629.jpg",
+   "year": null,
+   "about": {
+    "en": "The Legend of Vox Machina is an animated fantasy-adventure series for adults that follows Vox Machina, a band of misfits with a fondness for boozing and brawling.",
+    "nl": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
+   },
+   "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/44885",
+   "title": "The Legend of Vox Machina",
+   "type": "series",
+   "date": "2027-04-21",
+   "season": 5,
+   "episodes": "4 to 6",
+   "premiere": false,
+   "genres": [
+    "comedy",
+    "adventure",
+    "fantasy"
+   ],
+   "rating": 7.9,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/541/1354629.jpg",
+   "year": null,
+   "about": {
+    "en": "The Legend of Vox Machina is an animated fantasy-adventure series for adults that follows Vox Machina, a band of misfits with a fondness for boozing and brawling.",
+    "nl": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
+   },
+   "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
    "id": "tvmaze/79932",
    "title": "Off Campus",
    "type": "series",
@@ -1241,10 +1331,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/59591": {
-   "checked": "2026-12-22",
-   "page": null
-  },
   "tvmaze/95047": {
    "checked": "2026-12-22",
    "page": null
@@ -1257,6 +1343,14 @@
     "about": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
    }
   },
+  "tvmaze/96169": {
+   "checked": "2026-12-24",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+    "poster": "https://static.filmvandaag.nl/shows/19000/19232.jpg?v=1&width=80&aspect_ratio=40:57",
+    "about": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   }
+  },
   "tvmaze/75430": {
    "checked": "2026-12-22",
    "page": {
@@ -1264,6 +1358,10 @@
     "poster": "https://static.filmvandaag.nl/shows/14000/14920.jpg?v=2&width=80&aspect_ratio=40:57",
     "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
    }
+  },
+  "tvmaze/59591": {
+   "checked": "2026-12-22",
+   "page": null
   },
   "tvmaze/66251": {
    "checked": "2026-12-22",
@@ -1303,6 +1401,14 @@
     "link": "https://www.filmvandaag.nl/serie/16983-bloodaxe",
     "poster": "https://static.filmvandaag.nl/shows/16000/16983.jpg?v=1&width=80&aspect_ratio=40:57",
     "about": "Vikingkrijger Erik Bloodaxe en zijn vrouw Gunnhild strijden om de Noorse troon te midden van verraad en rivaliserende koningen. Hun saga trekt heersers uit Engeland en Scandinavië aan terwijl oorlog en chaos het koninkrijk overspoelen."
+   }
+  },
+  "tvmaze/90871": {
+   "checked": "2026-12-24",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/17784-american-gladiators",
+    "poster": "https://static.filmvandaag.nl/shows/17000/17784.jpg?v=1&width=80&aspect_ratio=40:57",
+    "about": "De serie volgt amateurdeelnemers die het opnemen tegen 16 American Gladiators in fysieke uitdagingen zoals Joust, Powerball, Hang Tough, The Wall, The Ring en Collision, met een prijs van 100.000 dollar en de kampioenstitel op het spel."
    }
   },
   "tvmaze/91117": {
@@ -1373,20 +1479,16 @@
    "checked": "2026-12-21",
    "page": null
   },
-  "tvmaze/96169": {
-   "checked": "2026-12-24",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
-    "poster": "https://static.filmvandaag.nl/shows/19000/19232.jpg?v=1&width=80&aspect_ratio=40:57",
-    "about": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
-   }
+  "tvmaze/55278": {
+   "checked": "2026-12-25",
+   "page": null
   },
-  "tvmaze/90871": {
-   "checked": "2026-12-24",
+  "tvmaze/44885": {
+   "checked": "2026-12-25",
    "page": {
-    "link": "https://www.filmvandaag.nl/serie/17784-american-gladiators",
-    "poster": "https://static.filmvandaag.nl/shows/17000/17784.jpg?v=1&width=80&aspect_ratio=40:57",
-    "about": "De serie volgt amateurdeelnemers die het opnemen tegen 16 American Gladiators in fysieke uitdagingen zoals Joust, Powerball, Hang Tough, The Wall, The Ring en Collision, met een prijs van 100.000 dollar en de kampioenstitel op het spel."
+    "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
+    "poster": "https://static.filmvandaag.nl/shows/8000/8616.jpg?v=3&width=80&aspect_ratio=40:57",
+    "about": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
    }
   }
  },
@@ -1396,7 +1498,7 @@
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "season": 1,
    "episodes": "7",
    "premiere": false,
@@ -1939,23 +2041,63 @@
   },
   {
    "source": "filmvandaag",
-   "id": "serie/16374",
-   "title": "Beauty and the Geek",
+   "id": "serie/18366",
+   "title": "Nocturne",
    "type": "series",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "season": null,
    "episodes": null,
    "premiere": false,
-   "genres": [
-    "komedie"
-   ],
-   "rating": 6.4,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16374.jpg?v=1&width=240",
-   "year": 2025,
+   "genres": [],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/filmlijst/18000/18366.jpg?v=5",
+   "year": 2026,
    "about": {
-    "nl": "Worden tegenpolen echt tot elkaar aangetrokken? Beauties en Geeks worden aan elkaar gekoppeld en werken samen om het sterkste koppel te worden. Met een hoger doel: Een levenslange vriendschap of misschien wel een romantische connectie."
+    "nl": "Wanneer een slachtoffer van de beruchte seriemoordenaar Jurek Walter onverwachts levend opduikt, begint rechercheur Jonah Lynn een race tegen de klok om de enige persoon te vinden die nog vermist wordt, terwijl zijn protégé Saga Bauer undercover gaat om antwoorden te krijgen van de moordenaar zelf."
    },
-   "link": "https://www.filmvandaag.nl/serie/16374-beauty-and-the-geek",
+   "link": "https://www.filmvandaag.nl/serie/18366-nocturne",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157769",
+   "title": "Los médicos de Nietzsche",
+   "type": "film",
+   "date": "2026-12-25",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157769.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {
+    "nl": "In een ziekenhuis in Buenos Aires benadert dr. Esteban Rubinstein de algemene geneeskunde vanuit een perspectief dat losstaat van morele oordelen."
+   },
+   "link": "https://www.filmvandaag.nl/film/157769-los-medicos-de-nietzsche",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157768",
+   "title": "Men at Work: Selling Sex Online",
+   "type": "film",
+   "date": "2026-12-25",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "reality"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157768.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {
+    "nl": "Men at Work: Selling Sex Online (film, 2023) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/157768-men-at-work-selling-sex-online",
    "nl": "date"
   },
   {
@@ -2087,25 +2229,6 @@
   },
   {
    "source": "tvmaze",
-   "id": "tvmaze/59591",
-   "title": "Thursday Night Football on Prime Video",
-   "type": "series",
-   "date": "2026-12-24",
-   "season": 5,
-   "episodes": "15",
-   "premiere": false,
-   "genres": [],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/414/1036969.jpg",
-   "year": null,
-   "about": {
-    "en": "Thursday Night Football on Prime Video will provide members a unique viewing experience with interactive features that bring fans closer to the game, such as X-Ray and Next Gen Stats powered by AWS."
-   },
-   "link": "https://www.tvmaze.com/shows/59591/thursday-night-football-on-prime-video",
-   "nl": null
-  },
-  {
-   "source": "tvmaze",
    "id": "tvmaze/95047",
    "title": "Demons' Crest",
    "type": "series",
@@ -2126,6 +2249,27 @@
     "en": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano."
    },
    "link": "https://www.tvmaze.com/shows/95047/demons-crest",
+   "nl": null
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/55278",
+   "title": "LOL: Si te ríes, pierdes",
+   "type": "series",
+   "date": "2026-12-25",
+   "season": 3,
+   "episodes": "5 and 6",
+   "premiere": false,
+   "genres": [
+    "comedy"
+   ],
+   "rating": null,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/316/791647.jpg",
+   "year": null,
+   "about": {
+    "en": "10 comedians face off for six hours in a row to keep a straight face, trying to make their opponents laugh."
+   },
+   "link": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes",
    "nl": null
   },
   {
@@ -2734,6 +2878,54 @@
     "nl": "In 'The Mighty Nein' volgen we een groep onhandige avonturiers in de wereld van Wildemount. Ze hebben moeite met hun verleden en geheimen terwijl ze verzeild raken in een conflict rond een krachtig artefact dat de realiteit kan vormgeven, bekend als The Beacon."
    },
    "link": "https://www.filmvandaag.nl/serie/16562-the-mighty-nein",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/44885",
+   "title": "The Legend of Vox Machina",
+   "type": "series",
+   "date": "2027-04-14",
+   "season": 5,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "comedy",
+    "adventure",
+    "fantasy"
+   ],
+   "rating": 7.9,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/541/1354629.jpg",
+   "year": null,
+   "about": {
+    "en": "The Legend of Vox Machina is an animated fantasy-adventure series for adults that follows Vox Machina, a band of misfits with a fondness for boozing and brawling.",
+    "nl": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
+   },
+   "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
+   "nl": "coming"
+  },
+  {
+   "source": "tvmaze",
+   "id": "tvmaze/44885",
+   "title": "The Legend of Vox Machina",
+   "type": "series",
+   "date": "2027-04-21",
+   "season": 5,
+   "episodes": "4 to 6",
+   "premiere": false,
+   "genres": [
+    "comedy",
+    "adventure",
+    "fantasy"
+   ],
+   "rating": 7.9,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/541/1354629.jpg",
+   "year": null,
+   "about": {
+    "en": "The Legend of Vox Machina is an animated fantasy-adventure series for adults that follows Vox Machina, a band of misfits with a fondness for boozing and brawling.",
+    "nl": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
+   },
+   "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
    "nl": "coming"
   },
   {
