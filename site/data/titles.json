@@ -1,145 +1,17 @@
 {
- "checked": "2026-12-25T12:16:01+00:00",
+ "checked": "2026-12-26T11:43:13+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-25T12:16:01+00:00",
-  "tvmaze": "2026-12-25T12:16:01+00:00",
-  "wikipedia": "2026-12-25T12:16:01+00:00"
+  "filmvandaag": "2026-12-26T11:43:13+00:00",
+  "tvmaze": "2026-12-26T11:43:13+00:00",
+  "wikipedia": "2026-12-26T11:43:13+00:00"
  },
  "titles": [
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/95047",
-   "title": "Demons' Crest",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": 1,
-   "episodes": "9",
-   "premiere": false,
-   "genres": [
-    "action",
-    "adventure",
-    "anime",
-    "fantasy"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616248.jpg",
-   "year": null,
-   "about": {
-    "en": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano."
-   },
-   "link": "https://www.tvmaze.com/shows/95047/demons-crest",
-   "nl": null
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/55278",
-   "title": "LOL: Si te ríes, pierdes",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": 3,
-   "episodes": "5 and 6",
-   "premiere": false,
-   "genres": [
-    "comedy"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/316/791647.jpg",
-   "year": null,
-   "about": {
-    "en": "10 comedians face off for six hours in a row to keep a straight face, trying to make their opponents laugh."
-   },
-   "link": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes",
-   "nl": null
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/157769",
-   "title": "Los médicos de Nietzsche",
-   "type": "film",
-   "date": "2026-12-25",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "documentaire"
-   ],
-   "rating": 6.9,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157769.jpg?v=1&width=240",
-   "year": 2023,
-   "about": {
-    "nl": "In een ziekenhuis in Buenos Aires benadert dr. Esteban Rubinstein de algemene geneeskunde vanuit een perspectief dat losstaat van morele oordelen."
-   },
-   "link": "https://www.filmvandaag.nl/film/157769-los-medicos-de-nietzsche",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/157768",
-   "title": "Men at Work: Selling Sex Online",
-   "type": "film",
-   "date": "2026-12-25",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "reality"
-   ],
-   "rating": 6.7,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157768.jpg?v=1&width=240",
-   "year": 2023,
-   "about": {
-    "nl": "Men at Work: Selling Sex Online (film, 2023) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/film/157768-men-at-work-selling-sex-online",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/18366",
-   "title": "Nocturne",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [],
-   "rating": null,
-   "poster": "https://static.filmvandaag.nl/shows/filmlijst/18000/18366.jpg?v=5",
-   "year": 2026,
-   "about": {
-    "nl": "Wanneer een slachtoffer van de beruchte seriemoordenaar Jurek Walter onverwachts levend opduikt, begint rechercheur Jonah Lynn een race tegen de klok om de enige persoon te vinden die nog vermist wordt, terwijl zijn protégé Saga Bauer undercover gaat om antwoorden te krijgen van de moordenaar zelf."
-   },
-   "link": "https://www.filmvandaag.nl/serie/18366-nocturne",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/19069",
-   "title": "The Sacred Jewel",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": 1,
-   "episodes": "7",
-   "premiere": false,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
-   "nl": "date"
-  },
   {
    "source": "filmvandaag",
    "id": "film/149241",
    "title": "Spa Weekend",
    "type": "film",
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -160,7 +32,7 @@
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "season": 1,
    "episodes": "8",
    "premiere": false,
@@ -1331,10 +1203,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/95047": {
-   "checked": "2026-12-22",
-   "page": null
-  },
   "tvmaze/85351": {
    "checked": "2026-12-22",
    "page": {
@@ -1459,6 +1327,14 @@
     "about": "In 'The Mighty Nein' volgen we een groep onhandige avonturiers in de wereld van Wildemount. Ze hebben moeite met hun verleden en geheimen terwijl ze verzeild raken in een conflict rond een krachtig artefact dat de realiteit kan vormgeven, bekend als The Beacon."
    }
   },
+  "tvmaze/44885": {
+   "checked": "2026-12-25",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
+    "poster": "https://static.filmvandaag.nl/shows/8000/8616.jpg?v=3&width=80&aspect_ratio=40:57",
+    "about": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
+   }
+  },
   "tvmaze/79932": {
    "checked": "2026-12-22",
    "page": {
@@ -1478,49 +1354,15 @@
   "tvmaze/6755": {
    "checked": "2026-12-21",
    "page": null
-  },
-  "tvmaze/55278": {
-   "checked": "2026-12-25",
-   "page": null
-  },
-  "tvmaze/44885": {
-   "checked": "2026-12-25",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/8616-the-legend-of-vox-machina",
-    "poster": "https://static.filmvandaag.nl/shows/8000/8616.jpg?v=3&width=80&aspect_ratio=40:57",
-    "about": "Een geanimeerde fantasie-avonturenserie voor volwassenen die Vox Machina volgt, een groepje buitenbeentjes met een voorliefde voor zuipen en knokken."
-   }
   }
  },
  "all_titles": [
   {
    "source": "filmvandaag",
-   "id": "serie/19069",
-   "title": "The Sacred Jewel",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": 1,
-   "episodes": "7",
-   "premiere": false,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
    "id": "film/149241",
    "title": "Spa Weekend",
    "type": "film",
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -1541,7 +1383,7 @@
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "season": 1,
    "episodes": "8",
    "premiere": false,
@@ -2040,67 +1882,6 @@
    "nl": "date"
   },
   {
-   "source": "filmvandaag",
-   "id": "serie/18366",
-   "title": "Nocturne",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [],
-   "rating": null,
-   "poster": "https://static.filmvandaag.nl/shows/filmlijst/18000/18366.jpg?v=5",
-   "year": 2026,
-   "about": {
-    "nl": "Wanneer een slachtoffer van de beruchte seriemoordenaar Jurek Walter onverwachts levend opduikt, begint rechercheur Jonah Lynn een race tegen de klok om de enige persoon te vinden die nog vermist wordt, terwijl zijn protégé Saga Bauer undercover gaat om antwoorden te krijgen van de moordenaar zelf."
-   },
-   "link": "https://www.filmvandaag.nl/serie/18366-nocturne",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/157769",
-   "title": "Los médicos de Nietzsche",
-   "type": "film",
-   "date": "2026-12-25",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "documentaire"
-   ],
-   "rating": 6.9,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157769.jpg?v=1&width=240",
-   "year": 2023,
-   "about": {
-    "nl": "In een ziekenhuis in Buenos Aires benadert dr. Esteban Rubinstein de algemene geneeskunde vanuit een perspectief dat losstaat van morele oordelen."
-   },
-   "link": "https://www.filmvandaag.nl/film/157769-los-medicos-de-nietzsche",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/157768",
-   "title": "Men at Work: Selling Sex Online",
-   "type": "film",
-   "date": "2026-12-25",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "reality"
-   ],
-   "rating": 6.7,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157768.jpg?v=1&width=240",
-   "year": 2023,
-   "about": {
-    "nl": "Men at Work: Selling Sex Online (film, 2023) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/film/157768-men-at-work-selling-sex-online",
-   "nl": "date"
-  },
-  {
    "source": "wikipedia",
    "id": "wikipedia/youdeserveeachother",
    "title": "You Deserve Each Other",
@@ -2226,51 +2007,6 @@
    },
    "link": "https://www.filmvandaag.nl/film/151997-the-summer-i-turned-pretty-the-movie",
    "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/95047",
-   "title": "Demons' Crest",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": 1,
-   "episodes": "9",
-   "premiere": false,
-   "genres": [
-    "action",
-    "adventure",
-    "anime",
-    "fantasy"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616248.jpg",
-   "year": null,
-   "about": {
-    "en": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano."
-   },
-   "link": "https://www.tvmaze.com/shows/95047/demons-crest",
-   "nl": null
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/55278",
-   "title": "LOL: Si te ríes, pierdes",
-   "type": "series",
-   "date": "2026-12-25",
-   "season": 3,
-   "episodes": "5 and 6",
-   "premiere": false,
-   "genres": [
-    "comedy"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/316/791647.jpg",
-   "year": null,
-   "about": {
-    "en": "10 comedians face off for six hours in a row to keep a straight face, trying to make their opponents laugh."
-   },
-   "link": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes",
-   "nl": null
   },
   {
    "source": "tvmaze",
