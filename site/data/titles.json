@@ -1,60 +1,17 @@
 {
- "checked": "2026-12-26T11:43:13+00:00",
+ "checked": "2026-12-27T11:49:36+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-26T11:43:13+00:00",
-  "tvmaze": "2026-12-26T11:43:13+00:00",
-  "wikipedia": "2026-12-26T11:43:13+00:00"
+  "filmvandaag": "2026-12-27T11:49:36+00:00",
+  "tvmaze": "2026-12-27T11:49:36+00:00",
+  "wikipedia": "2026-12-27T11:49:36+00:00"
  },
  "titles": [
-  {
-   "source": "filmvandaag",
-   "id": "film/149241",
-   "title": "Spa Weekend",
-   "type": "film",
-   "date": "2026-12-26",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "komedie"
-   ],
-   "rating": 5.1,
-   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "Drie vrienden gaan op een spaweekend dat volledig uit de hand loopt wanneer hun rampzalige vriend zich bij hen voegt, met hilarische gevolgen tot gevolg."
-   },
-   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/19069",
-   "title": "The Sacred Jewel",
-   "type": "series",
-   "date": "2026-12-26",
-   "season": 1,
-   "episodes": "8",
-   "premiere": false,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
-   "nl": "date"
-  },
   {
    "source": "filmvandaag",
    "id": "serie/16340",
    "title": "One Night in Idaho: The College Murders",
    "type": "series",
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "season": 2,
    "episodes": null,
    "premiere": true,
@@ -69,6 +26,49 @@
     "nl": "Volg de moorden op de Universiteit van Idaho in 2022, het onderzoek en het aankomende proces tegen Bryan Kohberger."
    },
    "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/149241",
+   "title": "Spa Weekend",
+   "type": "film",
+   "date": "2026-12-27",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 5.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "In 'Spa Weekend' boeken jeugdvriendinnen Jane (Leslie Mann), Sophie (Anna Faris) en Coco (Michelle Buteau) een luxe spa-uitje in Palm Springs. Uitgeblust door hun drukke levens hopen ze er helemaal tot rust te komen."
+   },
+   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2026-12-27",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "nl": "date"
   },
   {
@@ -1359,53 +1359,10 @@
  "all_titles": [
   {
    "source": "filmvandaag",
-   "id": "film/149241",
-   "title": "Spa Weekend",
-   "type": "film",
-   "date": "2026-12-26",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "komedie"
-   ],
-   "rating": 5.1,
-   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "Drie vrienden gaan op een spaweekend dat volledig uit de hand loopt wanneer hun rampzalige vriend zich bij hen voegt, met hilarische gevolgen tot gevolg."
-   },
-   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/19069",
-   "title": "The Sacred Jewel",
-   "type": "series",
-   "date": "2026-12-26",
-   "season": 1,
-   "episodes": "8",
-   "premiere": false,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
    "id": "serie/16340",
    "title": "One Night in Idaho: The College Murders",
    "type": "series",
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "season": 2,
    "episodes": null,
    "premiere": true,
@@ -1879,6 +1836,49 @@
     "nl": "In How to Rob a Bank streamt een bende bankrovers hun gewaagde overvallen. Ze zijn weliswaar heel handig met sociale media, maar beseffen niet dat ze door hun groeiende populariteit de aandacht trekken van een ervaren FBI-agent en een briljante softwareontwerper."
    },
    "link": "https://www.filmvandaag.nl/film/147787-how-to-rob-a-bank",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/149241",
+   "title": "Spa Weekend",
+   "type": "film",
+   "date": "2026-12-27",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 5.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "In 'Spa Weekend' boeken jeugdvriendinnen Jane (Leslie Mann), Sophie (Anna Faris) en Coco (Michelle Buteau) een luxe spa-uitje in Palm Springs. Uitgeblust door hun drukke levens hopen ze er helemaal tot rust te komen."
+   },
+   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19069",
+   "title": "The Sacred Jewel",
+   "type": "series",
+   "date": "2026-12-27",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
    "nl": "date"
   },
   {
