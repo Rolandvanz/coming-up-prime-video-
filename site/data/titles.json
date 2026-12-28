@@ -1,20 +1,39 @@
 {
- "checked": "2026-12-27T11:49:36+00:00",
+ "checked": "2026-12-28T14:22:07+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-27T11:49:36+00:00",
-  "tvmaze": "2026-12-27T11:49:36+00:00",
-  "wikipedia": "2026-12-27T11:49:36+00:00"
+  "filmvandaag": "2026-12-28T14:22:07+00:00",
+  "tvmaze": "2026-12-28T14:22:07+00:00",
+  "wikipedia": "2026-12-28T14:22:07+00:00"
  },
  "titles": [
+  {
+   "source": "filmvandaag",
+   "id": "serie/19317",
+   "title": "Girlfriends' Guide to Divorce",
+   "type": "series",
+   "date": "2026-12-28",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19317.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {
+    "nl": "Girlfriends' Guide to Divorce (serie, 2014–2018) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/serie/19317-girlfriends-guide-to-divorce",
+   "nl": "date"
+  },
   {
    "source": "filmvandaag",
    "id": "serie/16340",
    "title": "One Night in Idaho: The College Murders",
    "type": "series",
-   "date": "2026-12-27",
-   "season": 2,
+   "date": "2026-12-28",
+   "season": null,
    "episodes": null,
-   "premiere": true,
+   "premiere": false,
    "genres": [
     "documentaire",
     "misdaad"
@@ -23,52 +42,31 @@
    "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
    "year": 2025,
    "about": {
-    "nl": "Volg de moorden op de Universiteit van Idaho in 2022, het onderzoek en het aankomende proces tegen Bryan Kohberger."
+    "nl": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
    },
    "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/149241",
-   "title": "Spa Weekend",
+   "id": "film/143558",
+   "title": "Redux Redux",
    "type": "film",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "komedie"
-   ],
-   "rating": 5.1,
-   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "In 'Spa Weekend' boeken jeugdvriendinnen Jane (Leslie Mann), Sophie (Anna Faris) en Coco (Michelle Buteau) een luxe spa-uitje in Palm Springs. Uitgeblust door hun drukke levens hopen ze er helemaal tot rust te komen."
-   },
-   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/19069",
-   "title": "The Sacred Jewel",
-   "type": "series",
-   "date": "2026-12-27",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [
     "actie",
-    "drama"
+    "avontuur"
    ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
-   "year": 2026,
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/143000/143558.jpg?v=2&width=240",
+   "year": 2025,
    "about": {
-    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
+    "nl": "Irene Kelly reist door parallelle universums en vermoordt herhaaldelijk de moordenaar van haar dochter. Terwijl ze verteerd wordt door wraak, hangt haar menselijkheid aan een zijden draadje."
    },
-   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "link": "https://www.filmvandaag.nl/film/143558-redux-redux",
    "nl": "date"
   },
   {
@@ -919,6 +917,28 @@
    "nl": "coming"
   },
   {
+   "source": "filmvandaag",
+   "id": "film/157606",
+   "title": "Blame It on Rome",
+   "type": "film",
+   "date": "2027-02-26",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157606.jpg?v=1&width=240",
+   "year": 2027,
+   "about": {
+    "nl": "Billie, een ambitieuze kunsthandelaar uit New York, reist naar Rome om een waardevol schilderij te kopen. Als haar verloofde bekent verliefd te zijn op een ander, raakt ze overstuur, verprutst ze de deal en verliest ze haar baan."
+   },
+   "link": "https://www.filmvandaag.nl/film/157606-blame-it-on-rome",
+   "nl": "date"
+  },
+  {
    "source": "tvmaze",
    "id": "tvmaze/78642",
    "title": "Vought Rising",
@@ -1176,7 +1196,7 @@
    "page": null
   },
   "wikipedia/storm": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "page": null
   },
   "wikipedia/roadhouse2": {
@@ -1280,11 +1300,11 @@
    }
   },
   "tvmaze/91117": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "page": null
   },
   "tvmaze/96599": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "page": null
   },
   "tvmaze/74993": {
@@ -1344,41 +1364,19 @@
    }
   },
   "tvmaze/6759": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "page": null
   },
   "tvmaze/86508": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "page": null
   },
   "tvmaze/6755": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "page": null
   }
  },
  "all_titles": [
-  {
-   "source": "filmvandaag",
-   "id": "serie/16340",
-   "title": "One Night in Idaho: The College Murders",
-   "type": "series",
-   "date": "2026-12-27",
-   "season": 2,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "documentaire",
-    "misdaad"
-   ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Volg de moorden op de Universiteit van Idaho in 2022, het onderzoek en het aankomende proces tegen Bryan Kohberger."
-   },
-   "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
-   "nl": "date"
-  },
   {
    "source": "filmvandaag",
    "id": "film/148377",
@@ -1840,45 +1838,87 @@
   },
   {
    "source": "filmvandaag",
-   "id": "film/149241",
-   "title": "Spa Weekend",
+   "id": "film/157606",
+   "title": "Blame It on Rome",
    "type": "film",
-   "date": "2026-12-27",
+   "date": "2027-02-26",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "komedie"
+    "komedie",
+    "romantiek"
    ],
-   "rating": 5.1,
-   "poster": "https://static.filmvandaag.nl/covers/original/149000/149241.jpg?v=1&width=240",
-   "year": 2026,
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157606.jpg?v=1&width=240",
+   "year": 2027,
    "about": {
-    "nl": "In 'Spa Weekend' boeken jeugdvriendinnen Jane (Leslie Mann), Sophie (Anna Faris) en Coco (Michelle Buteau) een luxe spa-uitje in Palm Springs. Uitgeblust door hun drukke levens hopen ze er helemaal tot rust te komen."
+    "nl": "Billie, een ambitieuze kunsthandelaar uit New York, reist naar Rome om een waardevol schilderij te kopen. Als haar verloofde bekent verliefd te zijn op een ander, raakt ze overstuur, verprutst ze de deal en verliest ze haar baan."
    },
-   "link": "https://www.filmvandaag.nl/film/149241-spa-weekend",
+   "link": "https://www.filmvandaag.nl/film/157606-blame-it-on-rome",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/19069",
-   "title": "The Sacred Jewel",
+   "id": "film/143558",
+   "title": "Redux Redux",
+   "type": "film",
+   "date": "2026-12-28",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/143000/143558.jpg?v=2&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "Irene Kelly reist door parallelle universums en vermoordt herhaaldelijk de moordenaar van haar dochter. Terwijl ze verteerd wordt door wraak, hangt haar menselijkheid aan een zijden draadje."
+   },
+   "link": "https://www.filmvandaag.nl/film/143558-redux-redux",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19317",
+   "title": "Girlfriends' Guide to Divorce",
    "type": "series",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19317.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {
+    "nl": "Girlfriends' Guide to Divorce (serie, 2014–2018) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/serie/19317-girlfriends-guide-to-divorce",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16340",
+   "title": "One Night in Idaho: The College Murders",
+   "type": "series",
+   "date": "2026-12-28",
    "season": null,
    "episodes": null,
    "premiere": false,
    "genres": [
-    "actie",
-    "drama"
+    "documentaire",
+    "misdaad"
    ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
-   "year": 2026,
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
+   "year": 2025,
    "about": {
-    "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
+    "nl": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
    },
-   "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
    "nl": "date"
   },
   {
