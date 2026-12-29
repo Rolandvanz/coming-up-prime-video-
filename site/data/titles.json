@@ -1,72 +1,31 @@
 {
- "checked": "2026-12-28T14:22:07+00:00",
+ "checked": "2026-12-29T13:34:38+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-28T14:22:07+00:00",
-  "tvmaze": "2026-12-28T14:22:07+00:00",
-  "wikipedia": "2026-12-28T14:22:07+00:00"
+  "filmvandaag": "2026-12-29T13:34:38+00:00",
+  "tvmaze": "2026-12-29T13:34:38+00:00",
+  "wikipedia": "2026-12-29T13:34:38+00:00"
  },
  "titles": [
   {
    "source": "filmvandaag",
-   "id": "serie/19317",
-   "title": "Girlfriends' Guide to Divorce",
+   "id": "serie/14920",
+   "title": "Beast Games",
    "type": "series",
-   "date": "2026-12-28",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19317.jpg?v=1&width=240",
-   "year": 2014,
-   "about": {
-    "nl": "Girlfriends' Guide to Divorce (serie, 2014–2018) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/serie/19317-girlfriends-guide-to-divorce",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/16340",
-   "title": "One Night in Idaho: The College Murders",
-   "type": "series",
-   "date": "2026-12-28",
-   "season": null,
-   "episodes": null,
+   "date": "2026-12-29",
+   "season": 3,
+   "episodes": "6 and 7",
    "premiere": false,
    "genres": [
-    "documentaire",
-    "misdaad"
+    "spelshow",
+    "reality"
    ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
-   "year": 2025,
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "year": 2024,
    "about": {
-    "nl": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
+    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten."
    },
-   "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/143558",
-   "title": "Redux Redux",
-   "type": "film",
-   "date": "2026-12-28",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "avontuur"
-   ],
-   "rating": 6.2,
-   "poster": "https://static.filmvandaag.nl/covers/original/143000/143558.jpg?v=2&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Irene Kelly reist door parallelle universums en vermoordt herhaaldelijk de moordenaar van haar dochter. Terwijl ze verteerd wordt door wraak, hangt haar menselijkheid aan een zijden draadje."
-   },
-   "link": "https://www.filmvandaag.nl/film/143558-redux-redux",
+   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "nl": "date"
   },
   {
@@ -95,32 +54,10 @@
   },
   {
    "source": "filmvandaag",
-   "id": "serie/14920",
-   "title": "Beast Games",
-   "type": "series",
-   "date": "2026-12-30",
-   "season": 3,
-   "episodes": "6 and 7",
-   "premiere": false,
-   "genres": [
-    "spelshow",
-    "reality"
-   ],
-   "rating": 5.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
-   "year": 2024,
-   "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten."
-   },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
    "id": "film/148377",
    "title": "Motor City",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-29",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -1192,7 +1129,7 @@
    }
   },
   "wikipedia/baawri": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-29",
    "page": null
   },
   "wikipedia/storm": {
@@ -1223,14 +1160,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/85351": {
-   "checked": "2026-12-22",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
-    "poster": "https://static.filmvandaag.nl/shows/16000/16340.jpg?v=1&width=80&aspect_ratio=40:57",
-    "about": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
-   }
-  },
   "tvmaze/96169": {
    "checked": "2026-12-24",
    "page": {
@@ -1248,7 +1177,7 @@
    }
   },
   "tvmaze/59591": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-29",
    "page": null
   },
   "tvmaze/66251": {
@@ -1382,7 +1311,7 @@
    "id": "film/148377",
    "title": "Motor City",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-29",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -1404,7 +1333,7 @@
    "id": "serie/14920",
    "title": "Beast Games",
    "type": "series",
-   "date": "2026-12-30",
+   "date": "2026-12-29",
    "season": 3,
    "episodes": "6 and 7",
    "premiere": false,
@@ -1859,69 +1788,6 @@
    "nl": "date"
   },
   {
-   "source": "filmvandaag",
-   "id": "film/143558",
-   "title": "Redux Redux",
-   "type": "film",
-   "date": "2026-12-28",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "avontuur"
-   ],
-   "rating": 6.2,
-   "poster": "https://static.filmvandaag.nl/covers/original/143000/143558.jpg?v=2&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Irene Kelly reist door parallelle universums en vermoordt herhaaldelijk de moordenaar van haar dochter. Terwijl ze verteerd wordt door wraak, hangt haar menselijkheid aan een zijden draadje."
-   },
-   "link": "https://www.filmvandaag.nl/film/143558-redux-redux",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/19317",
-   "title": "Girlfriends' Guide to Divorce",
-   "type": "series",
-   "date": "2026-12-28",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19317.jpg?v=1&width=240",
-   "year": 2014,
-   "about": {
-    "nl": "Girlfriends' Guide to Divorce (serie, 2014–2018) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/serie/19317-girlfriends-guide-to-divorce",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/16340",
-   "title": "One Night in Idaho: The College Murders",
-   "type": "series",
-   "date": "2026-12-28",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [
-    "documentaire",
-    "misdaad"
-   ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16340.jpg?v=1&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
-   "nl": "date"
-  },
-  {
    "source": "wikipedia",
    "id": "wikipedia/youdeserveeachother",
    "title": "You Deserve Each Other",
@@ -2046,29 +1912,6 @@
     "nl": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    },
    "link": "https://www.filmvandaag.nl/film/151997-the-summer-i-turned-pretty-the-movie",
-   "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/85351",
-   "title": "One Night in Idaho: The College Murders",
-   "type": "series",
-   "date": "2026-12-28",
-   "season": 2,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "crime",
-    "history"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/578/1445067.jpg",
-   "year": null,
-   "about": {
-    "en": "In the middle of the night on November 13th, 2022, four University students were brutally murdered in an off-campus house in the quiet college town of Moscow, Idaho.",
-    "nl": "One Night in Idaho: The College Murders (serie, 2025– ) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/serie/16340-one-night-in-idaho-the-college-murders",
    "nl": "coming"
   },
   {
