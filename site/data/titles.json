@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-29T13:34:38+00:00",
+ "checked": "2026-12-30T12:52:30+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-29T13:34:38+00:00",
-  "tvmaze": "2026-12-29T13:34:38+00:00",
-  "wikipedia": "2026-12-29T13:34:38+00:00"
+  "filmvandaag": "2026-12-30T12:52:30+00:00",
+  "tvmaze": "2026-12-30T12:52:30+00:00",
+  "wikipedia": "2026-12-30T12:52:30+00:00"
  },
  "titles": [
   {
@@ -11,9 +11,9 @@
    "id": "serie/14920",
    "title": "Beast Games",
    "type": "series",
-   "date": "2026-12-29",
-   "season": 3,
-   "episodes": "6 and 7",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
    "premiere": false,
    "genres": [
     "spelshow",
@@ -23,41 +23,17 @@
    "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
    "year": 2024,
    "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten."
+    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
    },
    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "nl": "date"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/96169",
-   "title": "Eşref Tek",
-   "type": "series",
-   "date": "2026-12-29",
-   "season": 1,
-   "episodes": "3",
-   "premiere": false,
-   "genres": [
-    "drama",
-    "action",
-    "crime"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
-   "year": null,
-   "about": {
-    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
-    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
-   "nl": "coming"
   },
   {
    "source": "filmvandaag",
    "id": "film/148377",
    "title": "Motor City",
    "type": "film",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -69,9 +45,74 @@
    "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
    "year": 2025,
    "about": {
-    "nl": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest."
+    "nl": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest. Verraden en vals beschuldigd van een misdaad die hij niet heeft gepleegd, verdwijnt hij achter de tralies."
    },
    "link": "https://www.filmvandaag.nl/film/148377-motor-city",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157881",
+   "title": "On the Edge of Hope",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "korte film",
+    "drama"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157881.jpg?v=1&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "In 1947 is de rantsoenering van eerste levensbehoeften een vast onderdeel van het naoorlogse leven in een klein stadje in Nieuw-Zeeland. Het leven van Helen McCrae, een vrouw van middelbare leeftijd, valt uiteen terwijl ze wacht op nieuws van haar zoon Adam aan het front."
+   },
+   "link": "https://www.filmvandaag.nl/film/157881-on-the-edge-of-hope",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157882",
+   "title": "Verão da Lata",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157882.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "Wanneer in 1987 duizenden blikken met marihuana aanspoelen op Braziliaanse stranden, dreigt het land in totale chaos te belanden. Twee politieagenten met totaal verschillende karakters moeten samenwerken aan de grootste zaak van hun leven."
+   },
+   "link": "https://www.filmvandaag.nl/film/157882-verao-da-lata",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/153110",
+   "title": "Your Mother Your Mother Your Mother",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/153000/153110.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "Your Mother Your Mother Your Mother (film, 2026) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/153110-your-mother-your-mother-your-mother",
    "nl": "date"
   },
   {
@@ -1160,14 +1201,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/96169": {
-   "checked": "2026-12-24",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
-    "poster": "https://static.filmvandaag.nl/shows/19000/19232.jpg?v=1&width=80&aspect_ratio=40:57",
-    "about": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
-   }
-  },
   "tvmaze/75430": {
    "checked": "2026-12-22",
    "page": {
@@ -1186,6 +1219,14 @@
     "link": "https://www.filmvandaag.nl/serie/11120-lol-qui-rira-le-dernier",
     "poster": "https://static.filmvandaag.nl/shows/11000/11120.jpg?v=1&width=80&aspect_ratio=40:57",
     "about": "Lol : Qui rira le dernier ? (serie, 2023– ) - FilmVandaag.nl"
+   }
+  },
+  "tvmaze/96169": {
+   "checked": "2026-12-24",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
+    "poster": "https://static.filmvandaag.nl/shows/19000/19232.jpg?v=1&width=80&aspect_ratio=40:57",
+    "about": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
    }
   },
   "tvmaze/95427": {
@@ -1306,50 +1347,6 @@
   }
  },
  "all_titles": [
-  {
-   "source": "filmvandaag",
-   "id": "film/148377",
-   "title": "Motor City",
-   "type": "film",
-   "date": "2026-12-29",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 5.7,
-   "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest."
-   },
-   "link": "https://www.filmvandaag.nl/film/148377-motor-city",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/14920",
-   "title": "Beast Games",
-   "type": "series",
-   "date": "2026-12-29",
-   "season": 3,
-   "episodes": "6 and 7",
-   "premiere": false,
-   "genres": [
-    "spelshow",
-    "reality"
-   ],
-   "rating": 5.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
-   "year": 2024,
-   "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten."
-   },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-   "nl": "date"
-  },
   {
    "source": "filmvandaag",
    "id": "serie/19069",
@@ -1788,6 +1785,115 @@
    "nl": "date"
   },
   {
+   "source": "filmvandaag",
+   "id": "film/148377",
+   "title": "Motor City",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest. Verraden en vals beschuldigd van een misdaad die hij niet heeft gepleegd, verdwijnt hij achter de tralies."
+   },
+   "link": "https://www.filmvandaag.nl/film/148377-motor-city",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157881",
+   "title": "On the Edge of Hope",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "korte film",
+    "drama"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157881.jpg?v=1&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "In 1947 is de rantsoenering van eerste levensbehoeften een vast onderdeel van het naoorlogse leven in een klein stadje in Nieuw-Zeeland. Het leven van Helen McCrae, een vrouw van middelbare leeftijd, valt uiteen terwijl ze wacht op nieuws van haar zoon Adam aan het front."
+   },
+   "link": "https://www.filmvandaag.nl/film/157881-on-the-edge-of-hope",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157882",
+   "title": "Verão da Lata",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157882.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "Wanneer in 1987 duizenden blikken met marihuana aanspoelen op Braziliaanse stranden, dreigt het land in totale chaos te belanden. Twee politieagenten met totaal verschillende karakters moeten samenwerken aan de grootste zaak van hun leven."
+   },
+   "link": "https://www.filmvandaag.nl/film/157882-verao-da-lata",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/153110",
+   "title": "Your Mother Your Mother Your Mother",
+   "type": "film",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/153000/153110.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "Your Mother Your Mother Your Mother (film, 2026) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/153110-your-mother-your-mother-your-mother",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/14920",
+   "title": "Beast Games",
+   "type": "series",
+   "date": "2026-12-30",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
+   "year": 2024,
+   "about": {
+    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
+   },
+   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "nl": "date"
+  },
+  {
    "source": "wikipedia",
    "id": "wikipedia/youdeserveeachother",
    "title": "You Deserve Each Other",
@@ -1912,30 +2018,6 @@
     "nl": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    },
    "link": "https://www.filmvandaag.nl/film/151997-the-summer-i-turned-pretty-the-movie",
-   "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/96169",
-   "title": "Eşref Tek",
-   "type": "series",
-   "date": "2026-12-29",
-   "season": 1,
-   "episodes": "3",
-   "premiere": false,
-   "genres": [
-    "drama",
-    "action",
-    "crime"
-   ],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635289.jpg",
-   "year": null,
-   "about": {
-    "en": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref's early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
-    "nl": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
    "nl": "coming"
   },
   {
