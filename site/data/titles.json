@@ -1,61 +1,168 @@
 {
- "checked": "2026-12-30T12:52:30+00:00",
+ "checked": "2026-12-31T13:09:49+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-30T12:52:30+00:00",
-  "tvmaze": "2026-12-30T12:52:30+00:00",
-  "wikipedia": "2026-12-30T12:52:30+00:00"
+  "filmvandaag": "2026-12-31T13:09:49+00:00",
+  "tvmaze": "2026-12-31T13:09:49+00:00",
+  "wikipedia": "2026-12-31T13:09:49+00:00"
  },
  "titles": [
   {
    "source": "filmvandaag",
-   "id": "serie/14920",
-   "title": "Beast Games",
+   "id": "serie/15226",
+   "title": "A Remarkable Place to Die",
    "type": "series",
-   "date": "2026-12-30",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [
-    "spelshow",
-    "reality"
-   ],
-   "rating": 5.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
-   "year": 2024,
-   "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
-   },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/148377",
-   "title": "Motor City",
-   "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "actie",
+    "mystery",
     "drama"
    ],
-   "rating": 5.7,
-   "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
-   "year": 2025,
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/15000/15226.jpg?v=1&width=240",
+   "year": 2024,
    "about": {
-    "nl": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest. Verraden en vals beschuldigd van een misdaad die hij niet heeft gepleegd, verdwijnt hij achter de tralies."
+    "nl": "Detective Anais Mallory keert terug naar haar geboortestad Queens town, Nieuw-Zeeland en wordt geconfronteerd met schokkende moorden. Ze lost zaken op terwijl ze persoonlijke spoken uit haar verleden confronteert."
    },
-   "link": "https://www.filmvandaag.nl/film/148377-motor-city",
+   "link": "https://www.filmvandaag.nl/serie/15226-a-remarkable-place-to-die",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/157881",
-   "title": "On the Edge of Hope",
+   "id": "serie/19337",
+   "title": "Ambulance UK",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": 8.6,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19337.jpg?v=1&width=240",
+   "year": 2016,
+   "about": {
+    "nl": "Een blik achter de schermen bij de ambulancediensten in Londen, de West Midlands en het noordwesten van Engeland."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19337-ambulance-uk",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/4813",
+   "title": "Apocalypse Now",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "mystery"
+   ],
+   "rating": 8.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/4000/4813.jpg?v=1&width=240",
+   "year": 1979,
+   "about": {
+    "nl": "Ten tijde van de Vietnamoorlog, wordt Kapitein Willard door het Amerikaanse opperbevel in Vietnam richting Cambodja gestuurd om kolonel Kurtz te liquideren. Kurtz, een veelvuldig onderscheiden militair, is doorgedraaid en wordt door het leger beschouwd als een gevaar."
+   },
+   "link": "https://www.filmvandaag.nl/film/4813-apocalypse-now",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/106398",
+   "title": "Arctic",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "drama"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/106000/106398.jpg?width=240",
+   "year": 2018,
+   "about": {
+    "nl": "Als een man na een vliegtuigcrash als enige overlevende strandt op de Noordpool wordt hij geconfronteerd met de verschrikkelijke kou en volledige afzondering."
+   },
+   "link": "https://www.filmvandaag.nl/film/106398-arctic",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/1393",
+   "title": "Blue Bloods",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "misdaad"
+   ],
+   "rating": 7.7,
+   "poster": "https://static.filmvandaag.nl/shows/original/1000/1393.jpg?width=240",
+   "year": 2010,
+   "about": {
+    "nl": "Blue Bloods gaat over het leven van familie Reagan bestaande uit agenten in New York. Frank Reagan (Tom Selleck) is hoofd van de New York Police Department (NYPD)."
+   },
+   "link": "https://www.filmvandaag.nl/serie/1393-blue-bloods",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/6289",
+   "title": "Cedar Cove",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/6000/6289.jpg?v=2&width=240",
+   "year": 2013,
+   "about": {
+    "nl": "Olivia Lockhart is rechter in het pittoreske stadje Cedar Cove. Ze is gescheiden en moeder van 2 kinderen, dochter Justine en een zoon, die helaas een aantal jaar geleden is verdronken."
+   },
+   "link": "https://www.filmvandaag.nl/serie/6289-cedar-cove",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/302",
+   "title": "Charmed",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "fantasy",
+    "drama"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/302.jpg?width=240",
+   "year": 1998,
+   "about": {
+    "nl": "'Charmed' draait om de drie Predence-zussen Piper, Phoebe en Prue die na het ontdekken van het zogenaamde 'Book of Shadows' erachter komen dat ze heksen zijn. Ze hebben buitengewone krachten die ze moeten gebruiken in het nooit stoppende gevecht tegen de slechte geesten en demonen."
+   },
+   "link": "https://www.filmvandaag.nl/serie/302-charmed",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/148863",
+   "title": "Edge of Space",
+   "type": "film",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -63,56 +170,207 @@
     "korte film",
     "drama"
    ],
-   "rating": 6.9,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157881.jpg?v=1&width=240",
-   "year": 2025,
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/148000/148863.jpg?v=1&width=240",
+   "year": 2024,
    "about": {
-    "nl": "In 1947 is de rantsoenering van eerste levensbehoeften een vast onderdeel van het naoorlogse leven in een klein stadje in Nieuw-Zeeland. Het leven van Helen McCrae, een vrouw van middelbare leeftijd, valt uiteen terwijl ze wacht op nieuws van haar zoon Adam aan het front."
+    "nl": "In 1961, tijdens het hoogtepunt van de ruimtewedloop tussen de VS en de Sovjet-Unie, wordt een ambitieuze USAF-testpiloot door NASA gerekruteerd voor een gewaagde suborbitale missie in een hypersonisch raketvliegtuig van het type X-15 met astronomische implicaties."
    },
-   "link": "https://www.filmvandaag.nl/film/157881-on-the-edge-of-hope",
+   "link": "https://www.filmvandaag.nl/film/148863-edge-of-space",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/157882",
-   "title": "Verão da Lata",
+   "id": "film/109467",
+   "title": "Force of Nature",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 4.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/109000/109467.jpg?v=2&width=240",
+   "year": 2020,
+   "about": {
+    "nl": "Wanneer een orkaan Puerto Rico nadert, begeleiden agent Cardillo (Emile Hirsch) en zijn partner Jess een evacuatie. Als ze een appartementencomplex evacueren, stuiten ze per toeval op een gewelddadige kunstroof, onder leiding van de gevaarlijke John the Baptist."
+   },
+   "link": "https://www.filmvandaag.nl/film/109467-force-of-nature",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/10276",
+   "title": "Hotel Portofino",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/10000/10276.jpg?v=1&width=240",
+   "year": 2022,
+   "about": {
+    "nl": "Een Britse familie begint een hotel aan de Italiaanse Rivièra tijdens de roaring twenties. De zoon van hoteleigenares Bella Ainsworth lijkt een geschikte huwelijkskandidaat voor een van haar gasten, maar al snel krijgt Bella te maken met grotere problemen en komt ze in een lastig parket."
+   },
+   "link": "https://www.filmvandaag.nl/serie/10276-hotel-portofino",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/144027",
+   "title": "Kangaroo",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/144000/144027.jpg?v=2&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "In deze familiefilm strandt de gevallen tv-persoonlijkheid Chris Masterman in een klein outback-stadje. Ver weg van camera’s, roem en zijn oude leven, ontmoet hij de 12-jarige Charlie, een vastberaden meisje met een groot hart voor dieren."
+   },
+   "link": "https://www.filmvandaag.nl/film/144027-kangaroo",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/6990",
+   "title": "Location, Location, Location",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "reality"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/shows/original/6000/6990.jpg?v=1&width=240",
+   "year": 2000,
+   "about": {
+    "nl": "Location, Location, Location (serie, 2000– ) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/serie/6990-location-location-location",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16256",
+   "title": "Patience",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "drama"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16256.jpg?v=1&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "Patience werkt bij de Yorkshire Police in de afdeling archieven, waar ze bewijsmateriaal catalogiseert. Ze is een briljante autodidacte criminologe met scherpe intuïtie voor misdaadlocaties. Haar uitzonderlijke talent wordt opgemerkt door Metcalf, wat voor de archivaris nieuwe mogelijkheden opent."
+   },
+   "link": "https://www.filmvandaag.nl/serie/16256-patience",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/108779",
+   "title": "Primal",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "thriller"
+   ],
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/108000/108779.jpg?width=240",
+   "year": 2019,
+   "about": {
+    "nl": "Jager Frank Walsh (Nicolas Cage) is gespecialiseerd in het vangen van wilde dieren. Zijn laatste indrukwekkende vangst bestaat onder meer uit ‘The Ghost Cat’, een zeldzame witte jaguar."
+   },
+   "link": "https://www.filmvandaag.nl/film/108779-primal",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/141068",
+   "title": "Protector",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 5.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/141000/141068.jpg?v=3&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "Nikki , een voormalige oorlogsheld, dacht dat ze haar gewelddadige verleden achter zich had gelaten voor een vredig leven met haar dochter Chloe. Die vrede wordt verstoord wanneer Nikki vastgebonden ontwaakt in een verlaten fabriek en ontdekt dat Chloe ontvoerd is."
+   },
+   "link": "https://www.filmvandaag.nl/film/141068-protector",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157602",
+   "title": "The Chosen: The Three Kings",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "historisch"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157602.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "Een onvoorstelbaar fel licht boven het kleine Bethlehem wekt zelfs in verre landen verbazing. Voor drie koningen vervult het een voorspelling over de geboorte van een nieuwe heerser."
+   },
+   "link": "https://www.filmvandaag.nl/film/157602-the-chosen-the-three-kings",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/8687",
+   "title": "The Increasingly Poor Decisions of Todd Margaret",
+   "type": "series",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "komedie"
    ],
-   "rating": 6.3,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157882.jpg?v=1&width=240",
-   "year": 2026,
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8687.jpg?v=1&width=240",
+   "year": 2010,
    "about": {
-    "nl": "Wanneer in 1987 duizenden blikken met marihuana aanspoelen op Braziliaanse stranden, dreigt het land in totale chaos te belanden. Twee politieagenten met totaal verschillende karakters moeten samenwerken aan de grootste zaak van hun leven."
+    "nl": "The Increasingly Poor Decisions of Todd Margaret (serie, 2010–2016) - FilmVandaag.nl"
    },
-   "link": "https://www.filmvandaag.nl/film/157882-verao-da-lata",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/153110",
-   "title": "Your Mother Your Mother Your Mother",
-   "type": "film",
-   "date": "2026-12-30",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 6.5,
-   "poster": "https://static.filmvandaag.nl/covers/original/153000/153110.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "Your Mother Your Mother Your Mother (film, 2026) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/film/153110-your-mother-your-mother-your-mother",
+   "link": "https://www.filmvandaag.nl/serie/8687-the-increasingly-poor-decisions-of-todd-margaret",
    "nl": "date"
   },
   {
@@ -133,6 +391,27 @@
    },
    "link": "https://www.tvmaze.com/shows/59591/thursday-night-football-on-prime-video",
    "nl": null
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/9863",
+   "title": "Verkopen of Verbouwen",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "reality"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/9000/9863.jpg?v=2&width=240",
+   "year": 2015,
+   "about": {
+    "nl": "In het programma 'Verkopen of Verbouwen' helpen Phil en Kirstie mensen die hun huis beu zijn. Ze hebben echter verschillende ideeën over hoe ze het moeten aanpakken. Kirstie vindt investeren in het huis de oplossing is, terwijl Phil verkopen als enige optie ziet. Wie overtuigt de bewoners?"
+   },
+   "link": "https://www.filmvandaag.nl/serie/9863-verkopen-of-verbouwen",
+   "nl": "date"
   },
   {
    "source": "tvmaze",
@@ -169,7 +448,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -191,7 +470,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -325,7 +604,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -347,7 +626,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -502,7 +781,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -1201,14 +1480,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/75430": {
-   "checked": "2026-12-22",
-   "page": {
-    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
-    "poster": "https://static.filmvandaag.nl/shows/14000/14920.jpg?v=2&width=80&aspect_ratio=40:57",
-    "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
-   }
-  },
   "tvmaze/59591": {
    "checked": "2026-12-29",
    "page": null
@@ -1227,6 +1498,14 @@
     "link": "https://www.filmvandaag.nl/serie/19232-esref-tek",
     "poster": "https://static.filmvandaag.nl/shows/19000/19232.jpg?v=1&width=80&aspect_ratio=40:57",
     "about": "'Eşref Tek' speelt zich af vóór de gebeurtenissen in 'Eşref Rüya' en volgt Eşrefs eerste jaren in de criminele onderwereld en zijn samenwerking met Kadir. De serie belicht zijn verleden en de keuzes en relaties die hem hebben gevormd tot de man die hij later zou worden."
+   }
+  },
+  "tvmaze/75430": {
+   "checked": "2026-12-22",
+   "page": {
+    "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+    "poster": "https://static.filmvandaag.nl/shows/14000/14920.jpg?v=2&width=80&aspect_ratio=40:57",
+    "about": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
    }
   },
   "tvmaze/95427": {
@@ -1360,7 +1639,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -1382,7 +1661,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -1492,7 +1771,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -1514,7 +1793,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -1645,7 +1924,7 @@
     "actie",
     "drama"
    ],
-   "rating": 7.2,
+   "rating": 7.3,
    "poster": "https://static.filmvandaag.nl/shows/original/19000/19069.jpg?v=1&width=240",
    "year": 2026,
    "about": {
@@ -1786,32 +2065,54 @@
   },
   {
    "source": "filmvandaag",
-   "id": "film/148377",
-   "title": "Motor City",
+   "id": "film/4813",
+   "title": "Apocalypse Now",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "actie",
-    "drama"
+    "drama",
+    "mystery"
    ],
-   "rating": 5.7,
-   "poster": "https://static.filmvandaag.nl/covers/original/148000/148377.jpg?v=3&width=240",
-   "year": 2025,
+   "rating": 8.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/4000/4813.jpg?v=1&width=240",
+   "year": 1979,
    "about": {
-    "nl": "Detroit, jaren zeventig. Wanneer John Miller een relatie begint met de vriendin van een gangster, wordt zijn leven verwoest. Verraden en vals beschuldigd van een misdaad die hij niet heeft gepleegd, verdwijnt hij achter de tralies."
+    "nl": "Ten tijde van de Vietnamoorlog, wordt Kapitein Willard door het Amerikaanse opperbevel in Vietnam richting Cambodja gestuurd om kolonel Kurtz te liquideren. Kurtz, een veelvuldig onderscheiden militair, is doorgedraaid en wordt door het leger beschouwd als een gevaar."
    },
-   "link": "https://www.filmvandaag.nl/film/148377-motor-city",
+   "link": "https://www.filmvandaag.nl/film/4813-apocalypse-now",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/157881",
-   "title": "On the Edge of Hope",
+   "id": "film/106398",
+   "title": "Arctic",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "drama"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/106000/106398.jpg?width=240",
+   "year": 2018,
+   "about": {
+    "nl": "Als een man na een vliegtuigcrash als enige overlevende strandt op de Noordpool wordt hij geconfronteerd met de verschrikkelijke kou en volledige afzondering."
+   },
+   "link": "https://www.filmvandaag.nl/film/106398-arctic",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/148863",
+   "title": "Edge of Space",
+   "type": "film",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -1819,78 +2120,335 @@
     "korte film",
     "drama"
    ],
-   "rating": 6.9,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157881.jpg?v=1&width=240",
-   "year": 2025,
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/148000/148863.jpg?v=1&width=240",
+   "year": 2024,
    "about": {
-    "nl": "In 1947 is de rantsoenering van eerste levensbehoeften een vast onderdeel van het naoorlogse leven in een klein stadje in Nieuw-Zeeland. Het leven van Helen McCrae, een vrouw van middelbare leeftijd, valt uiteen terwijl ze wacht op nieuws van haar zoon Adam aan het front."
+    "nl": "In 1961, tijdens het hoogtepunt van de ruimtewedloop tussen de VS en de Sovjet-Unie, wordt een ambitieuze USAF-testpiloot door NASA gerekruteerd voor een gewaagde suborbitale missie in een hypersonisch raketvliegtuig van het type X-15 met astronomische implicaties."
    },
-   "link": "https://www.filmvandaag.nl/film/157881-on-the-edge-of-hope",
+   "link": "https://www.filmvandaag.nl/film/148863-edge-of-space",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/157882",
-   "title": "Verão da Lata",
+   "id": "film/109467",
+   "title": "Force of Nature",
    "type": "film",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 4.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/109000/109467.jpg?v=2&width=240",
+   "year": 2020,
+   "about": {
+    "nl": "Wanneer een orkaan Puerto Rico nadert, begeleiden agent Cardillo (Emile Hirsch) en zijn partner Jess een evacuatie. Als ze een appartementencomplex evacueren, stuiten ze per toeval op een gewelddadige kunstroof, onder leiding van de gevaarlijke John the Baptist."
+   },
+   "link": "https://www.filmvandaag.nl/film/109467-force-of-nature",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/144027",
+   "title": "Kangaroo",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/144000/144027.jpg?v=2&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "In deze familiefilm strandt de gevallen tv-persoonlijkheid Chris Masterman in een klein outback-stadje. Ver weg van camera’s, roem en zijn oude leven, ontmoet hij de 12-jarige Charlie, een vastberaden meisje met een groot hart voor dieren."
+   },
+   "link": "https://www.filmvandaag.nl/film/144027-kangaroo",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/108779",
+   "title": "Primal",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "thriller"
+   ],
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/108000/108779.jpg?width=240",
+   "year": 2019,
+   "about": {
+    "nl": "Jager Frank Walsh (Nicolas Cage) is gespecialiseerd in het vangen van wilde dieren. Zijn laatste indrukwekkende vangst bestaat onder meer uit ‘The Ghost Cat’, een zeldzame witte jaguar."
+   },
+   "link": "https://www.filmvandaag.nl/film/108779-primal",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/141068",
+   "title": "Protector",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 5.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/141000/141068.jpg?v=3&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "Nikki , een voormalige oorlogsheld, dacht dat ze haar gewelddadige verleden achter zich had gelaten voor een vredig leven met haar dochter Chloe. Die vrede wordt verstoord wanneer Nikki vastgebonden ontwaakt in een verlaten fabriek en ontdekt dat Chloe ontvoerd is."
+   },
+   "link": "https://www.filmvandaag.nl/film/141068-protector",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157602",
+   "title": "The Chosen: The Three Kings",
+   "type": "film",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "historisch"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157602.jpg?v=1&width=240",
+   "year": 2026,
+   "about": {
+    "nl": "Een onvoorstelbaar fel licht boven het kleine Bethlehem wekt zelfs in verre landen verbazing. Voor drie koningen vervult het een voorspelling over de geboorte van een nieuwe heerser."
+   },
+   "link": "https://www.filmvandaag.nl/film/157602-the-chosen-the-three-kings",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19337",
+   "title": "Ambulance UK",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": 8.6,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19337.jpg?v=1&width=240",
+   "year": 2016,
+   "about": {
+    "nl": "Een blik achter de schermen bij de ambulancediensten in Londen, de West Midlands en het noordwesten van Engeland."
+   },
+   "link": "https://www.filmvandaag.nl/serie/19337-ambulance-uk",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/15226",
+   "title": "A Remarkable Place to Die",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "drama"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/15000/15226.jpg?v=1&width=240",
+   "year": 2024,
+   "about": {
+    "nl": "Detective Anais Mallory keert terug naar haar geboortestad Queens town, Nieuw-Zeeland en wordt geconfronteerd met schokkende moorden. Ze lost zaken op terwijl ze persoonlijke spoken uit haar verleden confronteert."
+   },
+   "link": "https://www.filmvandaag.nl/serie/15226-a-remarkable-place-to-die",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/1393",
+   "title": "Blue Bloods",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "misdaad"
+   ],
+   "rating": 7.7,
+   "poster": "https://static.filmvandaag.nl/shows/original/1000/1393.jpg?width=240",
+   "year": 2010,
+   "about": {
+    "nl": "Blue Bloods gaat over het leven van familie Reagan bestaande uit agenten in New York. Frank Reagan (Tom Selleck) is hoofd van de New York Police Department (NYPD)."
+   },
+   "link": "https://www.filmvandaag.nl/serie/1393-blue-bloods",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/6289",
+   "title": "Cedar Cove",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/6000/6289.jpg?v=2&width=240",
+   "year": 2013,
+   "about": {
+    "nl": "Olivia Lockhart is rechter in het pittoreske stadje Cedar Cove. Ze is gescheiden en moeder van 2 kinderen, dochter Justine en een zoon, die helaas een aantal jaar geleden is verdronken."
+   },
+   "link": "https://www.filmvandaag.nl/serie/6289-cedar-cove",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/302",
+   "title": "Charmed",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "fantasy",
+    "drama"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/302.jpg?width=240",
+   "year": 1998,
+   "about": {
+    "nl": "'Charmed' draait om de drie Predence-zussen Piper, Phoebe en Prue die na het ontdekken van het zogenaamde 'Book of Shadows' erachter komen dat ze heksen zijn. Ze hebben buitengewone krachten die ze moeten gebruiken in het nooit stoppende gevecht tegen de slechte geesten en demonen."
+   },
+   "link": "https://www.filmvandaag.nl/serie/302-charmed",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/10276",
+   "title": "Hotel Portofino",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/10000/10276.jpg?v=1&width=240",
+   "year": 2022,
+   "about": {
+    "nl": "Een Britse familie begint een hotel aan de Italiaanse Rivièra tijdens de roaring twenties. De zoon van hoteleigenares Bella Ainsworth lijkt een geschikte huwelijkskandidaat voor een van haar gasten, maar al snel krijgt Bella te maken met grotere problemen en komt ze in een lastig parket."
+   },
+   "link": "https://www.filmvandaag.nl/serie/10276-hotel-portofino",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/6990",
+   "title": "Location, Location, Location",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "reality"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/shows/original/6000/6990.jpg?v=1&width=240",
+   "year": 2000,
+   "about": {
+    "nl": "Location, Location, Location (serie, 2000– ) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/serie/6990-location-location-location",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/16256",
+   "title": "Patience",
+   "type": "series",
+   "date": "2026-12-31",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "drama"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/shows/original/16000/16256.jpg?v=1&width=240",
+   "year": 2025,
+   "about": {
+    "nl": "Patience werkt bij de Yorkshire Police in de afdeling archieven, waar ze bewijsmateriaal catalogiseert. Ze is een briljante autodidacte criminologe met scherpe intuïtie voor misdaadlocaties. Haar uitzonderlijke talent wordt opgemerkt door Metcalf, wat voor de archivaris nieuwe mogelijkheden opent."
+   },
+   "link": "https://www.filmvandaag.nl/serie/16256-patience",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/8687",
+   "title": "The Increasingly Poor Decisions of Todd Margaret",
+   "type": "series",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "komedie"
    ],
-   "rating": 6.3,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157882.jpg?v=1&width=240",
-   "year": 2026,
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8687.jpg?v=1&width=240",
+   "year": 2010,
    "about": {
-    "nl": "Wanneer in 1987 duizenden blikken met marihuana aanspoelen op Braziliaanse stranden, dreigt het land in totale chaos te belanden. Twee politieagenten met totaal verschillende karakters moeten samenwerken aan de grootste zaak van hun leven."
+    "nl": "The Increasingly Poor Decisions of Todd Margaret (serie, 2010–2016) - FilmVandaag.nl"
    },
-   "link": "https://www.filmvandaag.nl/film/157882-verao-da-lata",
+   "link": "https://www.filmvandaag.nl/serie/8687-the-increasingly-poor-decisions-of-todd-margaret",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/153110",
-   "title": "Your Mother Your Mother Your Mother",
-   "type": "film",
-   "date": "2026-12-30",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "drama"
-   ],
-   "rating": 6.5,
-   "poster": "https://static.filmvandaag.nl/covers/original/153000/153110.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "Your Mother Your Mother Your Mother (film, 2026) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/film/153110-your-mother-your-mother-your-mother",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/14920",
-   "title": "Beast Games",
+   "id": "serie/9863",
+   "title": "Verkopen of Verbouwen",
    "type": "series",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "season": null,
    "episodes": null,
    "premiere": false,
    "genres": [
-    "spelshow",
     "reality"
    ],
-   "rating": 5.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/14000/14920.jpg?v=2&width=240",
-   "year": 2024,
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/9000/9863.jpg?v=2&width=240",
+   "year": 2015,
    "about": {
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
+    "nl": "In het programma 'Verkopen of Verbouwen' helpen Phil en Kirstie mensen die hun huis beu zijn. Ze hebben echter verschillende ideeën over hoe ze het moeten aanpakken. Kirstie vindt investeren in het huis de oplossing is, terwijl Phil verkopen als enige optie ziet. Wie overtuigt de bewoners?"
    },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
+   "link": "https://www.filmvandaag.nl/serie/9863-verkopen-of-verbouwen",
    "nl": "date"
   },
   {
@@ -2018,26 +2576,6 @@
     "nl": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    },
    "link": "https://www.filmvandaag.nl/film/151997-the-summer-i-turned-pretty-the-movie",
-   "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/75430",
-   "title": "Beast Games",
-   "type": "series",
-   "date": "2026-12-30",
-   "season": 3,
-   "episodes": "6 and 7",
-   "premiere": false,
-   "genres": [],
-   "rating": 5.9,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630931.jpg",
-   "year": null,
-   "about": {
-    "en": "From the groundbreaking mind of MrBeast comes a new, record-breaking competition series. A staggering 1,000 players compete in nail-biting, physical, mental, and social challenges, for a chance to win a whopping $5 million dollar cash prize.",
-    "nl": "In dit uitdagende spelprogramma strijden duizend deelnemers tegen elkaar in fysieke, mentale en sociale opdrachten. Ze hopen een kans te maken op een geldprijs van vijf miljoen dollar. Iedere week moeten de kandidaten hun kracht en humor gebruiken om in het spel te blijven."
-   },
-   "link": "https://www.filmvandaag.nl/serie/14920-beast-games",
    "nl": "coming"
   },
   {
