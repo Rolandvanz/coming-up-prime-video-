@@ -1,124 +1,339 @@
 {
- "checked": "2026-12-31T13:09:49+00:00",
+ "checked": "2027-01-01T13:41:33+00:00",
  "updated_by_source": {
-  "filmvandaag": "2026-12-31T13:09:49+00:00",
-  "tvmaze": "2026-12-31T13:09:49+00:00",
-  "wikipedia": "2026-12-31T13:09:49+00:00"
+  "filmvandaag": "2027-01-01T13:41:33+00:00",
+  "tvmaze": "2027-01-01T13:41:33+00:00",
+  "wikipedia": "2027-01-01T13:41:33+00:00"
  },
  "titles": [
   {
    "source": "filmvandaag",
-   "id": "serie/15226",
-   "title": "A Remarkable Place to Die",
+   "id": "serie/8271",
+   "title": "10 Things I Hate About You",
    "type": "series",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "mystery",
+    "komedie"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8271.jpg?v=1&width=240",
+   "year": 2009,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/8271-10-things-i-hate-about-you",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/8974",
+   "title": "999: What's Your Emergency?",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8974.jpg?v=1&width=240",
+   "year": 2012,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/8974-999-whats-your-emergency",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19382",
+   "title": "A Breed Apart",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
     "drama"
    ],
-   "rating": 7.1,
-   "poster": "https://static.filmvandaag.nl/shows/original/15000/15226.jpg?v=1&width=240",
-   "year": 2024,
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19382.jpg?v=1&width=240",
+   "year": 1984,
    "about": {
-    "nl": "Detective Anais Mallory keert terug naar haar geboortestad Queens town, Nieuw-Zeeland en wordt geconfronteerd met schokkende moorden. Ze lost zaken op terwijl ze persoonlijke spoken uit haar verleden confronteert."
+    "nl": "Jim Malden (Rutger Hauer) was ooit een Vietnam-veteraan, maar werkt nu als natuurbeschermer. Hij krijgt problemen met een bergbeklimmer, waarbij enkele exemplaren van een bepaald adelaarsras centraal staan."
    },
-   "link": "https://www.filmvandaag.nl/serie/15226-a-remarkable-place-to-die",
+   "link": "https://www.filmvandaag.nl/film/19382-a-breed-apart",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/19337",
-   "title": "Ambulance UK",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [],
-   "rating": 8.6,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19337.jpg?v=1&width=240",
-   "year": 2016,
-   "about": {
-    "nl": "Een blik achter de schermen bij de ambulancediensten in Londen, de West Midlands en het noordwesten van Engeland."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19337-ambulance-uk",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/4813",
-   "title": "Apocalypse Now",
+   "id": "film/3221",
+   "title": "A Fish Called Wanda",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "drama",
-    "mystery"
+    "komedie",
+    "misdaad"
    ],
-   "rating": 8.4,
-   "poster": "https://static.filmvandaag.nl/covers/original/4000/4813.jpg?v=1&width=240",
-   "year": 1979,
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3221.jpg?v=1&width=240",
+   "year": 1988,
    "about": {
-    "nl": "Ten tijde van de Vietnamoorlog, wordt Kapitein Willard door het Amerikaanse opperbevel in Vietnam richting Cambodja gestuurd om kolonel Kurtz te liquideren. Kurtz, een veelvuldig onderscheiden militair, is doorgedraaid en wordt door het leger beschouwd als een gevaar."
+    "nl": "De Amerikaanse diamantliefhebber Wanda (Jamie Lee Curtis) en haar vriendje Otto (Kevin Kline) zijn in Engeland om samen met George (Tom Georgeson) en Ken (Michael Palin) een diamantroof voor te bereiden. Wanda en Otto willen de buit voor zichzelf houden, en informeren de politie over George."
    },
-   "link": "https://www.filmvandaag.nl/film/4813-apocalypse-now",
+   "link": "https://www.filmvandaag.nl/film/3221-a-fish-called-wanda",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/106398",
-   "title": "Arctic",
+   "id": "film/12162",
+   "title": "A Passage to India",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "historisch",
+    "drama"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12162.jpg?v=1&width=240",
+   "year": 1984,
+   "about": {
+    "nl": "Adela Quested gaat naar India om er te trouwen met haar verloofde Ronny Heaslop. Haar toekomstige schoonmoeder, Mrs. Moore, reist met haar mee. Adela wil het echte India ontdekken, maar de strikte regels van de Britse gemeenschap staan haar dat niet toe."
+   },
+   "link": "https://www.filmvandaag.nl/film/12162-a-passage-to-india",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13364",
+   "title": "Allan Quatermain and the Lost City of Gold",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "avontuur",
-    "drama"
+    "actie"
    ],
-   "rating": 6.8,
-   "poster": "https://static.filmvandaag.nl/covers/original/106000/106398.jpg?width=240",
-   "year": 2018,
+   "rating": 4.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13364.jpg?v=1&width=240",
+   "year": 1986,
    "about": {
-    "nl": "Als een man na een vliegtuigcrash als enige overlevende strandt op de Noordpool wordt hij geconfronteerd met de verschrikkelijke kou en volledige afzondering."
+    "nl": "Allan Quatermain and the Lost City of Gold (film, 1986) - FilmVandaag.nl"
    },
-   "link": "https://www.filmvandaag.nl/film/106398-arctic",
+   "link": "https://www.filmvandaag.nl/film/13364-allan-quatermain-and-the-lost-city-of-gold",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/1393",
-   "title": "Blue Bloods",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/13508",
+   "title": "Assassination",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "actie"
+   ],
+   "rating": 5.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13508.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {
+    "nl": "Jay Killion is de lijfwacht van Lara Royce Craig, echtgenote van de pas gekozen president. Hoewel Lara niet bepaald op Jay gesteld is en hem vaak probeert te ontwijken, wordt zijn verantwoordelijkheid op de proef gesteld wanneer er een moordaanslag op haar wordt gepland."
+   },
+   "link": "https://www.filmvandaag.nl/film/13508-assassination",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8853",
+   "title": "Barbershop",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "drama",
-    "misdaad"
+    "komedie"
    ],
-   "rating": 7.7,
-   "poster": "https://static.filmvandaag.nl/shows/original/1000/1393.jpg?width=240",
-   "year": 2010,
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8853.jpg?v=1&width=240",
+   "year": 2002,
    "about": {
-    "nl": "Blue Bloods gaat over het leven van familie Reagan bestaande uit agenten in New York. Frank Reagan (Tom Selleck) is hoofd van de New York Police Department (NYPD)."
+    "nl": "Een dag bij een kapper in Zuid-Chicago. Calvin, de eigenaar, beschouwt de zaak als tijdsverspilling. Wanneer hij de winkel van de hand doet, beseft hij zijn vergissing. De kapperszaak is gevuld met kleurrijke personages die hun levensverhalen met elkaar uitwisselen."
    },
-   "link": "https://www.filmvandaag.nl/serie/1393-blue-bloods",
+   "link": "https://www.filmvandaag.nl/film/8853-barbershop",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/6289",
-   "title": "Cedar Cove",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/8854",
+   "title": "Barbershop 2: Back in Business",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8854.jpg?v=1&width=240",
+   "year": 2004,
+   "about": {
+    "nl": "Barbershop 2: Back in Business (film, 2004) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/8854-barbershop-2-back-in-business",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/99477",
+   "title": "Barbershop: The Next Cut",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/99000/99477.jpg?v=1&width=240",
+   "year": 2016,
+   "about": {
+    "nl": "'Barberthop: A Fresh Cut' opent de deuren van Calvin’s Barbershop. Calvin (Ice Cube) en zijn team, met o.a. Eddie (Cedric the Entertainer), Rashad (Common) en Draya (Nicki Minaj), heeft recent een aantal drastische veranderingen in de zaak doorgevoerd."
+   },
+   "link": "https://www.filmvandaag.nl/film/99477-barbershop-the-next-cut",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2050",
+   "title": "Beauty Shop",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2050.jpg?v=1&width=240",
+   "year": 2005,
+   "about": {
+    "nl": "Gina, een vlotte kapster, opent haar eigen kapsalon in Atlanta. Ze wordt daarmee een directe concurrente van haar oude baas. In de kapsalon worden de levens van de buurtbewoners onder de loep genomen."
+   },
+   "link": "https://www.filmvandaag.nl/film/2050-beauty-shop",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14867",
+   "title": "Best Seller",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "thriller"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14867.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {
+    "nl": "Huurmoordenaar Cleve vraagt schrijver en agent Dennis om een verhaal voor zijn nieuwe boek: over zijn werk voor een invloedrijke politicus in de stad. Samen gaan ze op zoek naar verklaringen en bewijzen in de stad, terwijl sommige mensen er alles aan doen om het verhaal onbekend te houden."
+   },
+   "link": "https://www.filmvandaag.nl/film/14867-best-seller",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/6075",
+   "title": "Bio-Dome",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 4.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/6000/6075.jpg?v=1&width=240",
+   "year": 1996,
+   "about": {
+    "nl": "De relatie van zowel Bud als Doyle is net uit. Ze zijn gedumpt door hun vriendinnen omdat ze volgens hen niet voldoende geven om het milieu."
+   },
+   "link": "https://www.filmvandaag.nl/film/6075-bio-dome",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/952",
+   "title": "Blizzard",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "kerst",
+    "familie"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/952.jpg?v=1&width=240",
+   "year": 2003,
+   "about": {
+    "nl": "Als een jong meisje haar liefde voor schaatsen verliest, krijgt ze weer plezier dankzij Blizzard, het meest betoverende rendier van de kerstman."
+   },
+   "link": "https://www.filmvandaag.nl/film/952-blizzard",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16536",
+   "title": "Bolero",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 3.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16536.jpg?v=1&width=240",
+   "year": 1984,
+   "about": {
+    "nl": "Lida MacGillivery (Bo Derek) is op wereldreis om de man van haar dromen te vinden. Ze ontmoet verschillende mannen, zoals een stierenvechter en een Arabische Sheik, tijdens haar zoektocht. Haar butler, die met haar meereist, regelt al deze ontmoetingen voor haar."
+   },
+   "link": "https://www.filmvandaag.nl/film/16536-bolero",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/119881",
+   "title": "Bones and All",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -126,195 +341,64 @@
     "drama",
     "romantiek"
    ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/6000/6289.jpg?v=2&width=240",
-   "year": 2013,
-   "about": {
-    "nl": "Olivia Lockhart is rechter in het pittoreske stadje Cedar Cove. Ze is gescheiden en moeder van 2 kinderen, dochter Justine en een zoon, die helaas een aantal jaar geleden is verdronken."
-   },
-   "link": "https://www.filmvandaag.nl/serie/6289-cedar-cove",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/302",
-   "title": "Charmed",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "fantasy",
-    "drama"
-   ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/0/302.jpg?width=240",
-   "year": 1998,
-   "about": {
-    "nl": "'Charmed' draait om de drie Predence-zussen Piper, Phoebe en Prue die na het ontdekken van het zogenaamde 'Book of Shadows' erachter komen dat ze heksen zijn. Ze hebben buitengewone krachten die ze moeten gebruiken in het nooit stoppende gevecht tegen de slechte geesten en demonen."
-   },
-   "link": "https://www.filmvandaag.nl/serie/302-charmed",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/148863",
-   "title": "Edge of Space",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "korte film",
-    "drama"
-   ],
-   "rating": 6.0,
-   "poster": "https://static.filmvandaag.nl/covers/original/148000/148863.jpg?v=1&width=240",
-   "year": 2024,
-   "about": {
-    "nl": "In 1961, tijdens het hoogtepunt van de ruimtewedloop tussen de VS en de Sovjet-Unie, wordt een ambitieuze USAF-testpiloot door NASA gerekruteerd voor een gewaagde suborbitale missie in een hypersonisch raketvliegtuig van het type X-15 met astronomische implicaties."
-   },
-   "link": "https://www.filmvandaag.nl/film/148863-edge-of-space",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/109467",
-   "title": "Force of Nature",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "avontuur"
-   ],
-   "rating": 4.6,
-   "poster": "https://static.filmvandaag.nl/covers/original/109000/109467.jpg?v=2&width=240",
-   "year": 2020,
-   "about": {
-    "nl": "Wanneer een orkaan Puerto Rico nadert, begeleiden agent Cardillo (Emile Hirsch) en zijn partner Jess een evacuatie. Als ze een appartementencomplex evacueren, stuiten ze per toeval op een gewelddadige kunstroof, onder leiding van de gevaarlijke John the Baptist."
-   },
-   "link": "https://www.filmvandaag.nl/film/109467-force-of-nature",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/10276",
-   "title": "Hotel Portofino",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "drama"
-   ],
-   "rating": 6.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/10000/10276.jpg?v=1&width=240",
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/119000/119881.jpg?v=4&width=240",
    "year": 2022,
    "about": {
-    "nl": "Een Britse familie begint een hotel aan de Italiaanse Rivièra tijdens de roaring twenties. De zoon van hoteleigenares Bella Ainsworth lijkt een geschikte huwelijkskandidaat voor een van haar gasten, maar al snel krijgt Bella te maken met grotere problemen en komt ze in een lastig parket."
+    "nl": "Bones and All gaat over de liefde die ontstaat tussen Maren (Taylor Russell), een jonge vrouw die probeert te overleven aan de randen van de samenleving, en Lee (Timothée Chalamet), een nogal intense dakloze jongen."
    },
-   "link": "https://www.filmvandaag.nl/serie/10276-hotel-portofino",
+   "link": "https://www.filmvandaag.nl/film/119881-bones-and-all",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/144027",
-   "title": "Kangaroo",
+   "id": "film/131922",
+   "title": "Bottoms",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "familie",
     "komedie"
    ],
-   "rating": 6.5,
-   "poster": "https://static.filmvandaag.nl/covers/original/144000/144027.jpg?v=2&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "In deze familiefilm strandt de gevallen tv-persoonlijkheid Chris Masterman in een klein outback-stadje. Ver weg van camera’s, roem en zijn oude leven, ontmoet hij de 12-jarige Charlie, een vastberaden meisje met een groot hart voor dieren."
-   },
-   "link": "https://www.filmvandaag.nl/film/144027-kangaroo",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/6990",
-   "title": "Location, Location, Location",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [
-    "reality"
-   ],
    "rating": 6.7,
-   "poster": "https://static.filmvandaag.nl/shows/original/6000/6990.jpg?v=1&width=240",
-   "year": 2000,
+   "poster": "https://static.filmvandaag.nl/covers/original/131000/131922.jpg?v=1&width=240",
+   "year": 2023,
    "about": {
-    "nl": "Location, Location, Location (serie, 2000– ) - FilmVandaag.nl"
+    "nl": "Twee impopulaire meiden beginnen een vechtclub om seks te hebben voordat ze afstuderen. Met de vechtclub proberen ze de aandacht te trekken van de cheerleaders waar ze een oogje op hebben."
    },
-   "link": "https://www.filmvandaag.nl/serie/6990-location-location-location",
+   "link": "https://www.filmvandaag.nl/film/131922-bottoms",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/16256",
-   "title": "Patience",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/6915",
+   "title": "Capote",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "mystery",
-    "drama"
+    "drama",
+    "historisch"
    ],
-   "rating": 7.5,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16256.jpg?v=1&width=240",
-   "year": 2025,
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/6000/6915.jpg?v=1&width=240",
+   "year": 2005,
    "about": {
-    "nl": "Patience werkt bij de Yorkshire Police in de afdeling archieven, waar ze bewijsmateriaal catalogiseert. Ze is een briljante autodidacte criminologe met scherpe intuïtie voor misdaadlocaties. Haar uitzonderlijke talent wordt opgemerkt door Metcalf, wat voor de archivaris nieuwe mogelijkheden opent."
+    "nl": "In november 1959 leest de schrijver Truman Capote (Philip Seymour Hofmann) een artikel in de New York Times over de moord op de familie Clutter in Kansas. Samen met zijn vriendin Nelle Harper Lee (Catherine Keener) vertrekt hij naar Kansas om het verhaal te onderzoeken."
    },
-   "link": "https://www.filmvandaag.nl/serie/16256-patience",
+   "link": "https://www.filmvandaag.nl/film/6915-capote",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/108779",
-   "title": "Primal",
+   "id": "film/13974",
+   "title": "Coffy",
    "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "thriller"
-   ],
-   "rating": 4.9,
-   "poster": "https://static.filmvandaag.nl/covers/original/108000/108779.jpg?width=240",
-   "year": 2019,
-   "about": {
-    "nl": "Jager Frank Walsh (Nicolas Cage) is gespecialiseerd in het vangen van wilde dieren. Zijn laatste indrukwekkende vangst bestaat onder meer uit ‘The Ghost Cat’, een zeldzame witte jaguar."
-   },
-   "link": "https://www.filmvandaag.nl/film/108779-primal",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/141068",
-   "title": "Protector",
-   "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -322,125 +406,2055 @@
     "actie",
     "misdaad"
    ],
-   "rating": 5.2,
-   "poster": "https://static.filmvandaag.nl/covers/original/141000/141068.jpg?v=3&width=240",
-   "year": 2025,
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13974.jpg?v=1&width=240",
+   "year": 1973,
    "about": {
-    "nl": "Nikki , een voormalige oorlogsheld, dacht dat ze haar gewelddadige verleden achter zich had gelaten voor een vredig leven met haar dochter Chloe. Die vrede wordt verstoord wanneer Nikki vastgebonden ontwaakt in een verlaten fabriek en ontdekt dat Chloe ontvoerd is."
+    "nl": "Coffy (Pam Grier) is overdag een verpleegster en ‘s nachts uit op wraak. Wanneer ze ontdekt dat haar jonge zusje verslaafd is geraakt aan drugs, moordt Coffy zich een weg door de vele drugsdealers en pooiers."
    },
-   "link": "https://www.filmvandaag.nl/film/141068-protector",
+   "link": "https://www.filmvandaag.nl/film/13974-coffy",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/157602",
-   "title": "The Chosen: The Three Kings",
+   "id": "film/56946",
+   "title": "Convicts",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "historisch"
+    "drama",
+    "western"
    ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157602.jpg?v=1&width=240",
-   "year": 2026,
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/56000/56946.jpg?v=1&width=240",
+   "year": 1991,
    "about": {
-    "nl": "Een onvoorstelbaar fel licht boven het kleine Bethlehem wekt zelfs in verre landen verbazing. Voor drie koningen vervult het een voorspelling over de geboorte van een nieuwe heerser."
+    "nl": "In 1902 besluit de 13-jarige Horace in Texas op een boerderij te werken om geld te verdienen voor de grafsteen van zijn vader. Na verloop van tijd wordt het echter steeds onzekerder of Horace de $12,50, die hij in een halfjaar heeft verdiend, daadwerkelijk zal ontvangen."
    },
-   "link": "https://www.filmvandaag.nl/film/157602-the-chosen-the-three-kings",
+   "link": "https://www.filmvandaag.nl/film/56946-convicts",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/8687",
-   "title": "The Increasingly Poor Decisions of Todd Margaret",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/35735",
+   "title": "Dance, Fools, Dance",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/35000/35735.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "In 1929 verliest Stanley Jordan al zijn bezittingen op de beurs. Zijn zoon Rodney voelt zich gedwongen om zich met de illegale drankhandel bezig te houden. Wanneer een journalist dit ontdekt, wordt Rodney vermoord."
+   },
+   "link": "https://www.filmvandaag.nl/film/35735-dance-fools-dance",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12127",
+   "title": "Dishonored",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12127.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "1915. De leider van de Oostenrijkse Geheime Dienst wil dat ze spionne wordt en een officier die teveel weet aanpakt, omdat ze goed voor zichzelf op kan komen."
+   },
+   "link": "https://www.filmvandaag.nl/film/12127-dishonored",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8968",
+   "title": "Dream Lover",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/8000/8968.jpg?width=240",
+   "year": 1994,
+   "about": {
+    "nl": "Na zijn scheiding zoekt een man naar zijn droomvrouw en denkt haar te vinden op een kunstexpositie van een vriend. Ze trouwen en krijgen een kind, maar hij ontvangt veel aanwijzingen dat ze niet de persoon is die ze beweert te zijn. Hij begrijpt niet wat dit betekent."
+   },
+   "link": "https://www.filmvandaag.nl/film/8968-dream-lover",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14493",
+   "title": "Easy Money",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "komedie"
    ],
-   "rating": 7.5,
-   "poster": "https://static.filmvandaag.nl/shows/original/8000/8687.jpg?v=1&width=240",
-   "year": 2010,
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14493.jpg?v=1&width=240",
+   "year": 1983,
    "about": {
-    "nl": "The Increasingly Poor Decisions of Todd Margaret (serie, 2010–2016) - FilmVandaag.nl"
+    "nl": "Monty heeft flink wat ongezonde gewoontes, zoals veel drinken, roken, eten en grof zijn. Wanneer hij erachter komt dat hij 10 miljoen dollar van zijn schoonmoeder kan erven als hij zijn leven binnen een jaar verbetert, staat hij voor een keuze."
    },
-   "link": "https://www.filmvandaag.nl/serie/8687-the-increasingly-poor-decisions-of-todd-margaret",
+   "link": "https://www.filmvandaag.nl/film/14493-easy-money",
    "nl": "date"
   },
   {
-   "source": "tvmaze",
-   "id": "tvmaze/59591",
-   "title": "Thursday Night Football on Prime Video",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": 5,
-   "episodes": "16",
-   "premiere": false,
-   "genres": [],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/414/1036969.jpg",
-   "year": null,
+   "source": "filmvandaag",
+   "id": "film/3101",
+   "title": "Exodus",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3101.jpg?v=2&width=240",
+   "year": 1960,
    "about": {
-    "en": "Thursday Night Football on Prime Video will provide members a unique viewing experience with interactive features that bring fans closer to the game, such as X-Ray and Next Gen Stats powered by AWS."
+    "nl": "De film vertelt het verhaal van de oprichting van de staat Israël. Het volgt een schip met Joodse immigranten die, op weg naar Israël, worden overgezet op een boot richting Cyprus. Een officier probeert hen vervolgens te helpen door de Engelse blokkades heen te navigeren om Israël te bereiken."
    },
-   "link": "https://www.tvmaze.com/shows/59591/thursday-night-football-on-prime-video",
-   "nl": null
+   "link": "https://www.filmvandaag.nl/film/3101-exodus",
+   "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/9863",
-   "title": "Verkopen of Verbouwen",
+   "id": "film/17780",
+   "title": "Extremities",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/17000/17780.jpg?v=1&width=240",
+   "year": 1986,
+   "about": {
+    "nl": "Nadat Marjorie (Fawcett) ternauwernood ontsnapt aan een verkrachter, wordt ze gekweld door de gedachte dat hij weet waar ze woont. Als haar aanvaller (James Russo) inderdaad opduikt en haar fysiek en psychisch belaagt, weet Marjorie hem te overmeesteren."
+   },
+   "link": "https://www.filmvandaag.nl/film/17780-extremities",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/9016",
+   "title": "Fear Factor",
    "type": "series",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur"
+   ],
+   "rating": 5.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/9000/9016.jpg?v=1&width=240",
+   "year": 2017,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/9016-fear-factor",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/4788",
+   "title": "Fiddler on the Roof",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "drama"
+   ],
+   "rating": 8.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/4000/4788.jpg?v=1&width=240",
+   "year": 1971,
+   "about": {
+    "nl": "Tevye is een arme Russiche melkboer die met liefde, trots en geloof de woelige tijden aan het einde van de 19e eeuw probeert te overleven. Hij woont in Anatevka, een dorp in harmonie met vele tradities die ervoor zorgen dat het leven gebalanceerder is dan een violist op een puntdak."
+   },
+   "link": "https://www.filmvandaag.nl/film/4788-fiddler-on-the-roof",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/46222",
+   "title": "Five and Ten",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/46000/46222.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "John G. Rarick bezit een van de grootste winkelketens in het land en moet daardoor samen met zijn gezin verhuizen van New York naar Kansas."
+   },
+   "link": "https://www.filmvandaag.nl/film/46222-five-and-ten",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11445",
+   "title": "Fled",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "actie"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/11000/11445.jpg?width=240",
+   "year": 1996,
+   "about": {
+    "nl": "Twee gevangenen weten succesvol te ontsnappen, maar zitten wel nog steeds aan elkaar vastgeketend. En dat is extra vervelend aangezien de twee absoluut niet met elkaar overweg kunnen."
+   },
+   "link": "https://www.filmvandaag.nl/film/11445-fled",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13975",
+   "title": "Foxy Brown",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "thriller"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13975.jpg?width=240",
+   "year": 1974,
+   "about": {
+    "nl": "Foxy Brown (Pam Grier) heeft haar liefde gevonden in een undercover narcoticainspecteur. Wanneer hij echter op brute wijze wordt vermoord, zweert zij wraak te nemen op de verantwoordelijke bende."
+   },
+   "link": "https://www.filmvandaag.nl/film/13975-foxy-brown",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14861",
+   "title": "Getting Even with Dad",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14861.jpg?v=1&width=240",
+   "year": 1994,
+   "about": {
+    "nl": "Een voormalige gevangene, nu taartdecorateur, plant samen met zijn vrienden de diefstal van een muntenverzameling. Zijn zoontje, die jarenlang bij zijn zus woonde, komt plotseling logeren omdat zij op huwelijksreis gaat. De vader stemt toe en denkt dat de jongen niets zal merken van de roofplannen."
+   },
+   "link": "https://www.filmvandaag.nl/film/14861-getting-even-with-dad",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/431",
+   "title": "Glee",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "muziek"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/431.jpg?width=240",
+   "year": 2009,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/431-glee",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/1279",
+   "title": "Good Boy!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 5.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/1000/1279.jpg?v=1&width=240",
+   "year": 2003,
+   "about": {
+    "nl": "Een hondenpiloot van de hondenplaneet Sirius komt naar de aarde om te helpen met geruchten dat honden er niet in geslaagd zijn om onze planeet over te nemen."
+   },
+   "link": "https://www.filmvandaag.nl/film/1279-good-boy",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8938",
+   "title": "Guns of the Magnificent Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "actie"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8938.jpg?v=1&width=240",
+   "year": 1969,
+   "about": {
+    "nl": "Een edele revolverheld en een team huurlingen gaan naar Mexico om politieke gevangenen te bevrijden uit een plaatselijke gevangenis en hen te leren zich te verzetten. Samen bestormen ze een Mexicaans fort, met als doel hun revolutionaire leider te bevrijden."
+   },
+   "link": "https://www.filmvandaag.nl/film/8938-guns-of-the-magnificent-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/4907",
+   "title": "Hardcore Pawn",
+   "type": "series",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": false,
    "genres": [
     "reality"
    ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/9000/9863.jpg?v=2&width=240",
-   "year": 2015,
-   "about": {
-    "nl": "In het programma 'Verkopen of Verbouwen' helpen Phil en Kirstie mensen die hun huis beu zijn. Ze hebben echter verschillende ideeën over hoe ze het moeten aanpakken. Kirstie vindt investeren in het huis de oplossing is, terwijl Phil verkopen als enige optie ziet. Wie overtuigt de bewoners?"
-   },
-   "link": "https://www.filmvandaag.nl/serie/9863-verkopen-of-verbouwen",
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/4000/4907.jpg?v=1&width=240",
+   "year": 2010,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/4907-hardcore-pawn",
    "nl": "date"
   },
   {
-   "source": "tvmaze",
-   "id": "tvmaze/66251",
-   "title": "LOL: Qui rira le dernier?",
-   "type": "series",
+   "source": "filmvandaag",
+   "id": "film/937",
+   "title": "Harley Davidson and the Marlboro Man",
+   "type": "film",
    "date": "2027-01-01",
-   "season": 5,
+   "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "comedy"
+    "misdaad",
+    "actie"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/937.jpg?v=1&width=240",
+   "year": 1991,
+   "about": {
+    "nl": "Harley Davidson and the Marlboro Man (film, 1991) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/937-harley-davidson-and-the-marlboro-man",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18268",
+   "title": "Hero and the Terror",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "thriller"
+   ],
+   "rating": 5.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18268.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {
+    "nl": "Drie jaar geleden zorgde Danny O'Brian ervoor dat de beruchte moordenaar Simon Moon gevangen werd gezet en kreeg zo de bijnaam 'The Hero'. Nu Moon uit de gevangenis ontsnapt is, maakt de bevolking van Los Angeles zich grote zorgen."
+   },
+   "link": "https://www.filmvandaag.nl/film/18268-hero-and-the-terror",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13332",
+   "title": "House of Games",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13332.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {
+    "nl": "Een bekende psychiater besluit een patiënt te ondersteunen bij het aflossen van zijn gokschulden. Ze gaat naar de bar waar hij poker speelt. Mike, de schuldeiser, overtuigt haar om hem te helpen. Ze moet tijdens een spelletje opletten op de lichaamstaal van de spelers."
+   },
+   "link": "https://www.filmvandaag.nl/film/13332-house-of-games",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/364",
+   "title": "How to Get Away with Murder",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "thriller"
+   ],
+   "rating": 8.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/364.jpg?width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/364-how-to-get-away-with-murder",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157911",
+   "title": "Huckleberry Finn",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157911.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "Een jaar na hun eerdere avonturen blijft Tom Sawyer thuis vanwege zijn verliefdheid op Becky Thatcher. Huck Finn heeft genoeg van school, schoenen en andere pogingen om hem manieren bij te brengen en wil weglopen."
+   },
+   "link": "https://www.filmvandaag.nl/film/157911-huckleberry-finn",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/27690",
+   "title": "Joey",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 4.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/27000/27690.jpg?v=1&width=240",
+   "year": 1997,
+   "about": {
+    "nl": "Australië. Billy deelt een enorme passie voor kangoeroes met zijn vader. Op een dag komt er een groep jagers voorbij die de dieren willen vangen. De kangoeroes worden verdoofd en naar Sydney gebracht om in een pretpark te worden geplaatst."
+   },
+   "link": "https://www.filmvandaag.nl/film/27690-joey",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16616",
+   "title": "Johnny Be Good",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sport",
+    "komedie"
+   ],
+   "rating": 4.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16616.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {
+    "nl": "Johnny Walker is een zeer getalenteerde voetballer die elk team graag zou willen hebben. Dit levert echter een dilemma op: moet hij kiezen voor een professionele voetbalcarrière of voor zijn vriendin?"
+   },
+   "link": "https://www.filmvandaag.nl/film/16616-johnny-be-good",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13869",
+   "title": "Judgment at Nuremberg",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "historisch"
+   ],
+   "rating": 8.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13869.jpg?v=1&width=240",
+   "year": 1961,
+   "about": {
+    "nl": "In 1947 komt rechter Dan Haywood (Spencer Tracey) aan in het zwaar gebombardeerde Neurenberg, Duitsland. Hij leidt een tribunaal om voormalige prominente nazi's te berechten. Eerder waren al partijkopstukken en militaire leiders veroordeeld."
+   },
+   "link": "https://www.filmvandaag.nl/film/13869-judgment-at-nuremberg",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/5550",
+   "title": "Kalifornia",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "roadmovie",
+    "thriller"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/5000/5550.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {
+    "nl": "Journalist Brian Kessler, die seriemoordenaars onderzoekt, en zijn vriendin Carrie, een fotograaf, maken een autotour langs plaatsen waar bekende moorden hebben plaatsgevonden. Ze delen de reis en kosten met Early Grace, een crimineel die op borg vrij is, en zijn vriendin Adele."
+   },
+   "link": "https://www.filmvandaag.nl/film/5550-kalifornia",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12383",
+   "title": "Koyaanisqatsi",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire",
+    "muziek"
+   ],
+   "rating": 8.2,
+   "poster": "https://static.filmvandaag.nl/covers/12000/12383.jpg?width=240",
+   "year": 1982,
+   "about": {
+    "nl": "'Koyaanisqatsi' laat onze getergde planeet zien als een onverwoestbaar organisme, waarin de mens niet meer is dan een passant en het menselijk bestaan een jammerlijke voetnoot in de eeuwigheid van het universum. De film is een samensmelting van beeld, geluid en ideeën."
+   },
+   "link": "https://www.filmvandaag.nl/film/12383-koyaanisqatsi",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/1309",
+   "title": "Kruistocht in Spijkerbroek",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "sciencefiction"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/1000/1309.jpg?v=1&width=240",
+   "year": 2006,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/1309-kruistocht-in-spijkerbroek",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/133561",
+   "title": "Landscape with Invisible Hand",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sciencefiction",
+    "drama"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/133000/133561.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/133561-landscape-with-invisible-hand",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/27835",
+   "title": "Laws of Gravity",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/27000/27835.jpg?v=1&width=240",
+   "year": 1992,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/27835-laws-of-gravity",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/5156",
+   "title": "Lions for Lambs",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "mystery"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/5000/5156.jpg?v=1&width=240",
+   "year": 2007,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/5156-lions-for-lambs",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/11120",
+   "title": "Lol : Qui rira le dernier ?",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "reality",
+    "komedie"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/11000/11120.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/11120-lol-qui-rira-le-dernier",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12246",
+   "title": "Love Field",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "roadmovie"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12246.jpg?v=1&width=240",
+   "year": 1992,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12246-love-field",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/6570",
+   "title": "Madison",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sport",
+    "drama"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/6000/6570.jpg?width=240",
+   "year": 2001,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/6570-madison",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2216",
+   "title": "Making Mr. Right",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sciencefiction",
+    "komedie"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2216.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2216-making-mr-right",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19322",
+   "title": "Mata Hari",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19322.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19322-mata-hari",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12260",
+   "title": "Messenger of Death",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "thriller"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12260.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12260-messenger-of-death",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13764",
+   "title": "Monkey Business",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13764.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13764-monkey-business",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19338",
+   "title": "Mord i Mørket",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "miniserie"
    ],
    "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/552/1382179.jpg",
-   "year": null,
-   "about": {
-    "en": "Patrick Huard invites 10 comedians to this unique experience that borders on torture. They will spend six hours together in an enclosed space where it is forbidden to laugh. The last one to laugh will win the contest, as well as $100,000 for the foundation of their choice.",
-    "nl": "Lol : Qui rira le dernier ? (serie, 2023– ) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/serie/11120-lol-qui-rira-le-dernier",
-   "nl": "coming"
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19338.jpg?v=2&width=240",
+   "year": 2027,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/19338-mord-i-morket",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13921",
+   "title": "Mr. Majestyk",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13921.jpg?v=1&width=240",
+   "year": 1974,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13921-mr-majestyk",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14313",
+   "title": "Much Ado About Nothing",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14313.jpg?width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/14313-much-ado-about-nothing",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/1081",
+   "title": "Navy Seals",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "actie"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/1000/1081.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/1081-navy-seals",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19342",
+   "title": "Night Coppers",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19342.jpg?v=1&width=240",
+   "year": 2022,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/19342-night-coppers",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8612",
+   "title": "Nineteen Eighty-Four",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "sciencefiction"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8612.jpg?v=1&width=240",
+   "year": 1984,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/8612-nineteen-eighty-four",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/74385",
+   "title": "Ninja Vengeance",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 2.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/74000/74385.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/74385-ninja-vengeance",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14896",
+   "title": "Once Upon a Crime...",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "mystery"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14896.jpg?v=1&width=240",
+   "year": 1992,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/14896-once-upon-a-crime",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/84752",
+   "title": "Penrod and Sam",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/84000/84752.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/84752-penrod-and-sam",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/96988",
+   "title": "Poltergeist",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "fantasy"
+   ],
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/96000/96988.jpg?v=2&width=240",
+   "year": 2015,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/96988-poltergeist",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2576",
+   "title": "Poltergeist II: The Other Side",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2576.jpg?v=2&width=240",
+   "year": 1986,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2576-poltergeist-ii-the-other-side",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2638",
+   "title": "Poltergeist III",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "thriller"
+   ],
+   "rating": 4.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2638.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2638-poltergeist-iii",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11250",
+   "title": "Posse",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "western"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11250.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11250-posse",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/20206",
+   "title": "Possessed",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/20000/20206.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/20206-possessed",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13536",
+   "title": "Powaqqatsi",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire",
+    "muziek"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13536.jpg?v=2&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13536-powaqqatsi",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13272",
+   "title": "Remo Williams: The Adventure Begins",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13272.jpg?v=1&width=240",
+   "year": 1985,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13272-remo-williams-the-adventure-begins",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8922",
+   "title": "Return of the Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "actie"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8922.jpg?v=1&width=240",
+   "year": 1966,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/8922-return-of-the-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/686",
+   "title": "RoboCop",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "sciencefiction"
+   ],
+   "rating": 7.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/686.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/686-robocop",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/88411",
+   "title": "RoboCop",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "sciencefiction"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/88000/88411.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/88411-robocop",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2958",
+   "title": "RoboCop 2",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "actie"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2958.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2958-robocop-2",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/474",
+   "title": "RoboCop 3",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "sciencefiction"
+   ],
+   "rating": 4.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/474.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/474-robocop-3",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14897",
+   "title": "Romantic Comedy",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": 5.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14897.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/14897-romantic-comedy",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/440",
+   "title": "Ronin",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/440.jpg?v=1&width=240",
+   "year": 1998,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/440-ronin",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19119",
+   "title": "Saved!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "drama"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19119.jpg?v=1&width=240",
+   "year": 2004,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19119-saved",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19167",
+   "title": "Slam Dance",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "rating": 5.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19167.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19167-slam-dance",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/9691",
+   "title": "Sleepover",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 5.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/9000/9691.jpg?v=1&width=240",
+   "year": 2004,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/9691-sleepover",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/21950",
+   "title": "Some Girls",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "kerst",
+    "komedie"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/21000/21950.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/21950-some-girls",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/3186",
+   "title": "Stigmata",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "mystery"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3186.jpg?v=2&width=240",
+   "year": 1999,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/3186-stigmata",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19145",
+   "title": "Still of the Night",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "drama"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19145.jpg?v=1&width=240",
+   "year": 1982,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19145-still-of-the-night",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19990",
+   "title": "Support Your Local Gunfighter",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19990.jpg?v=1&width=240",
+   "year": 1971,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19990-support-your-local-gunfighter",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18011",
+   "title": "Support Your Local Sheriff!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "western"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18011.jpg?v=1&width=240",
+   "year": 1969,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/18011-support-your-local-sheriff",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/134660",
+   "title": "Surrounded",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "drama"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/134000/134660.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/134660-surrounded",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13110",
+   "title": "Swamp Thing",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "sciencefiction"
+   ],
+   "rating": 5.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13110.jpg?v=1&width=240",
+   "year": 1982,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13110-swamp-thing",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/3625",
+   "title": "The Adventures of Priscilla, Queen of the Desert",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "roadmovie",
+    "komedie"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3625.jpg?v=1&width=240",
+   "year": 1994,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/3625-the-adventures-of-priscilla-queen-of-the-desert",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/61335",
+   "title": "The Betrayed",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/61000/61335.jpg?v=1&width=240",
+   "year": 2008,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/61335-the-betrayed",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16479",
+   "title": "The Black Stallion",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16479.jpg?v=1&width=240",
+   "year": 1979,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/16479-the-black-stallion",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16477",
+   "title": "The Black Stallion Returns",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16477.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/16477-the-black-stallion-returns",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/17182",
+   "title": "The Care Bears Movie",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "animatie",
+    "familie"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/17000/17182.jpg?v=1&width=240",
+   "year": 1985,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/17182-the-care-bears-movie",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11865",
+   "title": "The Crocodile Hunter: Collision Course",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 5.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11865.jpg?v=1&width=240",
+   "year": 2002,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11865-the-crocodile-hunter-collision-course",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12555",
+   "title": "The Dogs of War",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "actie"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12555.jpg?v=1&width=240",
+   "year": 1980,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12555-the-dogs-of-war",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/619",
+   "title": "The Fosters",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "drama"
+   ],
+   "rating": 7.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/619.jpg?width=240",
+   "year": 2013,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/619-the-fosters",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18048",
+   "title": "The Golden Seal",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18048.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/18048-the-golden-seal",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/7954",
+   "title": "The Good Karma Hospital",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 8.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/7000/7954.jpg?v=1&width=240",
+   "year": 2017,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/7954-the-good-karma-hospital",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/6529",
+   "title": "The Gulf",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/shows/original/6000/6529.jpg?v=2&width=240",
+   "year": 2019,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/6529-the-gulf",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18118",
+   "title": "The Handmaid's Tale",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sciencefiction",
+    "drama"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18118.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/18118-the-handmaids-tale",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/129",
+   "title": "The Handmaid's Tale",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "drama",
+    "sciencefiction"
+   ],
+   "rating": 8.3,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/129.jpg?width=240",
+   "year": 2017,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/129-the-handmaids-tale",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/9748",
+   "title": "The Hunger Games",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "actie"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/9000/9748.jpg?v=2&width=240",
+   "year": 2012,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/9748-the-hunger-games",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/88261",
+   "title": "The Hunger Games: Catching Fire",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "sciencefiction"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/88000/88261.jpg?v=1&width=240",
+   "year": 2013,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/88261-the-hunger-games-catching-fire",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/96167",
+   "title": "The Hunger Games: Mockingjay - Part 1",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "sciencefiction"
+   ],
+   "rating": 6.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/96000/96167.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/96167-the-hunger-games-mockingjay-part-1",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/97500",
+   "title": "The Hunger Games: Mockingjay - Part 2",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "sciencefiction"
+   ],
+   "rating": 6.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/97000/97500.jpg?v=1&width=240",
+   "year": 2015,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/97500-the-hunger-games-mockingjay-part-2",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/8881",
+   "title": "The Hunt for a Killer",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8881.jpg?v=1&width=240",
+   "year": 2020,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/8881-the-hunt-for-a-killer",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/204",
+   "title": "The Inbetweeners",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 8.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/204.jpg?width=240",
+   "year": 2008,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/204-the-inbetweeners",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/9031",
+   "title": "The Island with Bear Grylls",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/shows/original/9000/9031.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/9031-the-island-with-bear-grylls",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/39822",
+   "title": "The Lady Refuses",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/39000/39822.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/39822-the-lady-refuses",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11417",
+   "title": "The Madness of King George",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "historisch"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11417.jpg?v=1&width=240",
+   "year": 1994,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11417-the-madness-of-king-george",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/5730",
+   "title": "The Magnificent Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "actie"
+   ],
+   "rating": 7.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/5000/5730.jpg?v=1&width=240",
+   "year": 1960,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/5730-the-magnificent-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/98580",
+   "title": "The Magnificent Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/98000/98580.jpg?v=2&width=240",
+   "year": 2016,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/98580-the-magnificent-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19379",
+   "title": "The Magnificent Seven Ride!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19379.jpg?v=1&width=240",
+   "year": 1972,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19379-the-magnificent-seven-ride",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/15443",
+   "title": "The Man in the Moon",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/15000/15443.jpg?v=1&width=240",
+   "year": 1991,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/15443-the-man-in-the-moon",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/87980",
+   "title": "The Millionaire",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/87000/87980.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/87980-the-millionaire",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2782",
+   "title": "The Mod Squad",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 4.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2782.jpg?v=1&width=240",
+   "year": 1999,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2782-the-mod-squad",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11839",
+   "title": "The Package",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "actie"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11839.jpg?v=1&width=240",
+   "year": 1989,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11839-the-package",
+   "nl": "date"
   },
   {
    "source": "filmvandaag",
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
-   "date": "2027-01-02",
+   "date": "2027-01-01",
    "season": 1,
    "episodes": "9",
    "premiere": false,
@@ -455,6 +2469,206 @@
     "nl": "In 1258 dreigt Goryeo na bijna dertig jaar oorlog tegen de Mongolen het onderspit te delven. De keizer geeft opdracht het heilige juweel van Avalokitesvara op te sporen, de laatste hoop voor zijn rijk."
    },
    "link": "https://www.filmvandaag.nl/serie/19069-the-sacred-jewel",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/52246",
+   "title": "Three Wise Girls",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "drama"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/52000/52246.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/52246-three-wise-girls",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8419",
+   "title": "To Live and Die in L.A.",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "actie"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8419.jpg?v=1&width=240",
+   "year": 1985,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/8419-to-live-and-die-in-la",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/99566",
+   "title": "Tomb Raider",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "fantasy"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/99000/99566.jpg?v=1&width=240",
+   "year": 2018,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/99566-tomb-raider",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/20853",
+   "title": "Troll 2",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "fantasy"
+   ],
+   "rating": 3.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/20000/20853.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/20853-troll-2",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13245",
+   "title": "Under Fire",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "oorlog"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13245.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13245-under-fire",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12601",
+   "title": "Vampire's Kiss",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "fantasy",
+    "horror"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12601.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12601-vampires-kiss",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/24158",
+   "title": "Welcome to L.A.",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "muziek"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/24000/24158.jpg?v=1&width=240",
+   "year": 1976,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/24158-welcome-to-la",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16844",
+   "title": "White Lightning",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16844.jpg?v=1&width=240",
+   "year": 1973,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/16844-white-lightning",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12421",
+   "title": "Yentl",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "muziek"
+   ],
+   "rating": 6.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12421.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12421-yentl",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2236",
+   "title": "¡Three Amigos!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "western"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2236.jpg?v=2&width=240",
+   "year": 1986,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2236-three-amigos",
    "nl": "date"
   },
   {
@@ -1480,10 +3694,6 @@
     "about": "The Summer I Turned Pretty: The Movie (film, 2027) - FilmVandaag.nl"
    }
   },
-  "tvmaze/59591": {
-   "checked": "2026-12-29",
-   "page": null
-  },
   "tvmaze/66251": {
    "checked": "2026-12-22",
    "page": {
@@ -1631,7 +3841,7 @@
    "id": "serie/19069",
    "title": "The Sacred Jewel",
    "type": "series",
-   "date": "2027-01-02",
+   "date": "2027-01-01",
    "season": 1,
    "episodes": "9",
    "premiere": false,
@@ -2065,248 +4275,294 @@
   },
   {
    "source": "filmvandaag",
-   "id": "film/4813",
-   "title": "Apocalypse Now",
+   "id": "film/19382",
+   "title": "A Breed Apart",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "drama",
-    "mystery"
+    "actie",
+    "drama"
    ],
-   "rating": 8.4,
-   "poster": "https://static.filmvandaag.nl/covers/original/4000/4813.jpg?v=1&width=240",
-   "year": 1979,
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19382.jpg?v=1&width=240",
+   "year": 1984,
    "about": {
-    "nl": "Ten tijde van de Vietnamoorlog, wordt Kapitein Willard door het Amerikaanse opperbevel in Vietnam richting Cambodja gestuurd om kolonel Kurtz te liquideren. Kurtz, een veelvuldig onderscheiden militair, is doorgedraaid en wordt door het leger beschouwd als een gevaar."
+    "nl": "Jim Malden (Rutger Hauer) was ooit een Vietnam-veteraan, maar werkt nu als natuurbeschermer. Hij krijgt problemen met een bergbeklimmer, waarbij enkele exemplaren van een bepaald adelaarsras centraal staan."
    },
-   "link": "https://www.filmvandaag.nl/film/4813-apocalypse-now",
+   "link": "https://www.filmvandaag.nl/film/19382-a-breed-apart",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/106398",
-   "title": "Arctic",
+   "id": "film/3221",
+   "title": "A Fish Called Wanda",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "misdaad"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3221.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {
+    "nl": "De Amerikaanse diamantliefhebber Wanda (Jamie Lee Curtis) en haar vriendje Otto (Kevin Kline) zijn in Engeland om samen met George (Tom Georgeson) en Ken (Michael Palin) een diamantroof voor te bereiden. Wanda en Otto willen de buit voor zichzelf houden, en informeren de politie over George."
+   },
+   "link": "https://www.filmvandaag.nl/film/3221-a-fish-called-wanda",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13364",
+   "title": "Allan Quatermain and the Lost City of Gold",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "avontuur",
-    "drama"
-   ],
-   "rating": 6.8,
-   "poster": "https://static.filmvandaag.nl/covers/original/106000/106398.jpg?width=240",
-   "year": 2018,
-   "about": {
-    "nl": "Als een man na een vliegtuigcrash als enige overlevende strandt op de Noordpool wordt hij geconfronteerd met de verschrikkelijke kou en volledige afzondering."
-   },
-   "link": "https://www.filmvandaag.nl/film/106398-arctic",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/148863",
-   "title": "Edge of Space",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "korte film",
-    "drama"
-   ],
-   "rating": 6.0,
-   "poster": "https://static.filmvandaag.nl/covers/original/148000/148863.jpg?v=1&width=240",
-   "year": 2024,
-   "about": {
-    "nl": "In 1961, tijdens het hoogtepunt van de ruimtewedloop tussen de VS en de Sovjet-Unie, wordt een ambitieuze USAF-testpiloot door NASA gerekruteerd voor een gewaagde suborbitale missie in een hypersonisch raketvliegtuig van het type X-15 met astronomische implicaties."
-   },
-   "link": "https://www.filmvandaag.nl/film/148863-edge-of-space",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/109467",
-   "title": "Force of Nature",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "avontuur"
+    "actie"
    ],
    "rating": 4.6,
-   "poster": "https://static.filmvandaag.nl/covers/original/109000/109467.jpg?v=2&width=240",
-   "year": 2020,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13364.jpg?v=1&width=240",
+   "year": 1986,
    "about": {
-    "nl": "Wanneer een orkaan Puerto Rico nadert, begeleiden agent Cardillo (Emile Hirsch) en zijn partner Jess een evacuatie. Als ze een appartementencomplex evacueren, stuiten ze per toeval op een gewelddadige kunstroof, onder leiding van de gevaarlijke John the Baptist."
+    "nl": "Allan Quatermain and the Lost City of Gold (film, 1986) - FilmVandaag.nl"
    },
-   "link": "https://www.filmvandaag.nl/film/109467-force-of-nature",
+   "link": "https://www.filmvandaag.nl/film/13364-allan-quatermain-and-the-lost-city-of-gold",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "film/144027",
-   "title": "Kangaroo",
+   "id": "film/12162",
+   "title": "A Passage to India",
    "type": "film",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
-    "familie",
-    "komedie"
-   ],
-   "rating": 6.5,
-   "poster": "https://static.filmvandaag.nl/covers/original/144000/144027.jpg?v=2&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "In deze familiefilm strandt de gevallen tv-persoonlijkheid Chris Masterman in een klein outback-stadje. Ver weg van camera’s, roem en zijn oude leven, ontmoet hij de 12-jarige Charlie, een vastberaden meisje met een groot hart voor dieren."
-   },
-   "link": "https://www.filmvandaag.nl/film/144027-kangaroo",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/108779",
-   "title": "Primal",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "thriller"
-   ],
-   "rating": 4.9,
-   "poster": "https://static.filmvandaag.nl/covers/original/108000/108779.jpg?width=240",
-   "year": 2019,
-   "about": {
-    "nl": "Jager Frank Walsh (Nicolas Cage) is gespecialiseerd in het vangen van wilde dieren. Zijn laatste indrukwekkende vangst bestaat onder meer uit ‘The Ghost Cat’, een zeldzame witte jaguar."
-   },
-   "link": "https://www.filmvandaag.nl/film/108779-primal",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/141068",
-   "title": "Protector",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "actie",
-    "misdaad"
-   ],
-   "rating": 5.2,
-   "poster": "https://static.filmvandaag.nl/covers/original/141000/141068.jpg?v=3&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Nikki , een voormalige oorlogsheld, dacht dat ze haar gewelddadige verleden achter zich had gelaten voor een vredig leven met haar dochter Chloe. Die vrede wordt verstoord wanneer Nikki vastgebonden ontwaakt in een verlaten fabriek en ontdekt dat Chloe ontvoerd is."
-   },
-   "link": "https://www.filmvandaag.nl/film/141068-protector",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "film/157602",
-   "title": "The Chosen: The Three Kings",
-   "type": "film",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "historisch"
-   ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/covers/original/157000/157602.jpg?v=1&width=240",
-   "year": 2026,
-   "about": {
-    "nl": "Een onvoorstelbaar fel licht boven het kleine Bethlehem wekt zelfs in verre landen verbazing. Voor drie koningen vervult het een voorspelling over de geboorte van een nieuwe heerser."
-   },
-   "link": "https://www.filmvandaag.nl/film/157602-the-chosen-the-three-kings",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/19337",
-   "title": "Ambulance UK",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": false,
-   "genres": [],
-   "rating": 8.6,
-   "poster": "https://static.filmvandaag.nl/shows/original/19000/19337.jpg?v=1&width=240",
-   "year": 2016,
-   "about": {
-    "nl": "Een blik achter de schermen bij de ambulancediensten in Londen, de West Midlands en het noordwesten van Engeland."
-   },
-   "link": "https://www.filmvandaag.nl/serie/19337-ambulance-uk",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/15226",
-   "title": "A Remarkable Place to Die",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "mystery",
+    "historisch",
     "drama"
    ],
-   "rating": 7.1,
-   "poster": "https://static.filmvandaag.nl/shows/original/15000/15226.jpg?v=1&width=240",
-   "year": 2024,
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12162.jpg?v=1&width=240",
+   "year": 1984,
    "about": {
-    "nl": "Detective Anais Mallory keert terug naar haar geboortestad Queens town, Nieuw-Zeeland en wordt geconfronteerd met schokkende moorden. Ze lost zaken op terwijl ze persoonlijke spoken uit haar verleden confronteert."
+    "nl": "Adela Quested gaat naar India om er te trouwen met haar verloofde Ronny Heaslop. Haar toekomstige schoonmoeder, Mrs. Moore, reist met haar mee. Adela wil het echte India ontdekken, maar de strikte regels van de Britse gemeenschap staan haar dat niet toe."
    },
-   "link": "https://www.filmvandaag.nl/serie/15226-a-remarkable-place-to-die",
+   "link": "https://www.filmvandaag.nl/film/12162-a-passage-to-india",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/1393",
-   "title": "Blue Bloods",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/13508",
+   "title": "Assassination",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "actie"
+   ],
+   "rating": 5.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13508.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {
+    "nl": "Jay Killion is de lijfwacht van Lara Royce Craig, echtgenote van de pas gekozen president. Hoewel Lara niet bepaald op Jay gesteld is en hem vaak probeert te ontwijken, wordt zijn verantwoordelijkheid op de proef gesteld wanneer er een moordaanslag op haar wordt gepland."
+   },
+   "link": "https://www.filmvandaag.nl/film/13508-assassination",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8853",
+   "title": "Barbershop",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "drama",
-    "misdaad"
+    "komedie"
    ],
-   "rating": 7.7,
-   "poster": "https://static.filmvandaag.nl/shows/original/1000/1393.jpg?width=240",
-   "year": 2010,
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8853.jpg?v=1&width=240",
+   "year": 2002,
    "about": {
-    "nl": "Blue Bloods gaat over het leven van familie Reagan bestaande uit agenten in New York. Frank Reagan (Tom Selleck) is hoofd van de New York Police Department (NYPD)."
+    "nl": "Een dag bij een kapper in Zuid-Chicago. Calvin, de eigenaar, beschouwt de zaak als tijdsverspilling. Wanneer hij de winkel van de hand doet, beseft hij zijn vergissing. De kapperszaak is gevuld met kleurrijke personages die hun levensverhalen met elkaar uitwisselen."
    },
-   "link": "https://www.filmvandaag.nl/serie/1393-blue-bloods",
+   "link": "https://www.filmvandaag.nl/film/8853-barbershop",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/6289",
-   "title": "Cedar Cove",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/8854",
+   "title": "Barbershop 2: Back in Business",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8854.jpg?v=1&width=240",
+   "year": 2004,
+   "about": {
+    "nl": "Barbershop 2: Back in Business (film, 2004) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/8854-barbershop-2-back-in-business",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/99477",
+   "title": "Barbershop: The Next Cut",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/99000/99477.jpg?v=1&width=240",
+   "year": 2016,
+   "about": {
+    "nl": "'Barberthop: A Fresh Cut' opent de deuren van Calvin’s Barbershop. Calvin (Ice Cube) en zijn team, met o.a. Eddie (Cedric the Entertainer), Rashad (Common) en Draya (Nicki Minaj), heeft recent een aantal drastische veranderingen in de zaak doorgevoerd."
+   },
+   "link": "https://www.filmvandaag.nl/film/99477-barbershop-the-next-cut",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2050",
+   "title": "Beauty Shop",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2050.jpg?v=1&width=240",
+   "year": 2005,
+   "about": {
+    "nl": "Gina, een vlotte kapster, opent haar eigen kapsalon in Atlanta. Ze wordt daarmee een directe concurrente van haar oude baas. In de kapsalon worden de levens van de buurtbewoners onder de loep genomen."
+   },
+   "link": "https://www.filmvandaag.nl/film/2050-beauty-shop",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14867",
+   "title": "Best Seller",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "thriller"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14867.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {
+    "nl": "Huurmoordenaar Cleve vraagt schrijver en agent Dennis om een verhaal voor zijn nieuwe boek: over zijn werk voor een invloedrijke politicus in de stad. Samen gaan ze op zoek naar verklaringen en bewijzen in de stad, terwijl sommige mensen er alles aan doen om het verhaal onbekend te houden."
+   },
+   "link": "https://www.filmvandaag.nl/film/14867-best-seller",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/6075",
+   "title": "Bio-Dome",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 4.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/6000/6075.jpg?v=1&width=240",
+   "year": 1996,
+   "about": {
+    "nl": "De relatie van zowel Bud als Doyle is net uit. Ze zijn gedumpt door hun vriendinnen omdat ze volgens hen niet voldoende geven om het milieu."
+   },
+   "link": "https://www.filmvandaag.nl/film/6075-bio-dome",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/952",
+   "title": "Blizzard",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "kerst",
+    "familie"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/952.jpg?v=1&width=240",
+   "year": 2003,
+   "about": {
+    "nl": "Als een jong meisje haar liefde voor schaatsen verliest, krijgt ze weer plezier dankzij Blizzard, het meest betoverende rendier van de kerstman."
+   },
+   "link": "https://www.filmvandaag.nl/film/952-blizzard",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16536",
+   "title": "Bolero",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 3.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16536.jpg?v=1&width=240",
+   "year": 1984,
+   "about": {
+    "nl": "Lida MacGillivery (Bo Derek) is op wereldreis om de man van haar dromen te vinden. Ze ontmoet verschillende mannen, zoals een stierenvechter en een Arabische Sheik, tijdens haar zoektocht. Haar butler, die met haar meereist, regelt al deze ontmoetingen voor haar."
+   },
+   "link": "https://www.filmvandaag.nl/film/16536-bolero",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/119881",
+   "title": "Bones and All",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -2314,85 +4570,1310 @@
     "drama",
     "romantiek"
    ],
-   "rating": 7.0,
-   "poster": "https://static.filmvandaag.nl/shows/original/6000/6289.jpg?v=2&width=240",
-   "year": 2013,
-   "about": {
-    "nl": "Olivia Lockhart is rechter in het pittoreske stadje Cedar Cove. Ze is gescheiden en moeder van 2 kinderen, dochter Justine en een zoon, die helaas een aantal jaar geleden is verdronken."
-   },
-   "link": "https://www.filmvandaag.nl/serie/6289-cedar-cove",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/302",
-   "title": "Charmed",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "fantasy",
-    "drama"
-   ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/0/302.jpg?width=240",
-   "year": 1998,
-   "about": {
-    "nl": "'Charmed' draait om de drie Predence-zussen Piper, Phoebe en Prue die na het ontdekken van het zogenaamde 'Book of Shadows' erachter komen dat ze heksen zijn. Ze hebben buitengewone krachten die ze moeten gebruiken in het nooit stoppende gevecht tegen de slechte geesten en demonen."
-   },
-   "link": "https://www.filmvandaag.nl/serie/302-charmed",
-   "nl": "date"
-  },
-  {
-   "source": "filmvandaag",
-   "id": "serie/10276",
-   "title": "Hotel Portofino",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": null,
-   "episodes": null,
-   "premiere": true,
-   "genres": [
-    "drama"
-   ],
-   "rating": 6.9,
-   "poster": "https://static.filmvandaag.nl/shows/original/10000/10276.jpg?v=1&width=240",
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/119000/119881.jpg?v=4&width=240",
    "year": 2022,
    "about": {
-    "nl": "Een Britse familie begint een hotel aan de Italiaanse Rivièra tijdens de roaring twenties. De zoon van hoteleigenares Bella Ainsworth lijkt een geschikte huwelijkskandidaat voor een van haar gasten, maar al snel krijgt Bella te maken met grotere problemen en komt ze in een lastig parket."
+    "nl": "Bones and All gaat over de liefde die ontstaat tussen Maren (Taylor Russell), een jonge vrouw die probeert te overleven aan de randen van de samenleving, en Lee (Timothée Chalamet), een nogal intense dakloze jongen."
    },
-   "link": "https://www.filmvandaag.nl/serie/10276-hotel-portofino",
+   "link": "https://www.filmvandaag.nl/film/119881-bones-and-all",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/6990",
-   "title": "Location, Location, Location",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/131922",
+   "title": "Bottoms",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
-   "premiere": false,
+   "premiere": true,
    "genres": [
-    "reality"
+    "komedie"
    ],
    "rating": 6.7,
-   "poster": "https://static.filmvandaag.nl/shows/original/6000/6990.jpg?v=1&width=240",
-   "year": 2000,
+   "poster": "https://static.filmvandaag.nl/covers/original/131000/131922.jpg?v=1&width=240",
+   "year": 2023,
    "about": {
-    "nl": "Location, Location, Location (serie, 2000– ) - FilmVandaag.nl"
+    "nl": "Twee impopulaire meiden beginnen een vechtclub om seks te hebben voordat ze afstuderen. Met de vechtclub proberen ze de aandacht te trekken van de cheerleaders waar ze een oogje op hebben."
    },
-   "link": "https://www.filmvandaag.nl/serie/6990-location-location-location",
+   "link": "https://www.filmvandaag.nl/film/131922-bottoms",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/16256",
-   "title": "Patience",
-   "type": "series",
-   "date": "2026-12-31",
+   "id": "film/6915",
+   "title": "Capote",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "historisch"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/6000/6915.jpg?v=1&width=240",
+   "year": 2005,
+   "about": {
+    "nl": "In november 1959 leest de schrijver Truman Capote (Philip Seymour Hofmann) een artikel in de New York Times over de moord op de familie Clutter in Kansas. Samen met zijn vriendin Nelle Harper Lee (Catherine Keener) vertrekt hij naar Kansas om het verhaal te onderzoeken."
+   },
+   "link": "https://www.filmvandaag.nl/film/6915-capote",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13974",
+   "title": "Coffy",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13974.jpg?v=1&width=240",
+   "year": 1973,
+   "about": {
+    "nl": "Coffy (Pam Grier) is overdag een verpleegster en ‘s nachts uit op wraak. Wanneer ze ontdekt dat haar jonge zusje verslaafd is geraakt aan drugs, moordt Coffy zich een weg door de vele drugsdealers en pooiers."
+   },
+   "link": "https://www.filmvandaag.nl/film/13974-coffy",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/56946",
+   "title": "Convicts",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "western"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/56000/56946.jpg?v=1&width=240",
+   "year": 1991,
+   "about": {
+    "nl": "In 1902 besluit de 13-jarige Horace in Texas op een boerderij te werken om geld te verdienen voor de grafsteen van zijn vader. Na verloop van tijd wordt het echter steeds onzekerder of Horace de $12,50, die hij in een halfjaar heeft verdiend, daadwerkelijk zal ontvangen."
+   },
+   "link": "https://www.filmvandaag.nl/film/56946-convicts",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/35735",
+   "title": "Dance, Fools, Dance",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/35000/35735.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "In 1929 verliest Stanley Jordan al zijn bezittingen op de beurs. Zijn zoon Rodney voelt zich gedwongen om zich met de illegale drankhandel bezig te houden. Wanneer een journalist dit ontdekt, wordt Rodney vermoord."
+   },
+   "link": "https://www.filmvandaag.nl/film/35735-dance-fools-dance",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12127",
+   "title": "Dishonored",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12127.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "1915. De leider van de Oostenrijkse Geheime Dienst wil dat ze spionne wordt en een officier die teveel weet aanpakt, omdat ze goed voor zichzelf op kan komen."
+   },
+   "link": "https://www.filmvandaag.nl/film/12127-dishonored",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8968",
+   "title": "Dream Lover",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/8000/8968.jpg?width=240",
+   "year": 1994,
+   "about": {
+    "nl": "Na zijn scheiding zoekt een man naar zijn droomvrouw en denkt haar te vinden op een kunstexpositie van een vriend. Ze trouwen en krijgen een kind, maar hij ontvangt veel aanwijzingen dat ze niet de persoon is die ze beweert te zijn. Hij begrijpt niet wat dit betekent."
+   },
+   "link": "https://www.filmvandaag.nl/film/8968-dream-lover",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14493",
+   "title": "Easy Money",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14493.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {
+    "nl": "Monty heeft flink wat ongezonde gewoontes, zoals veel drinken, roken, eten en grof zijn. Wanneer hij erachter komt dat hij 10 miljoen dollar van zijn schoonmoeder kan erven als hij zijn leven binnen een jaar verbetert, staat hij voor een keuze."
+   },
+   "link": "https://www.filmvandaag.nl/film/14493-easy-money",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/3101",
+   "title": "Exodus",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3101.jpg?v=2&width=240",
+   "year": 1960,
+   "about": {
+    "nl": "De film vertelt het verhaal van de oprichting van de staat Israël. Het volgt een schip met Joodse immigranten die, op weg naar Israël, worden overgezet op een boot richting Cyprus. Een officier probeert hen vervolgens te helpen door de Engelse blokkades heen te navigeren om Israël te bereiken."
+   },
+   "link": "https://www.filmvandaag.nl/film/3101-exodus",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/17780",
+   "title": "Extremities",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/17000/17780.jpg?v=1&width=240",
+   "year": 1986,
+   "about": {
+    "nl": "Nadat Marjorie (Fawcett) ternauwernood ontsnapt aan een verkrachter, wordt ze gekweld door de gedachte dat hij weet waar ze woont. Als haar aanvaller (James Russo) inderdaad opduikt en haar fysiek en psychisch belaagt, weet Marjorie hem te overmeesteren."
+   },
+   "link": "https://www.filmvandaag.nl/film/17780-extremities",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/4788",
+   "title": "Fiddler on the Roof",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "drama"
+   ],
+   "rating": 8.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/4000/4788.jpg?v=1&width=240",
+   "year": 1971,
+   "about": {
+    "nl": "Tevye is een arme Russiche melkboer die met liefde, trots en geloof de woelige tijden aan het einde van de 19e eeuw probeert te overleven. Hij woont in Anatevka, een dorp in harmonie met vele tradities die ervoor zorgen dat het leven gebalanceerder is dan een violist op een puntdak."
+   },
+   "link": "https://www.filmvandaag.nl/film/4788-fiddler-on-the-roof",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/46222",
+   "title": "Five and Ten",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/46000/46222.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "John G. Rarick bezit een van de grootste winkelketens in het land en moet daardoor samen met zijn gezin verhuizen van New York naar Kansas."
+   },
+   "link": "https://www.filmvandaag.nl/film/46222-five-and-ten",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11445",
+   "title": "Fled",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "actie"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/11000/11445.jpg?width=240",
+   "year": 1996,
+   "about": {
+    "nl": "Twee gevangenen weten succesvol te ontsnappen, maar zitten wel nog steeds aan elkaar vastgeketend. En dat is extra vervelend aangezien de twee absoluut niet met elkaar overweg kunnen."
+   },
+   "link": "https://www.filmvandaag.nl/film/11445-fled",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13975",
+   "title": "Foxy Brown",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "thriller"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13975.jpg?width=240",
+   "year": 1974,
+   "about": {
+    "nl": "Foxy Brown (Pam Grier) heeft haar liefde gevonden in een undercover narcoticainspecteur. Wanneer hij echter op brute wijze wordt vermoord, zweert zij wraak te nemen op de verantwoordelijke bende."
+   },
+   "link": "https://www.filmvandaag.nl/film/13975-foxy-brown",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14861",
+   "title": "Getting Even with Dad",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14861.jpg?v=1&width=240",
+   "year": 1994,
+   "about": {
+    "nl": "Een voormalige gevangene, nu taartdecorateur, plant samen met zijn vrienden de diefstal van een muntenverzameling. Zijn zoontje, die jarenlang bij zijn zus woonde, komt plotseling logeren omdat zij op huwelijksreis gaat. De vader stemt toe en denkt dat de jongen niets zal merken van de roofplannen."
+   },
+   "link": "https://www.filmvandaag.nl/film/14861-getting-even-with-dad",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/1279",
+   "title": "Good Boy!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 5.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/1000/1279.jpg?v=1&width=240",
+   "year": 2003,
+   "about": {
+    "nl": "Een hondenpiloot van de hondenplaneet Sirius komt naar de aarde om te helpen met geruchten dat honden er niet in geslaagd zijn om onze planeet over te nemen."
+   },
+   "link": "https://www.filmvandaag.nl/film/1279-good-boy",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8938",
+   "title": "Guns of the Magnificent Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "actie"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8938.jpg?v=1&width=240",
+   "year": 1969,
+   "about": {
+    "nl": "Een edele revolverheld en een team huurlingen gaan naar Mexico om politieke gevangenen te bevrijden uit een plaatselijke gevangenis en hen te leren zich te verzetten. Samen bestormen ze een Mexicaans fort, met als doel hun revolutionaire leider te bevrijden."
+   },
+   "link": "https://www.filmvandaag.nl/film/8938-guns-of-the-magnificent-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/937",
+   "title": "Harley Davidson and the Marlboro Man",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "actie"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/937.jpg?v=1&width=240",
+   "year": 1991,
+   "about": {
+    "nl": "Harley Davidson and the Marlboro Man (film, 1991) - FilmVandaag.nl"
+   },
+   "link": "https://www.filmvandaag.nl/film/937-harley-davidson-and-the-marlboro-man",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18268",
+   "title": "Hero and the Terror",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "thriller"
+   ],
+   "rating": 5.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18268.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {
+    "nl": "Drie jaar geleden zorgde Danny O'Brian ervoor dat de beruchte moordenaar Simon Moon gevangen werd gezet en kreeg zo de bijnaam 'The Hero'. Nu Moon uit de gevangenis ontsnapt is, maakt de bevolking van Los Angeles zich grote zorgen."
+   },
+   "link": "https://www.filmvandaag.nl/film/18268-hero-and-the-terror",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13332",
+   "title": "House of Games",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13332.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {
+    "nl": "Een bekende psychiater besluit een patiënt te ondersteunen bij het aflossen van zijn gokschulden. Ze gaat naar de bar waar hij poker speelt. Mike, de schuldeiser, overtuigt haar om hem te helpen. Ze moet tijdens een spelletje opletten op de lichaamstaal van de spelers."
+   },
+   "link": "https://www.filmvandaag.nl/film/13332-house-of-games",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/157911",
+   "title": "Huckleberry Finn",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/157000/157911.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {
+    "nl": "Een jaar na hun eerdere avonturen blijft Tom Sawyer thuis vanwege zijn verliefdheid op Becky Thatcher. Huck Finn heeft genoeg van school, schoenen en andere pogingen om hem manieren bij te brengen en wil weglopen."
+   },
+   "link": "https://www.filmvandaag.nl/film/157911-huckleberry-finn",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/27690",
+   "title": "Joey",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 4.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/27000/27690.jpg?v=1&width=240",
+   "year": 1997,
+   "about": {
+    "nl": "Australië. Billy deelt een enorme passie voor kangoeroes met zijn vader. Op een dag komt er een groep jagers voorbij die de dieren willen vangen. De kangoeroes worden verdoofd en naar Sydney gebracht om in een pretpark te worden geplaatst."
+   },
+   "link": "https://www.filmvandaag.nl/film/27690-joey",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16616",
+   "title": "Johnny Be Good",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sport",
+    "komedie"
+   ],
+   "rating": 4.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16616.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {
+    "nl": "Johnny Walker is een zeer getalenteerde voetballer die elk team graag zou willen hebben. Dit levert echter een dilemma op: moet hij kiezen voor een professionele voetbalcarrière of voor zijn vriendin?"
+   },
+   "link": "https://www.filmvandaag.nl/film/16616-johnny-be-good",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13869",
+   "title": "Judgment at Nuremberg",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "historisch"
+   ],
+   "rating": 8.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13869.jpg?v=1&width=240",
+   "year": 1961,
+   "about": {
+    "nl": "In 1947 komt rechter Dan Haywood (Spencer Tracey) aan in het zwaar gebombardeerde Neurenberg, Duitsland. Hij leidt een tribunaal om voormalige prominente nazi's te berechten. Eerder waren al partijkopstukken en militaire leiders veroordeeld."
+   },
+   "link": "https://www.filmvandaag.nl/film/13869-judgment-at-nuremberg",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/5550",
+   "title": "Kalifornia",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "roadmovie",
+    "thriller"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/5000/5550.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {
+    "nl": "Journalist Brian Kessler, die seriemoordenaars onderzoekt, en zijn vriendin Carrie, een fotograaf, maken een autotour langs plaatsen waar bekende moorden hebben plaatsgevonden. Ze delen de reis en kosten met Early Grace, een crimineel die op borg vrij is, en zijn vriendin Adele."
+   },
+   "link": "https://www.filmvandaag.nl/film/5550-kalifornia",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12383",
+   "title": "Koyaanisqatsi",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire",
+    "muziek"
+   ],
+   "rating": 8.2,
+   "poster": "https://static.filmvandaag.nl/covers/12000/12383.jpg?width=240",
+   "year": 1982,
+   "about": {
+    "nl": "'Koyaanisqatsi' laat onze getergde planeet zien als een onverwoestbaar organisme, waarin de mens niet meer is dan een passant en het menselijk bestaan een jammerlijke voetnoot in de eeuwigheid van het universum. De film is een samensmelting van beeld, geluid en ideeën."
+   },
+   "link": "https://www.filmvandaag.nl/film/12383-koyaanisqatsi",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/1309",
+   "title": "Kruistocht in Spijkerbroek",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "sciencefiction"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/1000/1309.jpg?v=1&width=240",
+   "year": 2006,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/1309-kruistocht-in-spijkerbroek",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/133561",
+   "title": "Landscape with Invisible Hand",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sciencefiction",
+    "drama"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/133000/133561.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/133561-landscape-with-invisible-hand",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/27835",
+   "title": "Laws of Gravity",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/27000/27835.jpg?v=1&width=240",
+   "year": 1992,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/27835-laws-of-gravity",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/5156",
+   "title": "Lions for Lambs",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "mystery"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/5000/5156.jpg?v=1&width=240",
+   "year": 2007,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/5156-lions-for-lambs",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12246",
+   "title": "Love Field",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "roadmovie"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12246.jpg?v=1&width=240",
+   "year": 1992,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12246-love-field",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/6570",
+   "title": "Madison",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sport",
+    "drama"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/6000/6570.jpg?width=240",
+   "year": 2001,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/6570-madison",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2216",
+   "title": "Making Mr. Right",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sciencefiction",
+    "komedie"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2216.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2216-making-mr-right",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19322",
+   "title": "Mata Hari",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19322.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19322-mata-hari",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12260",
+   "title": "Messenger of Death",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "thriller"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12260.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12260-messenger-of-death",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13764",
+   "title": "Monkey Business",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13764.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13764-monkey-business",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13921",
+   "title": "Mr. Majestyk",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13921.jpg?v=1&width=240",
+   "year": 1974,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13921-mr-majestyk",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14313",
+   "title": "Much Ado About Nothing",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14313.jpg?width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/14313-much-ado-about-nothing",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/1081",
+   "title": "Navy Seals",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "actie"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/1000/1081.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/1081-navy-seals",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8612",
+   "title": "Nineteen Eighty-Four",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "sciencefiction"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8612.jpg?v=1&width=240",
+   "year": 1984,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/8612-nineteen-eighty-four",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/74385",
+   "title": "Ninja Vengeance",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 2.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/74000/74385.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/74385-ninja-vengeance",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14896",
+   "title": "Once Upon a Crime...",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "mystery"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14896.jpg?v=1&width=240",
+   "year": 1992,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/14896-once-upon-a-crime",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/84752",
+   "title": "Penrod and Sam",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/84000/84752.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/84752-penrod-and-sam",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/96988",
+   "title": "Poltergeist",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "fantasy"
+   ],
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/96000/96988.jpg?v=2&width=240",
+   "year": 2015,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/96988-poltergeist",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2576",
+   "title": "Poltergeist II: The Other Side",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2576.jpg?v=2&width=240",
+   "year": 1986,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2576-poltergeist-ii-the-other-side",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2638",
+   "title": "Poltergeist III",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "thriller"
+   ],
+   "rating": 4.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2638.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2638-poltergeist-iii",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11250",
+   "title": "Posse",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "western"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11250.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11250-posse",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/20206",
+   "title": "Possessed",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/20000/20206.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/20206-possessed",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13536",
+   "title": "Powaqqatsi",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire",
+    "muziek"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13536.jpg?v=2&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13536-powaqqatsi",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13272",
+   "title": "Remo Williams: The Adventure Begins",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13272.jpg?v=1&width=240",
+   "year": 1985,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13272-remo-williams-the-adventure-begins",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8922",
+   "title": "Return of the Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "actie"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8922.jpg?v=1&width=240",
+   "year": 1966,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/8922-return-of-the-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/686",
+   "title": "RoboCop",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "sciencefiction"
+   ],
+   "rating": 7.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/686.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/686-robocop",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/88411",
+   "title": "RoboCop",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "sciencefiction"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/88000/88411.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/88411-robocop",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2958",
+   "title": "RoboCop 2",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "actie"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2958.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2958-robocop-2",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/474",
+   "title": "RoboCop 3",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "sciencefiction"
+   ],
+   "rating": 4.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/474.jpg?v=1&width=240",
+   "year": 1993,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/474-robocop-3",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/14897",
+   "title": "Romantic Comedy",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": 5.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/14000/14897.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/14897-romantic-comedy",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/440",
+   "title": "Ronin",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/0/440.jpg?v=1&width=240",
+   "year": 1998,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/440-ronin",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19119",
+   "title": "Saved!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "drama"
+   ],
+   "rating": 6.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19119.jpg?v=1&width=240",
+   "year": 2004,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19119-saved",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19167",
+   "title": "Slam Dance",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "rating": 5.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19167.jpg?v=1&width=240",
+   "year": 1987,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19167-slam-dance",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/9691",
+   "title": "Sleepover",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "komedie"
+   ],
+   "rating": 5.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/9000/9691.jpg?v=1&width=240",
+   "year": 2004,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/9691-sleepover",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/21950",
+   "title": "Some Girls",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "kerst",
+    "komedie"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/21000/21950.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/21950-some-girls",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/3186",
+   "title": "Stigmata",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "mystery"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3186.jpg?v=2&width=240",
+   "year": 1999,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/3186-stigmata",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19145",
+   "title": "Still of the Night",
+   "type": "film",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
@@ -2400,55 +5881,1039 @@
     "mystery",
     "drama"
    ],
-   "rating": 7.5,
-   "poster": "https://static.filmvandaag.nl/shows/original/16000/16256.jpg?v=1&width=240",
-   "year": 2025,
-   "about": {
-    "nl": "Patience werkt bij de Yorkshire Police in de afdeling archieven, waar ze bewijsmateriaal catalogiseert. Ze is een briljante autodidacte criminologe met scherpe intuïtie voor misdaadlocaties. Haar uitzonderlijke talent wordt opgemerkt door Metcalf, wat voor de archivaris nieuwe mogelijkheden opent."
-   },
-   "link": "https://www.filmvandaag.nl/serie/16256-patience",
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19145.jpg?v=1&width=240",
+   "year": 1982,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19145-still-of-the-night",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/8687",
-   "title": "The Increasingly Poor Decisions of Todd Margaret",
+   "id": "film/19990",
+   "title": "Support Your Local Gunfighter",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "romantiek"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19990.jpg?v=1&width=240",
+   "year": 1971,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19990-support-your-local-gunfighter",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18011",
+   "title": "Support Your Local Sheriff!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "western"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18011.jpg?v=1&width=240",
+   "year": 1969,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/18011-support-your-local-sheriff",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/134660",
+   "title": "Surrounded",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "drama"
+   ],
+   "rating": 6.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/134000/134660.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/134660-surrounded",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13110",
+   "title": "Swamp Thing",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "sciencefiction"
+   ],
+   "rating": 5.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13110.jpg?v=1&width=240",
+   "year": 1982,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13110-swamp-thing",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/3625",
+   "title": "The Adventures of Priscilla, Queen of the Desert",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "roadmovie",
+    "komedie"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/3000/3625.jpg?v=1&width=240",
+   "year": 1994,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/3625-the-adventures-of-priscilla-queen-of-the-desert",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/61335",
+   "title": "The Betrayed",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "rating": 5.8,
+   "poster": "https://static.filmvandaag.nl/covers/original/61000/61335.jpg?v=1&width=240",
+   "year": 2008,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/61335-the-betrayed",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16479",
+   "title": "The Black Stallion",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16479.jpg?v=1&width=240",
+   "year": 1979,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/16479-the-black-stallion",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16477",
+   "title": "The Black Stallion Returns",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16477.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/16477-the-black-stallion-returns",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/17182",
+   "title": "The Care Bears Movie",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "animatie",
+    "familie"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/17000/17182.jpg?v=1&width=240",
+   "year": 1985,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/17182-the-care-bears-movie",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11865",
+   "title": "The Crocodile Hunter: Collision Course",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "avontuur"
+   ],
+   "rating": 5.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11865.jpg?v=1&width=240",
+   "year": 2002,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11865-the-crocodile-hunter-collision-course",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12555",
+   "title": "The Dogs of War",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "actie"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12555.jpg?v=1&width=240",
+   "year": 1980,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12555-the-dogs-of-war",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18048",
+   "title": "The Golden Seal",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 5.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18048.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/18048-the-golden-seal",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/18118",
+   "title": "The Handmaid's Tale",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "sciencefiction",
+    "drama"
+   ],
+   "rating": 6.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/18000/18118.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/18118-the-handmaids-tale",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/9748",
+   "title": "The Hunger Games",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "actie"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/9000/9748.jpg?v=2&width=240",
+   "year": 2012,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/9748-the-hunger-games",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/88261",
+   "title": "The Hunger Games: Catching Fire",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "sciencefiction"
+   ],
+   "rating": 7.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/88000/88261.jpg?v=1&width=240",
+   "year": 2013,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/88261-the-hunger-games-catching-fire",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/96167",
+   "title": "The Hunger Games: Mockingjay - Part 1",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "sciencefiction"
+   ],
+   "rating": 6.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/96000/96167.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/96167-the-hunger-games-mockingjay-part-1",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/97500",
+   "title": "The Hunger Games: Mockingjay - Part 2",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "sciencefiction"
+   ],
+   "rating": 6.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/97000/97500.jpg?v=1&width=240",
+   "year": 2015,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/97500-the-hunger-games-mockingjay-part-2",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/39822",
+   "title": "The Lady Refuses",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 5.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/39000/39822.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/39822-the-lady-refuses",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11417",
+   "title": "The Madness of King George",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "historisch"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11417.jpg?v=1&width=240",
+   "year": 1994,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11417-the-madness-of-king-george",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/5730",
+   "title": "The Magnificent Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "western",
+    "actie"
+   ],
+   "rating": 7.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/5000/5730.jpg?v=1&width=240",
+   "year": 1960,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/5730-the-magnificent-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/98580",
+   "title": "The Magnificent Seven",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "avontuur"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/covers/original/98000/98580.jpg?v=2&width=240",
+   "year": 2016,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/98580-the-magnificent-seven",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/19379",
+   "title": "The Magnificent Seven Ride!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 5.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/19000/19379.jpg?v=1&width=240",
+   "year": 1972,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/19379-the-magnificent-seven-ride",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/15443",
+   "title": "The Man in the Moon",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "romantiek"
+   ],
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/covers/original/15000/15443.jpg?v=1&width=240",
+   "year": 1991,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/15443-the-man-in-the-moon",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/87980",
+   "title": "The Millionaire",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "komedie"
+   ],
+   "rating": 7.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/87000/87980.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/87980-the-millionaire",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2782",
+   "title": "The Mod Squad",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "misdaad"
+   ],
+   "rating": 4.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2782.jpg?v=1&width=240",
+   "year": 1999,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2782-the-mod-squad",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/11839",
+   "title": "The Package",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "actie"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/11000/11839.jpg?v=1&width=240",
+   "year": 1989,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/11839-the-package",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/52246",
+   "title": "Three Wise Girls",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "drama"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/52000/52246.jpg?v=1&width=240",
+   "year": 1931,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/52246-three-wise-girls",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/8419",
+   "title": "To Live and Die in L.A.",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "thriller",
+    "actie"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/8000/8419.jpg?v=1&width=240",
+   "year": 1985,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/8419-to-live-and-die-in-la",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/99566",
+   "title": "Tomb Raider",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur",
+    "fantasy"
+   ],
+   "rating": 6.3,
+   "poster": "https://static.filmvandaag.nl/covers/original/99000/99566.jpg?v=1&width=240",
+   "year": 2018,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/99566-tomb-raider",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/20853",
+   "title": "Troll 2",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "horror",
+    "fantasy"
+   ],
+   "rating": 3.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/20000/20853.jpg?v=1&width=240",
+   "year": 1990,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/20853-troll-2",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/13245",
+   "title": "Under Fire",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "oorlog"
+   ],
+   "rating": 7.0,
+   "poster": "https://static.filmvandaag.nl/covers/original/13000/13245.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/13245-under-fire",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12601",
+   "title": "Vampire's Kiss",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "fantasy",
+    "horror"
+   ],
+   "rating": 6.1,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12601.jpg?v=1&width=240",
+   "year": 1988,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12601-vampires-kiss",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/24158",
+   "title": "Welcome to L.A.",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "muziek"
+   ],
+   "rating": 5.7,
+   "poster": "https://static.filmvandaag.nl/covers/original/24000/24158.jpg?v=1&width=240",
+   "year": 1976,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/24158-welcome-to-la",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/16844",
+   "title": "White Lightning",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "actie",
+    "drama"
+   ],
+   "rating": 6.4,
+   "poster": "https://static.filmvandaag.nl/covers/original/16000/16844.jpg?v=1&width=240",
+   "year": 1973,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/16844-white-lightning",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/12421",
+   "title": "Yentl",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama",
+    "muziek"
+   ],
+   "rating": 6.6,
+   "poster": "https://static.filmvandaag.nl/covers/original/12000/12421.jpg?v=1&width=240",
+   "year": 1983,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/12421-yentl",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "film/2236",
+   "title": "¡Three Amigos!",
+   "type": "film",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "western"
+   ],
+   "rating": 6.5,
+   "poster": "https://static.filmvandaag.nl/covers/original/2000/2236.jpg?v=2&width=240",
+   "year": 1986,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/film/2236-three-amigos",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/8271",
+   "title": "10 Things I Hate About You",
    "type": "series",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": true,
    "genres": [
     "komedie"
    ],
-   "rating": 7.5,
-   "poster": "https://static.filmvandaag.nl/shows/original/8000/8687.jpg?v=1&width=240",
-   "year": 2010,
-   "about": {
-    "nl": "The Increasingly Poor Decisions of Todd Margaret (serie, 2010–2016) - FilmVandaag.nl"
-   },
-   "link": "https://www.filmvandaag.nl/serie/8687-the-increasingly-poor-decisions-of-todd-margaret",
+   "rating": 7.2,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8271.jpg?v=1&width=240",
+   "year": 2009,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/8271-10-things-i-hate-about-you",
    "nl": "date"
   },
   {
    "source": "filmvandaag",
-   "id": "serie/9863",
-   "title": "Verkopen of Verbouwen",
+   "id": "serie/8974",
+   "title": "999: What's Your Emergency?",
    "type": "series",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "documentaire"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8974.jpg?v=1&width=240",
+   "year": 2012,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/8974-999-whats-your-emergency",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/9016",
+   "title": "Fear Factor",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "avontuur"
+   ],
+   "rating": 5.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/9000/9016.jpg?v=1&width=240",
+   "year": 2017,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/9016-fear-factor",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/431",
+   "title": "Glee",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie",
+    "muziek"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/431.jpg?width=240",
+   "year": 2009,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/431-glee",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/4907",
+   "title": "Hardcore Pawn",
+   "type": "series",
+   "date": "2027-01-01",
    "season": null,
    "episodes": null,
    "premiere": false,
    "genres": [
     "reality"
    ],
-   "rating": 7.2,
-   "poster": "https://static.filmvandaag.nl/shows/original/9000/9863.jpg?v=2&width=240",
-   "year": 2015,
-   "about": {
-    "nl": "In het programma 'Verkopen of Verbouwen' helpen Phil en Kirstie mensen die hun huis beu zijn. Ze hebben echter verschillende ideeën over hoe ze het moeten aanpakken. Kirstie vindt investeren in het huis de oplossing is, terwijl Phil verkopen als enige optie ziet. Wie overtuigt de bewoners?"
-   },
-   "link": "https://www.filmvandaag.nl/serie/9863-verkopen-of-verbouwen",
+   "rating": 4.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/4000/4907.jpg?v=1&width=240",
+   "year": 2010,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/4907-hardcore-pawn",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/364",
+   "title": "How to Get Away with Murder",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "mystery",
+    "thriller"
+   ],
+   "rating": 8.1,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/364.jpg?width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/364-how-to-get-away-with-murder",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/11120",
+   "title": "Lol : Qui rira le dernier ?",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "reality",
+    "komedie"
+   ],
+   "rating": 6.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/11000/11120.jpg?v=1&width=240",
+   "year": 2023,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/11120-lol-qui-rira-le-dernier",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19338",
+   "title": "Mord i Mørket",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "miniserie"
+   ],
+   "rating": null,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19338.jpg?v=2&width=240",
+   "year": 2027,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/19338-mord-i-morket",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/19342",
+   "title": "Night Coppers",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/19000/19342.jpg?v=1&width=240",
+   "year": 2022,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/19342-night-coppers",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/619",
+   "title": "The Fosters",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "familie",
+    "drama"
+   ],
+   "rating": 7.9,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/619.jpg?width=240",
+   "year": 2013,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/619-the-fosters",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/7954",
+   "title": "The Good Karma Hospital",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "drama"
+   ],
+   "rating": 8.0,
+   "poster": "https://static.filmvandaag.nl/shows/original/7000/7954.jpg?v=1&width=240",
+   "year": 2017,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/7954-the-good-karma-hospital",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/6529",
+   "title": "The Gulf",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad"
+   ],
+   "rating": 6.8,
+   "poster": "https://static.filmvandaag.nl/shows/original/6000/6529.jpg?v=2&width=240",
+   "year": 2019,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/6529-the-gulf",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/129",
+   "title": "The Handmaid's Tale",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": false,
+   "genres": [
+    "drama",
+    "sciencefiction"
+   ],
+   "rating": 8.3,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/129.jpg?width=240",
+   "year": 2017,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/129-the-handmaids-tale",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/8881",
+   "title": "The Hunt for a Killer",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "misdaad",
+    "drama"
+   ],
+   "rating": 7.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/8000/8881.jpg?v=1&width=240",
+   "year": 2020,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/8881-the-hunt-for-a-killer",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/204",
+   "title": "The Inbetweeners",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "komedie"
+   ],
+   "rating": 8.4,
+   "poster": "https://static.filmvandaag.nl/shows/original/0/204.jpg?width=240",
+   "year": 2008,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/204-the-inbetweeners",
+   "nl": "date"
+  },
+  {
+   "source": "filmvandaag",
+   "id": "serie/9031",
+   "title": "The Island with Bear Grylls",
+   "type": "series",
+   "date": "2027-01-01",
+   "season": null,
+   "episodes": null,
+   "premiere": true,
+   "genres": [
+    "spelshow",
+    "reality"
+   ],
+   "rating": 7.3,
+   "poster": "https://static.filmvandaag.nl/shows/original/9000/9031.jpg?v=1&width=240",
+   "year": 2014,
+   "about": {},
+   "link": "https://www.filmvandaag.nl/serie/9031-the-island-with-bear-grylls",
    "nl": "date"
   },
   {
@@ -2577,25 +7042,6 @@
    },
    "link": "https://www.filmvandaag.nl/film/151997-the-summer-i-turned-pretty-the-movie",
    "nl": "coming"
-  },
-  {
-   "source": "tvmaze",
-   "id": "tvmaze/59591",
-   "title": "Thursday Night Football on Prime Video",
-   "type": "series",
-   "date": "2026-12-31",
-   "season": 5,
-   "episodes": "16",
-   "premiere": false,
-   "genres": [],
-   "rating": null,
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/414/1036969.jpg",
-   "year": null,
-   "about": {
-    "en": "Thursday Night Football on Prime Video will provide members a unique viewing experience with interactive features that bring fans closer to the game, such as X-Ray and Next Gen Stats powered by AWS."
-   },
-   "link": "https://www.tvmaze.com/shows/59591/thursday-night-football-on-prime-video",
-   "nl": null
   },
   {
    "source": "tvmaze",
